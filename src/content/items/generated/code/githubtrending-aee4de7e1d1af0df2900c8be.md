@@ -9,11 +9,11 @@ source:
   external_id: "jingyaogong/minimind"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-28T03:45:46.291192+08:00"
+retrieved_at: "2026-11-29T03:45:02.785966+08:00"
 published_at: "2026-11-18T03:45:52.649993+08:00"
-summary: "minimind 提供从零训练 64M 小语言模型的完整开源方案，主打两小时内完成训练，降低大模型入门与实验门槛。"
+summary: "以极简流程和低成本在约两小时内从零训练64M参数大模型，降低LLM原理实践门槛。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-23", "code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28"]
+briefing_ids: ["code-2026-11-23", "code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29"]
 ---

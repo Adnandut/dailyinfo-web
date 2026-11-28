@@ -9,11 +9,11 @@ source:
   external_id: "HuggingFaceSwarms/scaling-swarms"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-28T03:46:18.012759+08:00"
+retrieved_at: "2026-11-29T03:45:37.774532+08:00"
 published_at: "2026-11-28T03:46:26.073576+08:00"
-summary: "面向群体智能与多智能体Swarm扩展的Docker演示，展示多智能体协作与规模化运行方案。"
+summary: "Docker化的群体智能扩展实验，展示多智能体与群体协作在大规模任务中的扩展方法与效果。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29"]
 ---

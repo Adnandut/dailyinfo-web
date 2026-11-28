@@ -9,11 +9,11 @@ source:
   external_id: "mjmirza/app-store-compliance"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-28T03:45:46.291192+08:00"
+retrieved_at: "2026-11-29T03:45:02.785966+08:00"
 published_at: "2026-11-20T03:45:36.560503+08:00"
-summary: "app-store-compliance 是面向 App Store/Google Play 上架的开源合规手册与预提交守卫，覆盖 125 种拒绝模式、隐私清单、数据安全及 117 项法规截止日期，并提供 AI 编码代理技能。"
+summary: "提供覆盖125个应用商店拒审模式与修复、隐私清单/数据安全检查和117项合规截止日的开源预提交合规手册及 AI 代理技能。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-23", "code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28"]
+briefing_ids: ["code-2026-11-23", "code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29"]
 ---

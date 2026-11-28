@@ -9,11 +9,11 @@ source:
   external_id: "ccore/ThreeJS-3D-Scenes-v2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-28T03:46:10.274314+08:00"
+retrieved_at: "2026-11-29T03:45:26.820416+08:00"
 published_at: "2026-11-25T03:45:39.749945+08:00"
-summary: "面向Three.js的3D场景资源集，提供可直接复用的Web端三维场景，加速交互式可视化与WebGL应用开发。"
+summary: "基于 Three.js 的 3D 场景资源集，便于 Web 端三维交互、可视化与场景复现。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28"]
+briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29"]
 ---

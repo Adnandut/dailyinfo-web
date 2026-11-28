@@ -9,11 +9,11 @@ source:
   external_id: "sand-ai/MAGI-2-preview"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-28T03:45:54.201639+08:00"
+retrieved_at: "2026-11-29T03:45:14.652707+08:00"
 published_at: "2026-11-28T03:46:26.073576+08:00"
-summary: "sand-ai 的 MAGI-2-preview 支持图像与文本联合输入生成视频，突出多模态条件控制与预览级视频生成能力。"
+summary: "MAGI-2 预览版图文到视频生成模型，面向多模态条件驱动的视频生成。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29"]
 ---

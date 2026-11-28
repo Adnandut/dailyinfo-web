@@ -9,11 +9,11 @@ source:
   external_id: "waitinghere/MINIMAX-H3-Ref2VA-Revamped"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-28T03:46:18.012759+08:00"
+retrieved_at: "2026-11-29T03:45:37.774532+08:00"
 published_at: "2026-11-28T03:46:26.073576+08:00"
-summary: "MiniMax-H3参考图生视频/音频的Revamped Gradio演示，支持以参考图驱动多模态内容生成。"
+summary: "MiniMax H3的Ref2VA改进版Gradio应用，封装参考条件到生成结果的交互流程以便快速试用与调参。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29"]
 ---

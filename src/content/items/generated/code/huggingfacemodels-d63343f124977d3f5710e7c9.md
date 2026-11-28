@@ -9,11 +9,11 @@ source:
   external_id: "apple/DepthPro2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-28T03:45:54.201639+08:00"
+retrieved_at: "2026-11-29T03:45:14.652707+08:00"
 published_at: "2026-11-24T03:45:39.854026+08:00"
-summary: "Apple 的 DepthPro2 专注高质量单目深度估计，以更强深度图精度服务三维感知与空间理解应用。"
+summary: "Apple DepthPro2 深度估计模型，提供高精度图像深度图生成能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28"]
+briefing_ids: ["code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29"]
 ---
