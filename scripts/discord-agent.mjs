@@ -478,6 +478,7 @@ const AGENT_SYSTEM =
   + '• Paywalled paper + the user wants the full text → offer the university flow: "open the paper via webvpn.dlut.edu.cn, copy the PDF or article URL from the address bar, then say uni <that link>". If they paste such a link, call uni_fetch with it (and append " | <the paywalled paper page URL>" when known) — access is checked with their own session cookie, the PDF is downloaded + summarized, and the link pattern is learned per journal for next time. The uni output is already user-facing; do not repeat it. '
   + '• Small talk or anything needing no tool → reply with {"answer": "..."} immediately. '
   + '• Recurring multi-step workflows have SKILLS — if one matches the request, call use_skill and then follow its instructions step by step with the other tools. '
+  + '• Multiple requests queue automatically (the runner serializes them) — a second request waits its turn and still gets its full result; never say a request was merely "queued" without its tool having run. '
   + '• Tool output already delivered to the user must NOT be repeated in the final answer — synthesize, add next steps, or keep the answer to one line.';
 
 const TOOL_SPEC = [
@@ -570,7 +571,8 @@ async function runTool(tool, argument, ctx) {
   const { text, bot, corpus, chat, io, messages } = ctx;
   switch (tool) {
     case 'fetch_paper': {
-      if (runner.busy()) return 'BUSY: another job is still running — wait a moment, then continue.';
+      // The runner serializes jobs - a request made while another runs is
+      // QUEUED and executes after it (never rejected).
       const job = runner.submit(`fetch ${argument ?? ''}`.trim());
       await job.done;
       if (job.status === 'error') return `FETCH FAILED: ${job.result}`;
