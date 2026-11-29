@@ -9,11 +9,11 @@ source:
   external_id: "mvanhorn/last30days-skill"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-29T03:45:02.785966+08:00"
+retrieved_at: "2026-11-30T03:45:01.471052+08:00"
 published_at: "2026-11-17T03:45:34.758541+08:00"
-summary: "让 AI 代理跨 Reddit、X、YouTube、HN、Polymarket 和网页检索近30天信息并合成有据可依的摘要。"
+summary: "AI 智能体技能，跨 Reddit、X、YouTube、HN、Polymarket 与网页研究任意主题并生成有依据的总结。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-23", "code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29"]
+briefing_ids: ["code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30"]
 ---

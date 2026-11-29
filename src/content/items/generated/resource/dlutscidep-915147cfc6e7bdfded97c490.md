@@ -14,5 +14,5 @@ summary: "请符合条件的青年科学家按通知要求申请国家自然科�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-23", "resource-2026-11-24", "resource-2026-11-25", "resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29"]
+briefing_ids: ["resource-2026-11-24", "resource-2026-11-25", "resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29"]
 ---

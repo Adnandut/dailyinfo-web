@@ -9,11 +9,11 @@ source:
   external_id: "AtomicChat/Inkling-2-Mini-Uncensored-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-29T03:45:14.652707+08:00"
+retrieved_at: "2026-11-30T03:45:12.169960+08:00"
 published_at: "2026-11-24T03:45:39.854026+08:00"
-summary: "Inkling-2-Mini 的去审查 GGUF 量化版，支持图文输入并便于本地无过滤多模态部署。"
+summary: "Inkling-2-Mini去审查GGUF量化版，面向本地自由图文多模态推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29"]
+briefing_ids: ["code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30"]
 ---
