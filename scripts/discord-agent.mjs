@@ -28,6 +28,7 @@ import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSyn
 import https from 'node:https';
 import { HttpsProxyAgent } from 'https-proxy-agent';
 import { createJobRunner } from './agent-jobs.mjs';
+import { extractSections, packParts } from './discord-digest.mjs';
 
 const repo = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const OWNER_NAME = (process.env.DISCORD_OWNER_NAME || '').toLowerCase();
@@ -815,6 +816,44 @@ function adoptDownloadedPdf(sinceTs, slug) {
   return outPath;
 }
 
+const CHANNEL_CATEGORY = { papers: 'papers', arxiv: 'arxiv', code: 'code', resources: 'resource', 'ai-news': 'ai_news' };
+
+function categoryFromChannelName(name) {
+  return CHANNEL_CATEGORY[name] ?? 'papers';
+}
+
+/** The exact content of digest part N for a category (latest date), using
+ * the same section extraction + packing as the digest poster. */
+async function resolveDigestPart(channel, category, partNo, partTotal) {
+  try {
+    const dates = readdirSync(join(repo, 'runtime', 'bot-cache', 'en'))
+      .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && existsSync(join(repo, 'runtime', 'bot-cache', 'en', d, category + '.md')))
+      .sort();
+    const date = dates[dates.length - 1];
+    if (!date) return { thread: null, created: false, content: '', date: '' };
+    const body = readFileSync(join(repo, 'runtime', 'bot-cache', 'en', date, category + '.md'), 'utf8')
+      .replace(/^---[\s\S]*?---\r?\n?/, '');
+    const parts = packParts(extractSections(body));
+    if (partNo > parts.length) return { thread: null, created: false, content: '', date };
+    const content = parts[partNo - 1];
+    const nameNeedle = `Part ${partNo}/`;
+    try {
+      const active = await channel.threads.fetchActive();
+      const found = active.threads?.find((t) => t.name.includes(nameNeedle));
+      if (found) return { thread: found, created: false, content, date };
+    } catch { }
+    try {
+      const archived = await channel.threads.fetchArchived({ limit: 50 });
+      const found = archived.threads?.find((t) => t.name.includes(nameNeedle));
+      if (found) return { thread: found, created: false, content, date };
+    } catch { }
+    const created = await channel.threads.create({ name: `【Part ${partNo}/${partTotal}】`, autoArchiveDuration: 4320 });
+    return { thread: created, created: true, content, date };
+  } catch (error) {
+    console.error('[discord-agent] part resolution failed:', error.message);
+    return { thread: null, created: false, content: '', date: '' };
+  }
+}
 function watchForDownloadedPdf(sinceTs, slug, io) {
   downloadWatchers.push({ sinceTs, slug, io, deadline: Date.now() + 5 * 60_000 });
 }
@@ -985,14 +1024,31 @@ function main() {
     try {
       if (!isOwner(message)) return;
       // Strip the @mention (if any) so the intent router sees clean text.
-      const text = message.content.replace(/<@!?\d+>/g, '').trim() || message.content.trim();
-      if (text.length < 2) return;
+      const text = (partRequest || message.content.replace(/<@!?\d+>/g, '')).trim();
+      if (text.length < 2) {
+      if (forcedChannel) await io.send('🧵 this thread is ready — ask here and I will answer in it.');
+        return;
+      }
       console.log(`[discord-agent] ${message.author.username} in #${message.channel.name ?? 'dm'}: ${clip(text, 100)}`);
+      // "【Part N/M】" pasted in a digest channel = the conversation home for
+      // that digest part. Find or create its thread; a request following the
+      // label on the same line runs inside it with the part as context.
+      let forcedChannel = null;
+      let partRequest = '';
+      const partMatch = message.content.match(/【Part (\d+)\/(\d+)】\s*([\s\S]*)/);
+      if (!message.channel.isThread() && partMatch && /papers|arxiv|code|resources|ai-news/.test(message.channel.name)) {
+        const category = message.channel.name.replace('resources', 'resource').replace('ai-news', 'ai_news');
+        const part = await resolveDigestPart(message.channel, category, Number(partMatch[1]), Number(partMatch[2]));
+        if (part.thread) {
+          forcedChannel = part.thread;
+          if (part.created) await part.thread.send(part.content);
+          partRequest = (partMatch[3] ?? '').trim();
+        }
+      }
       // If the owner asked in the main channel but as a reply to a digest
       // part that has a thread, continue inside that thread — the answer
       // lands where the conversation actually lives.
-      let forcedChannel = null;
-      if (!message.channel.isThread() && message.reference?.messageId) {
+      if (!forcedChannel && !message.channel.isThread() && message.reference?.messageId) {
         try {
           const refMsg = await message.channel.messages.fetch(message.reference.messageId);
           if (refMsg.hasThread) forcedChannel = await refMsg.fetchThread();

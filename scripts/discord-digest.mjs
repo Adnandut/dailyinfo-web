@@ -74,7 +74,7 @@ function cleanHeading(text) {
 
 /** Each ##/### section (heading + body, structure preserved verbatim —
  * numbered items, bullets, links all stay as the translator wrote them). */
-function extractSections(body) {
+export function extractSections(body) {
   const sections = [];
   const lines = body.split(/\r?\n/);
   let current = null;
@@ -96,7 +96,7 @@ function extractSections(body) {
 
 /** Pack section blocks into 【Part N/M】 texts of ≤PART_CHARS. A single
  * over-long section is split at line boundaries where possible. */
-function packParts(sections) {
+export function packParts(sections) {
   const blocks = sections.map((section) => `**${section.title}**\n${section.summary.trim()}`);
   const parts = [];
   let current = '';
