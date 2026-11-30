@@ -24,6 +24,7 @@
 import { Client, GatewayIntentBits, Events } from 'discord.js';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
+import { spawn } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import https from 'node:https';
 import { HttpsProxyAgent } from 'https-proxy-agent';
@@ -595,13 +596,26 @@ async function runTool(tool, argument, ctx) {
       // PDF to summarize. Chaining only burned tokens twice (user-reported).
       await io.send(cleanLogForReply(job.log) || job.result || '(no output)');
       if (logText.includes('No open-access PDF')) {
-        // Paywalled: hand the user the clickable link (Edge has the university
-        // login saved), watch Downloads, summarize the PDF when it lands.
+        // No public OA copy (or the publisher bot-checks plain fetches, like
+        // Wiley/AGU's Cloudflare). Open the paper in the user's browser -
+        // Edge carries their saved university login and passes the challenge
+        // - and watch Downloads; the PDF gets adopted + summarized on arrival.
         const slug = bot.slugifyFile(fetchedTitle);
-        if (paperUrl) watchForDownloadedPdf(Date.now(), slug, io);
-        await io.send(paperUrl
-          ? `🔗 [Open the paper](${paperUrl}) — log in with your university account (Edge has it saved) and download the PDF.`
-          : '🔗 Open the paper through your university access and download the PDF.');
+        if (paperUrl) {
+          watchForDownloadedPdf(Date.now(), slug, io);
+          if (process.env.BOT_AUTO_OPEN !== '0') {
+            try {
+              spawn('cmd.exe', ['/c', 'start', '', 'msedge', paperUrl], { detached: true, stdio: 'ignore' }).unref();
+              await io.send(`🌐 I've opened the paper in your browser — download the PDF and I'll summarize it automatically (watching Downloads for 5 min). Link if needed: ${paperUrl}`);
+            } catch {
+              await io.send(`🔗 [Open the paper](${paperUrl}) — download the PDF; I'm watching Downloads for 5 minutes.`);
+            }
+          } else {
+            await io.send(`🔗 [Open the paper](${paperUrl}) — download the PDF; I'm watching Downloads for 5 minutes.`);
+          }
+        } else {
+          await io.send('🔗 Open the paper through your university access and download the PDF.');
+        }
         await io.send("👀 I'm watching your Downloads folder for 5 minutes — when the PDF arrives I'll summarize it automatically. (Citation anytime: say **zotero** or **ris**.)");
       } else {
         await io.send('💾 save it: say **zotero** (desktop app must be open) or **ris** (Mendeley file).');
