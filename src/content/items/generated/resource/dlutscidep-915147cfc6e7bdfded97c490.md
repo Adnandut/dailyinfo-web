@@ -8,11 +8,11 @@ source:
   url: "http://scidep.dlut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbnewsid=78923&wbtreeid=1022"
 authors: []
 source_published_at: "2026-11-03T00:00:00+08:00"
-retrieved_at: "2026-11-30T03:30:03.083770+08:00"
+retrieved_at: "2026-12-01T03:30:01.654336+08:00"
 published_at: "2026-11-08T03:30:13.213479+08:00"
-summary: "请符合条件的青年科研人员关注并申请国家自然科学基金委员会与国际应用系统分析学会2027年暑期青年科学家项目。"
+summary: "符合条件的青年科研人员可申请国家自然科学基金委员会与国际应用系统分析学会2027年暑期青年科学家项目。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-25", "resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30"]
+briefing_ids: ["resource-2026-11-25", "resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30", "resource-2026-12-01"]
 ---
