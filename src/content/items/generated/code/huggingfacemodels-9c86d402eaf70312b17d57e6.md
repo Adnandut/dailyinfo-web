@@ -15,5 +15,5 @@ summary: "Meta SAM-3D-Body 结合 DINOv3，面向图像中的人体三维姿态�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-24", "code-2026-11-25", "code-2026-11-26", "code-2026-11-29"]
+briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-29"]
 ---

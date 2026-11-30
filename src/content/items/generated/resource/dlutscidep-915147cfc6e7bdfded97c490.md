@@ -14,5 +14,5 @@ summary: "请符合条件的青年科研人员关注并申请国家自然科学�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-24", "resource-2026-11-25", "resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30"]
+briefing_ids: ["resource-2026-11-25", "resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30"]
 ---
