@@ -1023,20 +1023,15 @@ function main() {
   client.on(Events.MessageCreate, async (message) => {
     try {
       if (!isOwner(message)) return;
-      // Strip the @mention (if any) so the intent router sees clean text.
-      const text = (partRequest || message.content.replace(/<@!?\d+>/g, '')).trim();
-      if (text.length < 2) {
-      if (forcedChannel) await io.send('🧵 this thread is ready — ask here and I will answer in it.');
-        return;
-      }
-      console.log(`[discord-agent] ${message.author.username} in #${message.channel.name ?? 'dm'}: ${clip(text, 100)}`);
       // "【Part N/M】" pasted in a digest channel = the conversation home for
       // that digest part. Find or create its thread; a request following the
       // label on the same line runs inside it with the part as context.
       let forcedChannel = null;
       let partRequest = '';
+      let partLabeled = false;
       const partMatch = message.content.match(/【Part (\d+)\/(\d+)】\s*([\s\S]*)/);
       if (!message.channel.isThread() && partMatch && /papers|arxiv|code|resources|ai-news/.test(message.channel.name)) {
+        partLabeled = true;
         const category = message.channel.name.replace('resources', 'resource').replace('ai-news', 'ai_news');
         const part = await resolveDigestPart(message.channel, category, Number(partMatch[1]), Number(partMatch[2]));
         if (part.thread) {
@@ -1054,6 +1049,13 @@ function main() {
           if (refMsg.hasThread) forcedChannel = await refMsg.fetchThread();
         } catch { /* reference detection is best-effort */ }
       }
+      // Strip the @mention (if any) so the intent router sees clean text.
+      const text = (partRequest || message.content.replace(/<@!?\d+>/g, '')).trim();
+      if (text.length < 2) {
+        if (partLabeled && forcedChannel) await forcedChannel.send('🧵 this thread is ready — ask here and I will answer in it.');
+        return;
+      }
+      console.log(`[discord-agent] ${message.author.username} in #${message.channel.name ?? 'dm'}: ${clip(text, 100)}`);
       const io = new DiscordIO(message, forcedChannel);
       await io.tryReact('👀'); // instant "agent is alive" signal
       try {
