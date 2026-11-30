@@ -820,6 +820,15 @@ async function findOpenPdf(paper) {
     } else if (paper.doi) {
       console.log('[agent] tip: set UNPAYWALL_EMAIL in .env for open-access copy lookup');
     }
+    if (paper.doi) {
+      // Unpaywall lags for brand-new OA papers (AGU flipped WRR to full OA;
+      // newly published articles are not indexed for days). Try the
+      // publisher patterns directly: the DOI landing page (its
+      // citation_pdf_url meta is extracted in the loop below) and the
+      // Wiley/AGU direct PDF URL for their DOI prefixes.
+      candidates.push(`https://doi.org/${paper.doi}`);
+      if (/^10\.(1029|1002)\//.test(paper.doi)) candidates.push(`https://onlinelibrary.wiley.com/doi/pdf/${paper.doi}`);
+    }
     // Index loop on purpose: appended citation_pdf_url candidates must be
     // iterated too (a filter() snapshot would silently drop them).
     for (let index = 0; index < candidates.length; index++) {
