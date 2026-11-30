@@ -975,7 +975,7 @@ async function presentAndSummarize(paper, { allowUniLink = false } = {}) {
   // Paywalled Ã¢â‚¬â€ hybrid fallback: institutional link (only if you confirm) + drop folder.
   const landing = paper.url || (paper.doi ? `https://doi.org/${paper.doi}` : '');
   const proxy = process.env.UNI_EZPROXY_URL;
-  console.log('\nNo open-access PDF found (paywalled).');
+  console.log('\nNo open-access copy found for the public — your university access is the route in (journals like AGU/Wiley/Elsevier usually subscribe).');
   let uniWanted = false;
   if (proxy && landing) {
     uniWanted = uniLinkConfirmer
