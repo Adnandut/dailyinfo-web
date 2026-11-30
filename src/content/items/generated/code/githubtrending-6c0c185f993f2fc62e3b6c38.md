@@ -9,11 +9,11 @@ source:
   external_id: "obra/superpowers"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-30T03:45:01.471052+08:00"
+retrieved_at: "2026-12-01T03:45:03.057918+08:00"
 published_at: "2026-10-02T05:31:00.047781+08:00"
-summary: "提供可落地的 agentic 技能框架与软件开发方法论，让 AI 智能体按工程化流程协作开发。"
+summary: "superpowers：提供可落地的智能体技能框架与软件开发方法论，将代理能力组织为可复用、可执行的工作流。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30"]
+briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01"]
 ---

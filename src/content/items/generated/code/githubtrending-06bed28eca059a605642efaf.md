@@ -9,11 +9,11 @@ source:
   external_id: "Tracer-Cloud/opensre"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-30T03:45:01.471052+08:00"
+retrieved_at: "2026-12-01T03:45:03.057918+08:00"
 published_at: "2026-11-20T03:45:36.560503+08:00"
-summary: "开源 CI/CD 可靠性智能体，自动保障持续集成与交付流程稳定。"
+summary: "opensre：面向CI/CD可靠性的开源智能体，用于监控、诊断并提升持续交付流程的稳定性。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30"]
+briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01"]
 ---

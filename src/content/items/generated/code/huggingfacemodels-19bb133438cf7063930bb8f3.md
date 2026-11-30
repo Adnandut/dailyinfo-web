@@ -9,11 +9,11 @@ source:
   external_id: "orcarouter/Inkling-2-Mini-abliterated-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-11-30T03:45:12.169960+08:00"
+retrieved_at: "2026-12-01T03:45:16.056749+08:00"
 published_at: "2026-11-27T03:45:44.101113+08:00"
-summary: "Inkling-2-Mini去审查GGUF量化版，面向本地无约束文本生成。"
+summary: "orcarouter/Inkling-2-Mini-abliterated-GGUF 是 Inkling-2-Mini 的 abliterated GGUF 文本生成版本，去除拒答倾向并优化本地量化推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01"]
 ---
