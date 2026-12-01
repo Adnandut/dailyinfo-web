@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, w
 import { basename, dirname, join, resolve } from 'node:path';
 import { parse as parseYaml, stringify as stringifyYaml } from 'yaml';
 
-const CATEGORIES = new Set(['papers', 'ai_news', 'code', 'resource', 'arxiv']);
+const CATEGORIES = new Set(['papers', 'ai_news', 'code', 'resource', 'arxiv', 'funding']);
 const FILE_RE = /^(.+)_briefing_(\d{4}-\d{2}-\d{2})(.*)\.md$/;
 const START = '<!-- dailyinfo-sync:start -->';
 const END = '<!-- dailyinfo-sync:end -->';

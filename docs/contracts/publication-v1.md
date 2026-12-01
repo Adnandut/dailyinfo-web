@@ -34,6 +34,7 @@ other file hardcodes the category list.
 | `code` | `code` | Code |
 | `resource` | `resource` | Resource |
 | `arxiv` | `arxiv` | arXiv |
+| `funding` | `funding` | Funding |
 
 Rules:
 

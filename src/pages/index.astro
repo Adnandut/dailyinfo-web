@@ -27,7 +27,7 @@ const sections = CATEGORIES.map((category) => ({
 
 <BaseLayout
   title="DailyInfo — AI for Science Intelligence"
-  description={`DailyInfo 最新科研情报日报（${latestDate || '暂无内容'}）：论文、AI 新闻、代码、资源与 arXiv。`}
+  description={`DailyInfo 最新科研情报日报（${latestDate || '暂无内容'}）：论文、AI 新闻、代码、资源、arXiv 与资助通知。`}
   path="/"
 >
   <section class="hero" aria-labelledby="hero-title">
@@ -35,7 +35,7 @@ const sections = CATEGORIES.map((category) => ({
       <p class="eyebrow">Research Intelligence</p>
       <h1 id="hero-title">每天，读懂值得关注的科研进展</h1>
       <p class="hero__description">
-        聚合论文、AI 动态、开源代码、科研资源与 arXiv 新作，整理成可快速扫描、可深入追踪的每日情报。
+        聚合论文、AI 动态、开源代码、科研资源、arXiv 新作与政府资助通知，整理成可快速扫描、可深入追踪的每日情报。
       </p>
       <div class="hero__actions">
         {latestDate && <a class="button-link" href={withBase(dailyRoute(latestDate))}>阅读今日简报</a>}

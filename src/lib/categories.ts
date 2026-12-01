@@ -39,6 +39,12 @@ export const CATEGORIES = [
     label: 'arXiv',
     description: 'arXiv 新论文速览。',
   },
+  {
+    id: 'funding',
+    slug: 'funding',
+    label: 'Funding',
+    description: '政府与资助机构的申报通知、截止日期与要点。',
+  },
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];
