@@ -15,5 +15,5 @@ summary: "higurashi-ai/Haru-4B 是 4B 参数音频到音频模型，面向语音
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-12-01"]
+briefing_ids: ["code-2026-11-26", "code-2026-11-27", "code-2026-12-01"]
 ---

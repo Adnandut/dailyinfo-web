@@ -14,5 +14,5 @@ summary: "请相关学院和教师按通知要求征集并提交“双千”计�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-25", "resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30", "resource-2026-12-01"]
+briefing_ids: ["resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30", "resource-2026-12-01"]
 ---

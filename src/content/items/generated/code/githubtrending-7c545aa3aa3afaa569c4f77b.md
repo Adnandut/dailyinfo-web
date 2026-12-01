@@ -15,5 +15,5 @@ summary: "firecrawl：面向智能体的知识基础设施，通过统一API完�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01"]
+briefing_ids: ["code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01"]
 ---

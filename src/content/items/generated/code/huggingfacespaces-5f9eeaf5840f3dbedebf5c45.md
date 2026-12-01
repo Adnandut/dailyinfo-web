@@ -15,5 +15,5 @@ summary: "bfs最佳人脸交换Gradio应用，提供高保真的人脸替换与�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-25", "code-2026-11-26", "code-2026-11-27", "code-2026-11-30", "code-2026-12-01"]
+briefing_ids: ["code-2026-11-26", "code-2026-11-27", "code-2026-11-30", "code-2026-12-01"]
 ---

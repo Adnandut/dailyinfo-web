@@ -15,5 +15,5 @@ summary: "面向arXiv论文的智能体工具，辅助论文检索、理解与�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-25", "code-2026-11-26"]
+briefing_ids: ["code-2026-11-26"]
 ---
