@@ -178,6 +178,29 @@ async function main() {
     const webhookUrl = process.env[WEBHOOK_ENV[category.id]];
     if (!webhookUrl) { console.log(`[discord] ${category.label}: ${WEBHOOK_ENV[category.id]} not set — skipped`); continue; }
 
+    // Cross-environment dedup: CI and local runs keep separate marker files,
+    // so a locally backfilled day used to be re-posted by CI (and vice versa).
+    // The channel history is the shared truth: if this date's digest is
+    // already visible in the channel, skip.
+    if (process.env.DISCORD_BOT_TOKEN && !force) {
+      try {
+        const wh = await fetch(webhookUrl).then((r) => r.json());
+        if (wh.channel_id) {
+          const history = await fetch(`https://discord.com/api/v10/channels/${wh.channel_id}/messages?limit=80`, {
+            headers: { Authorization: `Bot ${process.env.DISCORD_BOT_TOKEN}` },
+          }).then((r) => r.json());
+          const dateTag = date; // papers/arxiv use "(date)", code/resource use "- date" - the plain date covers all
+          if (Array.isArray(history) && history.some((m) => (m.content ?? '').includes(dateTag))) {
+            console.log(`[discord] ${category.label}: ${date} already in the channel history — skipped`);
+            already.add(category.id);
+            posted[date] = [...already].sort();
+            postedSomething = true;
+            continue;
+          }
+        }
+      } catch { /* history dedup is best-effort */ }
+    }
+
     const { body } = parseDocument(readFileSync(file, 'utf8'));
     const parts = packParts(extractSections(body));
 
