@@ -53,6 +53,16 @@ function writeAgentState(patch) {
   mkdirSync(dirname(statePath), { recursive: true });
   writeFileSync(statePath, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
 }
+/** Record a message as handled + advance the catch-up watermark. */
+function markProcessed(message) {
+  try {
+    const state = readAgentState();
+    const processed = [...new Set([...(state.processedIds ?? []), message.id])];
+    while (processed.length > 400) processed.shift();
+    const lastSeen = BigInt(state.lastSeenMessageId || 0) > BigInt(message.id) ? state.lastSeenMessageId : message.id;
+    writeAgentState({ processedIds: processed, lastSeenMessageId: lastSeen });
+  } catch { /* state is best-effort */ }
+}
 const threadPaper = new Map(); // threadId → last fetched paper title (context memory)
 
 function clip(text, limit) {
@@ -1025,8 +1035,11 @@ function main() {
     // HTTPS_PROXY under --use-env-proxy).
     rest: process.env.HTTPS_PROXY ? { makeRequest: (url, init) => fetch(url, init) } : {},
   });
-  client.once(Events.ClientReady, () => {
+  client.once(Events.ClientReady, async () => {
     console.log(`[discord-agent] online as ${client.user.tag} — owner: ${OWNER_NAME || OWNER_ID}`);
+    // Messages sent while the gateway was down are not replayed — respond to
+    // the ones we missed, in place.
+    await catchUpMissed(client);
   });
   client.on(Events.ShardDisconnect, (event, shardId) => {
     console.error(`[discord-agent] shard ${shardId} disconnected:`, JSON.stringify(event));
@@ -1034,7 +1047,7 @@ function main() {
   client.on(Events.ShardError, (error, shardId) => {
     console.error(`[discord-agent] shard ${shardId} error:`, error.message);
   });
-  client.on(Events.MessageCreate, async (message) => {
+  async function handleOwnerMessage(message) {
     try {
       if (!isOwner(message)) return;
       // "【Part N/M】" pasted in a digest channel = the conversation home for
@@ -1075,12 +1088,14 @@ function main() {
       try {
         await agentHandle(text, io);
         io.finish(true);
-      } catch (error) {
+        markProcessed(message);
+    } catch (error) {
         io.finish(false);
         console.error(`[discord-agent] error: ${error.message}`);
         try { await message.reply({ content: clip(`⚠️ ${error.message}`, MAX_MESSAGE_CHARS) }); } catch { /* channel may be unusable */ }
       }
     } catch (error) {
+      markProcessed(message);
       console.error(`[discord-agent] error: ${error.message}`);
       try {
         await message.reply({ content: clip(`⚠️ ${error.message}`, MAX_MESSAGE_CHARS) });
@@ -1088,8 +1103,51 @@ function main() {
         try { await message.channel.send({ content: clip(`⚠️ ${error.message}`, MAX_MESSAGE_CHARS) }); } catch { /* channel may be unusable */ }
       }
     }
-  });
-  client.login(process.env.DISCORD_BOT_TOKEN).catch((error) => {
+  }
+  client.on(Events.MessageCreate, async (message) => {
+  if (isOwner(message)) await handleOwnerMessage(message);
+});
+
+/** Scan the digest channels + active threads for owner messages that were
+ * sent while the gateway was down (Discord does not replay them to a
+ * reconnecting bot) and respond to each in place. */
+const DIGEST_CHANNELS = ['papers', 'arxiv', 'ai-news', 'code', 'resources'];
+async function catchUpMissed(client) {
+  try {
+    const state = readAgentState();
+    const lastSeen = state.lastSeenMessageId ?? '';
+    const processed = new Set(state.processedIds ?? []);
+    const cutoff = Date.now() - 48 * 3600_000;
+    const guild = client.guilds.cache.first();
+    if (!guild) return;
+    const chans = await guild.channels.fetch().catch(() => null);
+    if (!chans) return;
+    for (const [, channel] of chans) {
+      if (channel.type !== 0 || !DIGEST_CHANNELS.includes(channel.name)) continue;
+      const targets = [];
+      try {
+        const msgs = await channel.messages.fetch({ limit: 50, ...(lastSeen ? { after: lastSeen } : {}) });
+        targets.push(...msgs.values());
+        const active = await channel.threads.fetchActive().catch(() => null);
+        for (const [, thread] of (active?.threads ?? [])) {
+          const tmsgs = await thread.messages.fetch({ limit: 50, ...(lastSeen ? { after: lastSeen } : {}) }).catch(() => []);
+          targets.push(...[...tmsgs.values()]);
+        }
+      } catch { continue; }
+      for (const m of [...targets].sort((a, b) => (BigInt(a.id) < BigInt(b.id) ? -1 : 1))) {
+        if (processed.has(m.id)) continue;
+        markProcessed(m);
+        if (m.author.bot || !isOwner(m)) continue;
+        if (m.createdTimestamp < Date.now() - 48 * 3600_000) continue;
+        console.log(`[discord-agent] catching up on a missed message in #${channel.name}`);
+        await handleOwnerMessage(m);
+      }
+    }
+  } catch (error) {
+    console.error('[discord-agent] catch-up failed:', error.message);
+  }
+}
+client.login(process.env.DISCORD_BOT_TOKEN).catch((error) => {
     console.error(`[discord-agent] login failed: ${error.message}`);
     process.exitCode = 1;
   });
