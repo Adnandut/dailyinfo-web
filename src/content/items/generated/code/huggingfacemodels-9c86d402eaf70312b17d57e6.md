@@ -15,5 +15,5 @@ summary: "facebook/sam-3d-body-dinov3 结合 SAM 3D Body 与 DINOv3，面向单�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-29", "code-2026-12-01"]
+briefing_ids: ["code-2026-11-29", "code-2026-12-01"]
 ---

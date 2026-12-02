@@ -15,5 +15,5 @@ summary: "面向Fon语语音处理的数据与模型资源，支持低资源语�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-27"]
+briefing_ids: ["code-2026-11-27"]
 ---

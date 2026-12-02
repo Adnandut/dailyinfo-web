@@ -15,5 +15,5 @@ summary: "本地优先的开源 AI 视频剪辑工具与 MCP 服务器，可将�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
 ---

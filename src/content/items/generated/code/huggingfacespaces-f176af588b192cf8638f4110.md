@@ -15,5 +15,5 @@ summary: "Lakonik 的 pi-H3 Gradio 演示，封装 H3 相关图像生成与编�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
 ---

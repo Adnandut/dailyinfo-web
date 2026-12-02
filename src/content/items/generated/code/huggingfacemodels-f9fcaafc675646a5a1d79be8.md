@@ -15,5 +15,5 @@ summary: "Aleph-Alpha 的 Kolibri-1.1 主打小型高效语言模型，强调在
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-27", "code-2026-11-28"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28"]
 ---

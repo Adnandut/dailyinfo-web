@@ -14,5 +14,5 @@ summary: "请符合条件的科研人员按要求申报2026年大连市科技创
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-26", "resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30", "resource-2026-12-01"]
+briefing_ids: ["resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30", "resource-2026-12-01"]
 ---

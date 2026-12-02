@@ -15,5 +15,5 @@ summary: "Sentinel7 的 h3 作为通用模型项目亮相，强调可扩展的�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-27", "code-2026-11-28"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28"]
 ---

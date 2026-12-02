@@ -15,5 +15,5 @@ summary: "Clairic 的 Gradio 交互演示，聚焦以简洁界面快速体验其
 why_it_matters: null
 tags: ["Gradio", "image-processing"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-27"]
+briefing_ids: ["code-2026-11-27"]
 ---

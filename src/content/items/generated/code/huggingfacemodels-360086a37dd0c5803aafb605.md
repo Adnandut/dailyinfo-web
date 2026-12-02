@@ -15,5 +15,5 @@ summary: "inclusionAI 的 LingSante-3.1-flash 主打快速文本生成，以 fla
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-27"]
+briefing_ids: ["code-2026-11-27"]
 ---

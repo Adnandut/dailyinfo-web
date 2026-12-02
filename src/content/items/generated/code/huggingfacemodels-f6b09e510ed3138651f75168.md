@@ -15,5 +15,5 @@ summary: "harness-hub 对 Qwen3.8-27B 进行 pi 适配的图文理解版本，�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-26", "code-2026-11-27"]
+briefing_ids: ["code-2026-11-27"]
 ---
