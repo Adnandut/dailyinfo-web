@@ -967,6 +967,11 @@ async function presentAndSummarize(paper, { allowUniLink = false } = {}) {
       console.log(`Authors: ${[first.given, first.family].filter(Boolean).join(' ')}${suffix}`);
     }
     if (paper.venue || paper.year) console.log(`Venue: ${[paper.venue, paper.year].filter(Boolean).join(', ')}`);
+    // The landing/DOI link is printed for BOTH paths (open-access and
+    // paywalled): the Discord agent parses this line to remember the paper
+    // for the zotero/ris save commands.
+    const landing = paper.url || (paper.doi ? `https://doi.org/${paper.doi}` : '');
+    if (landing) console.log(`Paper page: ${landing}`);
     let filePath = '';
   process.stdout.write('[agent] looking for an open-access PDFÃ¢â‚¬Â¦\n');
   if (paper.abstract || paper.title) filePath = await findOpenPdf(paper);
@@ -982,7 +987,6 @@ async function presentAndSummarize(paper, { allowUniLink = false } = {}) {
     return;
   }
   // Paywalled Ã¢â‚¬â€ hybrid fallback: institutional link (only if you confirm) + drop folder.
-  const landing = paper.url || (paper.doi ? `https://doi.org/${paper.doi}` : '');
   const proxy = process.env.UNI_EZPROXY_URL;
   console.log('\nNo open-access copy found for the public — your university access is the route in (journals like AGU/Wiley/Elsevier usually subscribe).');
   let uniWanted = false;
