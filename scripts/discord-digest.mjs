@@ -247,7 +247,13 @@ function pageUrl(date, category) {
   return `${SITE.publicUrl}en/${date}/${category.slug}/`;
 }
 
-main().catch((error) => {
-  console.error(`[discord] ${error.message}`);
-  process.exitCode = 1;
-});
+// Run only when executed directly — the Discord agent imports this module
+// for its helpers, and an unconditional main() made every agent (re)start
+// re-post the digest (or fail its login while the digest hogged the network).
+import { pathToFileURL } from 'node:url';
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch((error) => {
+    console.error(`[discord] ${error.message}`);
+    process.exitCode = 1;
+  });
+}

@@ -1015,6 +1015,15 @@ function installProxyForWebSocket() {
 }
 
 function main() {
+  // Never die from a transient network blip: an unhandled fetch rejection
+  // (proxy flap mid-call) used to crash the whole process. Log and survive —
+  // the loop + catch-up handle the rest.
+  process.on('unhandledRejection', (reason) => {
+    console.error(`[discord-agent] unhandled rejection (survived): ${reason?.message ?? reason}`);
+  });
+  process.on('uncaughtException', (error) => {
+    console.error(`[discord-agent] uncaught exception (survived): ${error.message}`);
+  });
   installProxyForWebSocket();
   if (!process.env.DISCORD_BOT_TOKEN) {
     console.error('[discord-agent] DISCORD_BOT_TOKEN is not set (.env).');
