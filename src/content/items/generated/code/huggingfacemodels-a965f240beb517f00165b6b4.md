@@ -9,11 +9,11 @@ source:
   external_id: "llamaindex/OCRia-nano-1"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:15.376744+08:00"
+retrieved_at: "2026-12-03T03:45:14.450661+08:00"
 published_at: "2026-11-25T03:45:39.749945+08:00"
-summary: "LlamaIndex 轻量级图像转文本 OCR 模型，面向文档与场景文字的高效识别和结构化输出。"
+summary: "轻量级 OCR 模型，面向文档图像的高效文字识别与结构化输出。"
 why_it_matters: null
-tags: []
+tags: ["image-to-text", "ocr"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

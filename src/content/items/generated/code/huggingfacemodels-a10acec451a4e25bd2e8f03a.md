@@ -9,11 +9,11 @@ source:
   external_id: "inclusionAI/Ming-Image-0.2-Design"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:15.376744+08:00"
+retrieved_at: "2026-12-03T03:45:14.450661+08:00"
 published_at: "2026-12-01T03:45:48.704770+08:00"
-summary: "面向设计场景的文生图模型，强调可控视觉设计与创意图像生成。"
+summary: "面向设计场景的 Ming-Image 0.2 文生图模型，强调可控且美观的视觉设计生成。"
 why_it_matters: null
-tags: []
+tags: ["design", "text-to-image"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

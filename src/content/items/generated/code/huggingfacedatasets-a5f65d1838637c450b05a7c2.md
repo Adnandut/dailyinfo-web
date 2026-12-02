@@ -9,11 +9,11 @@ source:
   external_id: "nvidia/simready-assets"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:28.771436+08:00"
+retrieved_at: "2026-12-03T03:45:27.918841+08:00"
 published_at: "2026-10-25T03:45:44.605905+08:00"
-summary: "NVIDIA SimReady 标准化3D资产库，提供物理准确的仿真就绪模型，加速数字孪生、机器人与自动驾驶仿真。"
+summary: "提供面向仿真与数字孪生的 NVIDIA SimReady 标准化 3D 资产，具备物理属性与即用性。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

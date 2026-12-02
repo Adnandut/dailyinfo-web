@@ -9,11 +9,11 @@ source:
   external_id: "Amazon-FMR/Ergo"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:15.376744+08:00"
+retrieved_at: "2026-12-03T03:45:14.450661+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "Amazon-FMR 的文本生成实验模型 Ergo，探索高效语言生成与低资源部署。"
+summary: "轻量级文本生成模型 Ergo，以高效推理和易部署为核心，社区关注度显著高于下载量。"
 why_it_matters: null
-tags: []
+tags: ["lightweight", "text-generation"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02"]
+briefing_ids: ["code-2026-12-02", "code-2026-12-03"]
 ---

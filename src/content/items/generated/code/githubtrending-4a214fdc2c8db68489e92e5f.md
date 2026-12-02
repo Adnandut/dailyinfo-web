@@ -9,11 +9,11 @@ source:
   external_id: "XiaoYouChR/Ghost-Downloader-3"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:04.133960+08:00"
+retrieved_at: "2026-12-03T03:45:01.302500+08:00"
 published_at: "2026-11-20T03:45:36.560503+08:00"
-summary: "功能集大成的下载器项目，目标成为覆盖多种下载需求的一站式工具。"
+summary: "定位为全能型下载器的开源项目，致力于用统一工具覆盖多样化下载需求。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

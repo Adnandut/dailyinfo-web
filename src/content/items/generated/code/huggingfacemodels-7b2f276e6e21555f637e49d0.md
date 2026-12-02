@@ -9,11 +9,11 @@ source:
   external_id: "baidu/Unlimited-SVG"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:15.376744+08:00"
+retrieved_at: "2026-12-03T03:45:14.450661+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "面向图文输入生成可编辑 SVG 代码的多模态模型，突出矢量图形生成与结构化输出能力。"
+summary: "百度推出的多模态 SVG 模型，主打不受长度限制的矢量图形理解与生成能力。"
 why_it_matters: null
-tags: []
+tags: ["multimodal", "svg"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02"]
+briefing_ids: ["code-2026-12-02", "code-2026-12-03"]
 ---

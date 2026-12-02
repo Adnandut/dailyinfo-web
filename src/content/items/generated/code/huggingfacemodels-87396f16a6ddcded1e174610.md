@@ -9,11 +9,11 @@ source:
   external_id: "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:15.376744+08:00"
+retrieved_at: "2026-12-03T03:45:14.450661+08:00"
 published_at: "2026-11-28T03:46:26.073576+08:00"
-summary: "Inkling-2-Mini 的 GSQ/RCO 量化 GGUF 文本生成版本，降低显存占用并提升端侧推理效率。"
+summary: "Inkling-2-Mini 的 GSQ-RCO 量化 GGUF 版本，在保持生成质量的同时显著降低显存占用。"
 why_it_matters: null
-tags: []
+tags: ["gguf", "quantization"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

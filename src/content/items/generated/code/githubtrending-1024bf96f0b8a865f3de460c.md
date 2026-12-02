@@ -9,11 +9,11 @@ source:
   external_id: "zhouxiaoka/autoclip"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:04.133960+08:00"
+retrieved_at: "2026-12-03T03:45:01.302500+08:00"
 published_at: "2026-11-20T03:45:36.560503+08:00"
-summary: "本地优先的开源 AI 视频剪辑工具与 MCP 服务器，可将播客、访谈、课程等长视频一键剪成适配抖音、小红书、TikTok、Reels 和 YouTube Shorts 的短视频并生成字幕、封面与发布文案。"
+summary: "本地优先的开源AI视频剪辑桌面工具与MCP服务器，可一键将播客、访谈、课程等长视频自动切成适配抖音、小红书、TikTok、Reels和YouTube Shorts的带字幕、封面与文案短视频。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

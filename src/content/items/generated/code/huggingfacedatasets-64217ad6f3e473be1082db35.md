@@ -9,11 +9,11 @@ source:
   external_id: "google/physical-engineerings-last-exam"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-02T03:46:28.771436+08:00"
+retrieved_at: "2026-12-03T03:45:27.918841+08:00"
 published_at: "2026-11-16T03:45:40.709758+08:00"
-summary: "面向物理工程领域的综合评测基准，以真实工程问题检验大模型在物理推理与工程求解上的能力。"
+summary: "面向物理工程领域的综合能力评测集，用于检验模型在真实工程问题上的推理与求解水平。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---
