@@ -190,7 +190,8 @@ async function main() {
             headers: { Authorization: `Bot ${process.env.DISCORD_BOT_TOKEN}` },
           }).then((r) => r.json());
           const dateTag = date; // papers/arxiv use "(date)", code/resource use "- date" - the plain date covers all
-          if (Array.isArray(history) && history.some((m) => (m.content ?? '').includes(dateTag))) {
+          const markerTag = `📅 digest ${category.id} ${date}`;
+          if (Array.isArray(history) && history.some((m) => (m.content ?? '').includes(markerTag) || (m.content ?? '').includes(dateTag))) {
             console.log(`[discord] ${category.label}: ${date} already in the channel history — skipped`);
             already.add(category.id);
             posted[date] = [...already].sort();
@@ -203,6 +204,10 @@ async function main() {
 
     const { body } = parseDocument(readFileSync(file, 'utf8'));
     const parts = packParts(extractSections(body));
+    // Precise per-day marker for the channel-history dedup (ai_news parts
+    // carry no date of their own). Added inside part 1 so packParts respects
+    // the length limit.
+    if (parts.length) parts[0] = `${parts[0]}\n\n📅 digest ${category.id} ${date}`;
 
     if (dry) {
       console.log(`[discord] DRY ${category.label}: ${parts.length} part post(s) → ${pageUrl(date, category)}`);
