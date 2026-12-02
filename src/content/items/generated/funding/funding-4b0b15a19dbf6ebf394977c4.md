@@ -14,5 +14,5 @@ summary: "未提取摘要，请查看原文。"
 why_it_matters: null
 tags: ["规划需求"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-02"]
+briefing_ids: ["funding-2026-12-02", "funding-2026-12-03"]
 ---
