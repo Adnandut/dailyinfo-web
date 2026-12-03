@@ -15,5 +15,5 @@ summary: "定义Cursor插件规范并提供官方插件集合，帮助开发者�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

@@ -14,5 +14,5 @@ summary: "请相关科研人员按通知要求组织申报2026年大连市科技
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30"]
+briefing_ids: ["resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30"]
 ---

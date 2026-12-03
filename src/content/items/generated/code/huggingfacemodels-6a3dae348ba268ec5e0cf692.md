@@ -15,5 +15,5 @@ summary: "4B 音频到音频模型，面向语音转换与音频生成，兼顾�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-12-01", "code-2026-12-02"]
 ---

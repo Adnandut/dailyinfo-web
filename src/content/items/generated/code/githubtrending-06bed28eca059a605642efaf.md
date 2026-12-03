@@ -15,5 +15,5 @@ summary: "面向CI/CD可靠性的开源智能体，自动诊断和处置持续�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

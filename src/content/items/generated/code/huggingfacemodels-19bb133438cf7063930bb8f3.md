@@ -15,5 +15,5 @@ summary: "orcarouter/Inkling-2-Mini-abliterated-GGUF 是 Inkling-2-Mini 的 abli
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01"]
 ---

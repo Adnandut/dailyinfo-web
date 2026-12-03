@@ -14,5 +14,5 @@ summary: "相关教学单位或教师需按通知要求申报“双千”计划�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-27", "resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30", "resource-2026-12-01", "resource-2026-12-02", "resource-2026-12-03"]
+briefing_ids: ["resource-2026-11-28", "resource-2026-11-29", "resource-2026-11-30", "resource-2026-12-01", "resource-2026-12-02", "resource-2026-12-03"]
 ---

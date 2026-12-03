@@ -15,5 +15,5 @@ summary: "SulphurAI 第三代通用模型，凭借高下载量成为社区广泛
 why_it_matters: null
 tags: ["general-purpose"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

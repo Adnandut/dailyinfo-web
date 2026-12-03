@@ -15,5 +15,5 @@ summary: "乌兹别克语语料库，汇集乌兹别克语文本数据，支持�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28"]
+briefing_ids: ["code-2026-11-28"]
 ---

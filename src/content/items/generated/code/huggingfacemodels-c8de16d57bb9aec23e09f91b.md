@@ -15,5 +15,5 @@ summary: "英伟达 30B 稀疏 MoE 文生图模型，以 A3B 激活架构兼顾�
 why_it_matters: null
 tags: ["moe", "text-to-image"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

@@ -15,5 +15,5 @@ summary: "轻量级多模态视觉语言模型，以 Mini 规模实现高效的�
 why_it_matters: null
 tags: ["multimodal", "vision-language"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

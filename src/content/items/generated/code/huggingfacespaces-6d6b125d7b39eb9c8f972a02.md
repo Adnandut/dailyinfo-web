@@ -15,5 +15,5 @@ summary: "基于LTX-2.3的Gradio生成演示，提供特定风格版本10Eros的
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-29"]
+briefing_ids: ["code-2026-11-29"]
 ---

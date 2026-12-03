@@ -15,5 +15,5 @@ summary: "Qwen-Image 2.1的Gradio工作室界面，提供图像生成、编辑�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28"]
+briefing_ids: ["code-2026-11-28"]
 ---

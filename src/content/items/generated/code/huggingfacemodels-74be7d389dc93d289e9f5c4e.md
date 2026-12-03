@@ -15,5 +15,5 @@ summary: "基于 Inkling-2-Mini 的 Strata 定制版，面向特定多模态理�
 why_it_matters: null
 tags: ["fine-tuned", "multimodal"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-03"]
 ---

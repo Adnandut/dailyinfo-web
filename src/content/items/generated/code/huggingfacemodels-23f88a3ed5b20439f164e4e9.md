@@ -15,5 +15,5 @@ summary: "Unsloth 优化的 Inkling-2-Mini GGUF 量化版，主打高效本地�
 why_it_matters: null
 tags: ["efficient-inference", "gguf", "multimodal"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

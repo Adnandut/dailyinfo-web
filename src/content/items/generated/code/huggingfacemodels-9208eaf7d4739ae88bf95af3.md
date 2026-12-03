@@ -15,5 +15,5 @@ summary: "Qwen3.8 27B 多模态大模型，兼具强图文理解能力，社区�
 why_it_matters: null
 tags: ["multimodal", "vision-language"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-27", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---
