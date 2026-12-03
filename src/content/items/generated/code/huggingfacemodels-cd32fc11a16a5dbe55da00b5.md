@@ -9,11 +9,11 @@ source:
   external_id: "prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-03T03:45:14.450661+08:00"
+retrieved_at: "2026-12-04T03:45:12.960195+08:00"
 published_at: "2026-11-26T03:45:39.243523+08:00"
-summary: "采用三值量化的大规模文本生成模型 GGUF 版本，大幅压缩 27B 模型体量以降低本地推理门槛。"
+summary: "27B 参数的三值量化 GGUF 模型，通过极低比特压缩显著降低显存占用并保持生成质量。"
 why_it_matters: null
-tags: ["gguf", "quantization", "text-generation"]
+tags: ["GGUF", "三值量化"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

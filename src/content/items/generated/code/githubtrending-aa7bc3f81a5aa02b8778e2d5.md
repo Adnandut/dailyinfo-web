@@ -9,11 +9,11 @@ source:
   external_id: "cursor/plugins"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-03T03:45:01.302500+08:00"
+retrieved_at: "2026-12-04T03:45:02.366967+08:00"
 published_at: "2026-10-02T05:31:00.047781+08:00"
-summary: "定义Cursor插件规范并提供官方插件集合，帮助开发者扩展和定制AI编程体验。"
+summary: "Cursor 插件规范与官方插件集合，用于扩展 AI 编程编辑器生态。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "dlouapre/looped-transformers"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-03T03:45:35.373935+08:00"
+retrieved_at: "2026-12-04T03:45:34.256068+08:00"
 published_at: "2026-11-28T03:46:26.073576+08:00"
-summary: "循环Transformer的Docker化实现，通过层复用与迭代计算提升参数效率并探索更深推理。"
+summary: "探索循环式 Transformer 架构的容器化实现，通过参数复用提升深层推理效率与表示能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

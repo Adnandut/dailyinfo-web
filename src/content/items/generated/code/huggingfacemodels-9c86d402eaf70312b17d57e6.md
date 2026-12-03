@@ -9,11 +9,11 @@ source:
   external_id: "facebook/sam-3d-body-dinov3"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-03T03:45:14.450661+08:00"
+retrieved_at: "2026-12-04T03:45:12.960195+08:00"
 published_at: "2026-11-24T03:45:39.854026+08:00"
-summary: "Meta SAM 3D 人体模型，结合 DINOv3 实现高精度三维人体重建与分割。"
+summary: "基于 DINOv3 的 3D 人体建模模型，可从图像分割并重建三维人体结构与姿态。"
 why_it_matters: null
-tags: ["3d-human", "segmentation"]
+tags: ["3D人体", "分割重建"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-12-01", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-29", "code-2026-12-01", "code-2026-12-03", "code-2026-12-04"]
 ---

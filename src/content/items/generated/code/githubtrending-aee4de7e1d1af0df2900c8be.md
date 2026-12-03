@@ -9,11 +9,11 @@ source:
   external_id: "jingyaogong/minimind"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-03T03:45:01.302500+08:00"
+retrieved_at: "2026-12-04T03:45:02.366967+08:00"
 published_at: "2026-11-18T03:45:52.649993+08:00"
-summary: "提供从零开始、约两小时即可训练64M大语言模型的完整轻量方案，显著降低LLM训练门槛。"
+summary: "两小时从零训练64M大模型的轻量开源项目，降低大模型训练入门门槛。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

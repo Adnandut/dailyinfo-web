@@ -9,11 +9,11 @@ source:
   external_id: "waitinghere/Krea2T-Revamped"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-03T03:45:35.373935+08:00"
+retrieved_at: "2026-12-04T03:45:34.256068+08:00"
 published_at: "2026-11-19T03:47:39.415378+08:00"
-summary: "Krea2T-Revamped的改进版Gradio演示，聚焦更快的图像生成工作流与更友好的交互。"
+summary: "对 Krea2T 文生图工作流进行重构升级的演示，强调更灵活的参数控制与生成质量提升。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

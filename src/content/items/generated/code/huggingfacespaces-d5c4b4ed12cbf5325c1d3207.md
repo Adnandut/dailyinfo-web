@@ -9,11 +9,11 @@ source:
   external_id: "google/cellgemma"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-03T03:45:35.373935+08:00"
+retrieved_at: "2026-12-04T03:45:34.256068+08:00"
 published_at: "2026-12-03T03:45:46.381951+08:00"
-summary: "谷歌CellGemma的Gradio演示，将Gemma能力用于细胞与单细胞数据的理解与分析。"
+summary: "Google CellGemma 的细胞生物学模型交互演示，面向细胞状态理解与生物医学分析。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-03"]
+briefing_ids: ["code-2026-12-03", "code-2026-12-04"]
 ---
