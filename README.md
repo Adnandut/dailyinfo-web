@@ -183,12 +183,15 @@ npm run discord-bot    # conversational Discord agent (owner-only)
 | `ask <question>` | Q&A over the local corpus, answered in English with citations |
 | `fetch <query \| url \| doi>` | **paper agent**: search arXiv / Semantic Scholar / Crossref / Unpaywall, download the open-access PDF, extract text, produce a structured summary (Problem / Method / Key results / Limitations / Why it matters) |
 | `summarize <pdf>` | summarize a PDF from `runtime/papers/` (drop paywalled PDFs there manually) |
-| `weekly` | first-pass weekly AI-news recap from the last 7 daily `ai_news` briefings |
-| `zotero` / `ris` | save the last fetched paper to your Zotero library (local connector) / write a `.ris` citation file for Mendeley |
+| `zotero` / `ris` | save the last fetched paper to your Zotero library (local connector) / write a `.ris` citation file for Mendeley — works for paywalled papers too (metadata alone is enough) |
 
-Summary speed: papers are chunked at 12,000 chars and summarized in parallel batches
-(7 concurrent, terse notes), then merged — an 80K-char arXiv paper summarizes in
-~45 s. Tunable via `BOT_SUMMARY_CHUNK_CHARS` and `BOT_SUMMARY_CONCURRENCY`.
+Paper extraction: **LiteParse + OCRia-nano-1** (local CPU, when the Python package
+is installed) produces structured markdown — proper tables, and OCR for scanned
+PDFs — with pdf.js as the fallback (`BOT_PARSER=pdfjs` opts out). Summaries are
+chunked at 12,000 chars and run in parallel batches (7 concurrent), then merged —
+ tunable via `BOT_SUMMARY_CHUNK_CHARS` / `BOT_SUMMARY_CONCURRENCY`. Route the
+summarization to a different model with `BOT_SUMMARY_MODEL=provider:model` (e.g.
+`glm:glm-4-flash`) to spare the primary provider's daily quota.
 
 ### Discord agent (`npm run discord-bot`)
 
@@ -197,39 +200,34 @@ A conversational agent: the owner just talks to it — no slash commands. Requir
 Message Content intent enabled, and an invite with Send Messages / Create Public
 Threads / Send Messages in Threads / Add Reactions.
 
-- **Tool loop, not a command router**: the LLM plans step by step (up to 14 steps) over
-  the tools `fetch_paper`, `summarize_pdf`, `corpus_search`, `web_search`
-  (Sogou -> Bing -> DDG), `github_repo`, `zotero_save`, `ris_file`, `use_skill` —
-  observing each result before deciding the next step. One message like "find this
-  paper and save it to Zotero" becomes fetch -> save -> report on its own.
+- **Tool loop, not a command router**: the LLM plans step by step (up to 14 steps)
+  over `fetch_paper`, `summarize_pdf`, `corpus_search`, `web_search` (Sogou → Bing
+  → DDG), `github_repo`, `zotero_save`, `ris_file`, `digest_item`, `uni_fetch`,
+  `use_skill` — observing each result before deciding the next step. Concurrent
+  requests queue automatically and each still answers where it was asked.
+- **Digest-part threads**: paste `【Part N/M】` in a digest channel (optionally with
+  your question) and the agent opens/continues that part's thread — with the part's
+  exact content as context. Ordinal references ("explain 2") count **within the
+  part's sections**; a title written in your message always wins over context
+  titles. The thread's own starter content defines its scope (an old part thread
+  keeps its old day's papers).
+- **Missed-message catch-up**: messages sent while the gateway was down are not
+  replayed by Discord — on startup the agent scans the digest channels + their
+  threads for unanswered owner messages (48 h window) and responds in place.
+  Crash-proofing: network blips and publisher bot-checks are logged and survived,
+  never fatal.
 - **Liveness signals**: 👀 reaction when your message is seen, ⏳ + "typing…" while
-  working, ✅/⚠️ when finished. Replies land in a thread; long output is chunked to
-  Discord's 2,000-char limit.
-- **Thread context**: the agent reads the thread starter plus recent messages, so a
-  follow-up ("are we still able to apply?") resolves against the notice pasted earlier
-  instead of being answered cold.
+  working, ✅/⚠️ on completion. Catch-up responses are labeled
+  *(catch-up — answering an earlier request from while I was offline)*.
+- **Honest failure**: paywalled paper → the DOI + the university route, never an
+  invented answer. Out-of-range digest numbers → the digest size, not a guess.
 - **Skills** (`skills/*.md`): plain markdown files — a `When:` trigger line plus a
   procedure. The catalog is re-read every message; a matching skill is invoked
   mid-loop and followed with the regular tools. Ships with `deep-dive`,
   `digest-recap`, `compare-papers`; drop in a new file and it works on the next
   message (no restart, no code).
-- **Honest failure**: paywalled paper -> says so, gives the DOI, points at university
-  (WebVPN) access instead of inventing an answer from weak web results.
 - Runs only while the process is up: auto-starts at logon (Startup folder wrapper)
   and is revived by the daily task (see below) if it died.
-
-### Proxy & connectivity (single source of truth)
-
-`.env` `HTTPS_PROXY` drives everything — LLM calls, Discord REST, and git operations
-in spawned processes. Notes learned the hard way:
-
-- discord.js's gateway uses the `ws` package, which ignores env proxies — the agent
-  patches `https.request` to inject a proxy agent (`installProxyForWebSocket`).
-- Git has its **own** proxy setting (`git config http.proxy`) that overrides the
-  environment — keep it pointing at the same port as `.env`.
-- A standalone Clash core (`runtime/clash-standalone/`, built from the FlClash
-  subscription profile) serves as a fallback proxy (port 17890) when the FlClash UI
-  proxy is off; its auto-start wrapper is in the Startup folder.
 
 ### University access (your own session, local-only)
 
