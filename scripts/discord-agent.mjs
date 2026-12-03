@@ -863,17 +863,31 @@ async function resolveDigestPart(channel, category, partNo, partTotal) {
     if (partNo > parts.length) return { thread: null, created: false, content: '', date };
     const content = parts[partNo - 1];
     const nameNeedle = `Part ${partNo}/`;
+    // Prefer the NEWEST matching thread: part labels repeat across days,
+    // and two same-named threads used to make the routing flip-flop.
+    const candidates = [];
     try {
       const active = await channel.threads.fetchActive();
-      const found = active.threads?.find((t) => t.name.includes(nameNeedle));
-      if (found) return { thread: found, created: false, content, date };
+      for (const t of (active.threads ?? [])) if (t.name.includes(nameNeedle)) candidates.push(t);
     } catch { }
     try {
-      const archived = await channel.threads.fetchArchived({ limit: 50 });
-      const found = archived.threads?.find((t) => t.name.includes(nameNeedle));
-      if (found) return { thread: found, created: false, content, date };
+      const archived = await channel.threads.fetchArchived({ limit: 100 });
+      for (const t of (archived.threads ?? [])) if (t.name.includes(nameNeedle)) candidates.push(t);
     } catch { }
-    const created = await channel.threads.create({ name: `【Part ${partNo}/${partTotal}】`, autoArchiveDuration: 4320 });
+    candidates.sort((a, b) => (BigInt(a.id) > BigInt(b.id) ? -1 : 1));
+    if (candidates.length) {
+      const found = candidates[0];
+      // The thread's own starter message is its source of truth for the
+      // part content (an old thread keeps its old day's context).
+      let threadContent = content;
+      try {
+        const msgs = await found.messages.fetch({ limit: 50 });
+        const starter = [...msgs.values()].sort((a, b) => (BigInt(a.id) < BigInt(b.id) ? -1 : 1))[0];
+        if (starter?.content?.trim()) threadContent = starter.content;
+      } catch { }
+      return { thread: found, created: false, content: threadContent, date };
+    }
+    const created = await channel.threads.create({ name: `【Part ${partNo}/${partTotal} · ${date}】`, autoArchiveDuration: 4320 });
     return { thread: created, created: true, content, date };
   } catch (error) {
     console.error('[discord-agent] part resolution failed:', error.message);
