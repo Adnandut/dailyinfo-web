@@ -865,7 +865,31 @@ async function findOpenPdf(paper) {
     return '';
   }
 
+let liteParseUsable; // cached probe result (undefined = not checked yet)
+
+/** Local LiteParse extraction (markdown structure + OCR for scans), via the
+ * Python package. Returns "" when unavailable (then pdf.js takes over).
+ * BOT_PARSER=pdfjs opts out. */
+function liteParseExtract(filePath) {
+  if (process.env.BOT_PARSER === 'pdfjs') return '';
+  if (liteParseUsable === false) return '';
+  const scriptPath = join(repo, 'scripts', 'liteparse-extract.py');
+  if (!existsSync(scriptPath)) { liteParseUsable = false; return ''; }
+  const result = spawnSync('python', [scriptPath, filePath], {
+    encoding: 'utf8',
+    timeout: 240_000,
+    env: { ...process.env, PYTHONIOENCODING: 'utf-8' },
+    windowsHide: true,
+  });
+  if (result.status === 3) { liteParseUsable = false; return ''; } // package absent
+  if (result.status !== 0 || !result.stdout || result.stdout.length < 200) return '';
+  liteParseUsable = true;
+  return result.stdout.replace(/^\uFEFF/, '').trim();
+}
+
 async function extractPdfText(filePath) {
+  const lite = liteParseExtract(filePath);
+  if (lite && lite.length >= 200) return lite;
   const pdfjs = await import('pdfjs-dist/legacy/build/pdf.mjs');
   // verbosity 0: suppress pdf.js warnings (standardFontDataUrl noise) — they
   // are cosmetic and were leaking into agent replies in Discord.
