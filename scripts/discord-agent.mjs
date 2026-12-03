@@ -769,7 +769,7 @@ async function runTool(tool, argument, ctx) {
       const tokens = String(argument ?? '').trim().split(/\s+/).filter(Boolean);
       const number = Number([...tokens].reverse().find((t) => /^\d+$/.test(t)));
       if (!number) return 'DIGEST_ITEM: no item number given. Usage: digest_item "[category] <number>".';
-      const explicit = tokens.find((t) => /^(papers|arxiv|ai_news|ai-news|code|resource)$/i.test(t));
+      const explicit = tokens.find((t) => /^(papers|arxiv|ai_news|ai-news|code|resource|funding)$/i.test(t));
       const sectionHint = (tokens.find((t) => !/^\d+$/.test(t) && t !== explicit) ?? '').toLowerCase();
       const categories = explicit ? [explicit.replace('-', '_')] : (sectionHint ? ['papers', 'arxiv'] : ['arxiv', 'papers']);
       const found = [];
@@ -841,7 +841,7 @@ function adoptDownloadedPdf(sinceTs, slug) {
   return outPath;
 }
 
-const CHANNEL_CATEGORY = { papers: 'papers', arxiv: 'arxiv', code: 'code', resources: 'resource', 'ai-news': 'ai_news' };
+const CHANNEL_CATEGORY = { papers: 'papers', arxiv: 'arxiv', code: 'code', resources: 'resource', 'ai-news': 'ai_news' , funding: 'funding' };
 
 function categoryFromChannelName(name) {
   return CHANNEL_CATEGORY[name] ?? 'papers';

@@ -44,6 +44,7 @@ const CATEGORIES = [
   { id: 'ai_news', label: 'AI News', slug: 'ai-news' },
   { id: 'code', label: 'Code', slug: 'code' },
   { id: 'resource', label: 'Resource', slug: 'resource' },
+  { id: 'funding', label: 'Funding', slug: 'funding' },
 ];
 const WEBHOOK_ENV = {
   papers: 'DISCORD_WEBHOOK_PAPERS',
@@ -51,6 +52,7 @@ const WEBHOOK_ENV = {
   ai_news: 'DISCORD_WEBHOOK_AI_NEWS',
   code: 'DISCORD_WEBHOOK_CODE',
   resource: 'DISCORD_WEBHOOK_RESOURCE',
+  funding: 'DISCORD_WEBHOOK_FUNDING',
 };
 
 const args = process.argv.slice(2);
