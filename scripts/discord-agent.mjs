@@ -96,8 +96,9 @@ function chunkText(text) {
  * thread (in channel context); everything else lands inside the thread.
  * progress() edits the acknowledgment so the channel stays clean. */
 class DiscordIO {
-  constructor(message, forcedChannel = null) {
+  constructor(message, forcedChannel = null, opts = {}) {
     this.message = message;
+    this.catchUpNote = !!opts.catchUp; // labels responses to outages-era asks
     this.forcedChannel = forcedChannel; // e.g. the thread under a replied-to digest part
     this.ackMessage = null; // NB: never name this `ack` — it shadows the ack() method
     this.thread = forcedChannel;
@@ -953,7 +954,7 @@ export async function agentHandle(text, io) {
     // Skills drive long multi-phase workflows — give them headroom.
     if (decision.tool === 'use_skill') maxSteps = Math.max(maxSteps, 14);
 
-    const label = `⏳ ${decision.tool}${decision.argument ? `: ${clip(decision.argument, 100)}` : ''}…`;
+    const label = `${io.catchUpNote ? '🕓 *(catch-up — answering an earlier request from while I was offline)* ' : ''}⏳ ${decision.tool}${decision.argument ? `: ${clip(decision.argument, 100)}` : ''}…`;
     if (!acked) { await io.ack(label); acked = true; }
     else await io.progress(label);
 
@@ -1057,7 +1058,7 @@ function main() {
   client.on(Events.ShardError, (error, shardId) => {
     console.error(`[discord-agent] shard ${shardId} error:`, error.message);
   });
-  async function handleOwnerMessage(message) {
+  async function handleOwnerMessage(message, opts = {}) {
     try {
       if (!isOwner(message)) return;
       // "【Part N/M】" pasted in a digest channel = the conversation home for
@@ -1093,7 +1094,7 @@ function main() {
         return;
       }
       console.log(`[discord-agent] ${message.author.username} in #${message.channel.name ?? 'dm'}: ${clip(text, 100)}`);
-      const io = new DiscordIO(message, forcedChannel);
+      const io = new DiscordIO(message, forcedChannel, opts);
       await io.tryReact('👀'); // instant "agent is alive" signal
       try {
         await agentHandle(text, io);
@@ -1150,7 +1151,7 @@ async function catchUpMissed(client) {
         if (m.author.bot || !isOwner(m)) continue;
         if (m.createdTimestamp < Date.now() - 48 * 3600_000) continue;
         console.log(`[discord-agent] catching up on a missed message in #${channel.name}`);
-        await handleOwnerMessage(m);
+        await handleOwnerMessage(m, { catchUp: true });
       }
     }
   } catch (error) {
