@@ -9,11 +9,11 @@ source:
   external_id: "alesha-pro/Looped-Qwen3.8-Flash-Next"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-04T03:45:12.960195+08:00"
+retrieved_at: "2026-12-05T03:45:31.880260+08:00"
 published_at: "2026-12-04T03:45:40.708281+08:00"
-summary: "基于 Qwen3.8 Flash 的循环迭代式实验模型，探索高效推理与新型解码结构。"
+summary: "在 Qwen3.8-Flash-Next 上引入循环（Looped）结构的实验性变体，探索以迭代计算换取更强推理表现。"
 why_it_matters: null
-tags: ["实验模型", "高效推理"]
+tags: ["实验模型", "循环结构"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04"]
+briefing_ids: ["code-2026-12-04", "code-2026-12-05"]
 ---

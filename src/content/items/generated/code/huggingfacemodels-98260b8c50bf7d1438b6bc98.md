@@ -9,11 +9,11 @@ source:
   external_id: "openbmb/MiniCPM5-15B-A2.5B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-04T03:45:12.960195+08:00"
+retrieved_at: "2026-12-05T03:45:31.880260+08:00"
 published_at: "2026-12-04T03:45:40.708281+08:00"
-summary: "15B 总参、2.5B 激活的稀疏文本生成模型，在性能与推理成本间取得平衡。"
+summary: "MiniCPM5 15B 总参、2.5B 激活的 MoE 文本模型，以端侧友好的激活规模实现高效语言生成。"
 why_it_matters: null
-tags: ["文本生成", "稀疏模型"]
+tags: ["MiniCPM", "MoE", "端侧部署"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04"]
+briefing_ids: ["code-2026-12-04", "code-2026-12-05"]
 ---

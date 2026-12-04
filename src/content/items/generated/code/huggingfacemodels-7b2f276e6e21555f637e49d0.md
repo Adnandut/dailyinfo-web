@@ -9,11 +9,11 @@ source:
   external_id: "baidu/Unlimited-SVG"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-04T03:45:12.960195+08:00"
+retrieved_at: "2026-12-05T03:45:31.880260+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "百度推出的图像/文本到 SVG 生成模型，可输出复杂且可无限延展的矢量图形代码。"
+summary: "百度 Unlimited-SVG 多模态模型，可从图像或文本输入生成可编辑、可无限缩放的 SVG 矢量图形。"
 why_it_matters: null
-tags: ["SVG生成", "矢量图"]
+tags: ["SVG", "多模态", "百度"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
 ---

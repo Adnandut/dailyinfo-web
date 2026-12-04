@@ -9,11 +9,11 @@ source:
   external_id: "thinkingmachines/Inkling-2-Mini"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-04T03:45:12.960195+08:00"
+retrieved_at: "2026-12-05T03:45:31.880260+08:00"
 published_at: "2026-11-24T03:45:39.854026+08:00"
-summary: "轻量级多模态图文理解模型，以 Mini 规模实现高质量的视觉语言推理与问答能力。"
+summary: "Thinking Machines 的轻量多模态模型 Inkling-2-Mini，以 mini 体量提供图文理解与推理，超过 30 万次下载验证其落地热度。"
 why_it_matters: null
 tags: ["多模态", "轻量模型"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
 ---
