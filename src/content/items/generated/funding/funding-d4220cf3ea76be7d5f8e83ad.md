@@ -14,5 +14,5 @@ summary: "各有关单位和专家可通过注册链接报名参加2026年4月20
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-04"]
+briefing_ids: ["funding-2026-12-04", "funding-2026-12-05"]
 ---

@@ -14,5 +14,5 @@ summary: "考生需按要求参加国家科技基础条件平台中心2026年度
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-04"]
+briefing_ids: ["funding-2026-12-04", "funding-2026-12-05"]
 ---

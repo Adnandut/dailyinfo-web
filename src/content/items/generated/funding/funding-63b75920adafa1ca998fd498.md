@@ -14,5 +14,5 @@ summary: "国家自然科学基金委员会完成门户网站及官方微信公�
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-03", "funding-2026-12-04"]
+briefing_ids: ["funding-2026-12-03", "funding-2026-12-04", "funding-2026-12-05"]
 ---
