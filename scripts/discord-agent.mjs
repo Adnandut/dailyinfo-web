@@ -860,7 +860,7 @@ function adoptDownloadedPdf(sinceTs, slug) {
   return outPath;
 }
 
-const CHANNEL_CATEGORY = { papers: 'papers', arxiv: 'arxiv', code: 'code', resources: 'resource', 'ai-news': 'ai_news' , funding: 'funding' };
+const CHANNEL_CATEGORY = { papers: 'papers', arxiv: 'arxiv', axiv: 'arxiv', code: 'code', resources: 'resource', 'ai-news': 'ai_news' , funding: 'funding' };
 
 function categoryFromChannelName(name) {
   return CHANNEL_CATEGORY[name] ?? 'papers';
@@ -1104,9 +1104,10 @@ function main() {
       let partRequest = '';
       let partLabeled = false;
       const partMatch = message.content.match(/【Part (\d+)\/(\d+)】\s*([\s\S]*)/);
-      if (!message.channel.isThread() && partMatch && /papers|arxiv|code|resources|ai-news/.test(message.channel.name)) {
+      const channelCategory = CHANNEL_CATEGORY[message.channel.name];
+      if (!message.channel.isThread() && partMatch && channelCategory) {
         partLabeled = true;
-        const category = message.channel.name.replace('resources', 'resource').replace('ai-news', 'ai_news');
+        const category = channelCategory;
         const part = await resolveDigestPart(message.channel, category, Number(partMatch[1]), Number(partMatch[2]));
         if (part.thread) {
           forcedChannel = part.thread;
