@@ -15,5 +15,5 @@ summary: "轻量级多模态图文理解模型，以 Mini 规模实现高质量�
 why_it_matters: null
 tags: ["多模态", "轻量模型"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

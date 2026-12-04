@@ -15,5 +15,5 @@ summary: "NVIDIA 30B MoE 文生图模型，通过稀疏激活在控制算力成�
 why_it_matters: null
 tags: ["MoE", "文生图"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

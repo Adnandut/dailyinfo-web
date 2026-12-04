@@ -15,5 +15,5 @@ summary: "Qwen3.8-27B的NariQ GGUF量化版，面向高效本地多模态图文�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-30"]
+briefing_ids: ["code-2026-11-30"]
 ---

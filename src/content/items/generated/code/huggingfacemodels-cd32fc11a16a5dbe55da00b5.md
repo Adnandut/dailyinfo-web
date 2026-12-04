@@ -15,5 +15,5 @@ summary: "27B 参数的三值量化 GGUF 模型，通过极低比特压缩显著
 why_it_matters: null
 tags: ["GGUF", "三值量化"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

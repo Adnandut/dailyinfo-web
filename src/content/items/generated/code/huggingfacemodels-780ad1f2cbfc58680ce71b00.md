@@ -15,5 +15,5 @@ summary: "MAGI-2 预览版，支持图像与文本联合驱动的视频生成，
 why_it_matters: null
 tags: ["multimodal", "video-generation"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

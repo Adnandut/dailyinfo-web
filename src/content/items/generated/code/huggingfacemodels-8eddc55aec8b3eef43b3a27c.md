@@ -15,5 +15,5 @@ summary: "Kandinsky 图像超分辨率模型，专注高保真细节复原与低
 why_it_matters: null
 tags: ["图像增强", "超分辨率"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-28", "code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---
