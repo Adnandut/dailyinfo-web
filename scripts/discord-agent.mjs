@@ -543,6 +543,24 @@ function loadSkills() {
  * Handles three failure shapes seen in the wild: chatty wrappers, raw
  * newlines inside strings, and JSON truncated by the token cap (unclosed
  * string — recover the payload instead of leaking the wrapper). */
+/** Retry a call on network-level errors (proxy flap, socket drop). HTTP
+ * errors (quota, auth) carry a status in the message and fail over inside
+ * the model chain instead. */
+async function withNetworkRetry(fn, attempts = 3) {
+  let lastError;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    try {
+      return await fn();
+    } catch (error) {
+      lastError = error;
+      const message = String(error?.message ?? '');
+      const network = /fetch failed|socket|timeout|ECONN|ETIMEDOUT|EAI_AGAIN|network/i.test(message);
+      if (!network || attempt === attempts) throw error;
+      await new Promise((resolveDelay) => setTimeout(resolveDelay, 4000 * attempt));
+    }
+  }
+  throw lastError;
+}
 export function parseDecision(raw) {
   const cleaned = String(raw ?? '').replace(/```json|```/g, '').trim();
   const start = cleaned.indexOf('{');
@@ -715,10 +733,10 @@ async function runTool(tool, argument, ctx) {
       // Long-form generation for skill rewrites: the loop's decision JSON is
       // too small for whole articles, so this tool generates from the full
       // conversation context with a large budget and writes the file.
-      const generated = await chat(
+      const generated = await withNetworkRetry(() => chat(
         [...messages, { role: 'user', content: 'Now produce the FINAL article exactly as instructed. Output ONLY the article markdown — no commentary, no code fences.' }],
         { maxTokens: 4000, temperature: 0.3 },
-      );
+      ));
       const safeName = (String(argument ?? '').trim() || `weekly_recap_${new Date().toISOString().slice(0, 10)}_polished.md`)
         .replace(/[^\w.-]/g, '');
       const outDir = join(repo, 'runtime', 'briefings', 'weekly');
@@ -953,7 +971,11 @@ export async function agentHandle(text, io) {
   for (let step = 1; step <= maxSteps; step++) {
     // 900 tokens: long answers (a digest part, a short recap) must fit — a
     // truncated decision JSON used to leak raw into the chat.
-    const raw = await chat(messages, { maxTokens: 900, temperature: 0 });
+    // Network retry: a 5-10s proxy blip during the decision call used to kill
+    // the whole request (user-visible ⚠️ fetch failed). Retry network-level
+    // errors with a short backoff; HTTP errors (quota etc.) fail over inside
+    // the chain and are not retried here.
+    const raw = await withNetworkRetry(() => chat(messages, { maxTokens: 900, temperature: 0 }));
     const decision = parseDecision(raw);
 
     if (decision.answer !== undefined) {
