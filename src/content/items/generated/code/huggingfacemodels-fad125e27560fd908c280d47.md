@@ -15,5 +15,5 @@ summary: "通用文本生成模型，主打高质量内容创作与开放域对�
 why_it_matters: null
 tags: ["对话", "文本生成"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---

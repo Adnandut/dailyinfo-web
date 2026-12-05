@@ -15,5 +15,5 @@ summary: "Thinking Machines 的轻量多模态模型 Inkling-2-Mini，以 mini �
 why_it_matters: null
 tags: ["多模态", "轻量模型"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
 ---

@@ -15,5 +15,5 @@ summary: "prism-ml 的三值（Ternary）量化 27B GGUF 文本生成模型，�
 why_it_matters: null
 tags: ["GGUF", "三值量化", "文本生成"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
 ---

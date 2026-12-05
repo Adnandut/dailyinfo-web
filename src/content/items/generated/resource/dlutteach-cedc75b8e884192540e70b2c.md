@@ -14,5 +14,5 @@ summary: "相关教学单位或教师需按通知要求征集并报送“双千�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-29", "resource-2026-11-30", "resource-2026-12-01", "resource-2026-12-02", "resource-2026-12-03", "resource-2026-12-04", "resource-2026-12-05"]
+briefing_ids: ["resource-2026-11-30", "resource-2026-12-01", "resource-2026-12-02", "resource-2026-12-03", "resource-2026-12-04", "resource-2026-12-05"]
 ---

@@ -15,5 +15,5 @@ summary: "MINIMAX-H3 Ref2VA的增强版Gradio演示，支持基于参考条件�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01"]
 ---

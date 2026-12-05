@@ -15,5 +15,5 @@ summary: "708B总参、41B激活的GigaChat4稀疏MoE文本生成模型，兼顾
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30"]
+briefing_ids: ["code-2026-11-30"]
 ---

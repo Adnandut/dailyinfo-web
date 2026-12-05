@@ -15,5 +15,5 @@ summary: "聚焦高质量推理能力，提供经过过滤的万级推理样本�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-12-01"]
+briefing_ids: ["code-2026-12-01"]
 ---

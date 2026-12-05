@@ -15,5 +15,5 @@ summary: "Inkling-2-Mini 的无审查 GGUF 量化多模态版本，面向本地�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
 ---

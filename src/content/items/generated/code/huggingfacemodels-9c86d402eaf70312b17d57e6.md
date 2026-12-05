@@ -15,5 +15,5 @@ summary: "基于 DINOv3 的 3D 人体建模模型，可从图像分割并重建�
 why_it_matters: null
 tags: ["3D人体", "分割重建"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-12-01", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-12-01", "code-2026-12-03", "code-2026-12-04"]
 ---

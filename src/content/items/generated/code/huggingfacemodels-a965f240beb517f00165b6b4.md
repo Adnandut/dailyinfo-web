@@ -15,5 +15,5 @@ summary: "轻量级 OCR 模型，面向文档图像的高效文字识别与结�
 why_it_matters: null
 tags: ["image-to-text", "ocr"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

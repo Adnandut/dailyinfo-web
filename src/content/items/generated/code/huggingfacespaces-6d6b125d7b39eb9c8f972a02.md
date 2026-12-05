@@ -15,5 +15,5 @@ summary: "LTX-2.3-10Eros 视频生成演示，基于 LTX 模型实现文生视�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-12-04", "code-2026-12-05"]
 ---

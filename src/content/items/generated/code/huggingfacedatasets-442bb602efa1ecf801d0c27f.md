@@ -15,5 +15,5 @@ summary: "基于 DeepSeek-V4.1 Flash 与 Nemotron 的竞赛编程蒸馏模型，
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03"]
 ---

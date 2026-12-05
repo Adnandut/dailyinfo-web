@@ -15,5 +15,5 @@ summary: "Lightricks 的 LTX-2.5 图生视频模型，支持高质量、时序�
 why_it_matters: null
 tags: ["图生视频", "生成式视频"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-29", "code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
 ---
