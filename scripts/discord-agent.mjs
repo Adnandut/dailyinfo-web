@@ -653,6 +653,9 @@ async function runTool(tool, argument, ctx) {
       return `Fetched "${fetchedTitle}". The full summary is ALREADY delivered above — do NOT call summarize_pdf for it again.`;
     }
     case 'summarize_pdf': {
+      // Set expectations: a full paper (13 chunks, parallel notes + merge)
+      // takes 2-4 minutes - the ack alone looks like it is stuck.
+      await io.send('⏳ full-paper summaries take 2-4 minutes — the summary will be posted right here when done.');
       // If the runtime copy is missing, adopt the newest PDF from Downloads
       // (the manual-download flow may have landed it there after the watch
       // window closed).
