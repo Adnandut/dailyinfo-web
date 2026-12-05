@@ -9,11 +9,11 @@ source:
   external_id: "kandinskylab/Kandinsky-ImageSR-2.0"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-05T03:45:31.880260+08:00"
+retrieved_at: "2026-12-06T03:45:09.302966+08:00"
 published_at: "2026-11-28T03:46:26.073576+08:00"
-summary: "Kandinsky-ImageSR-2.0 图像超分模型，基于生成先验把低分辨率图像还原为细节丰富的高保真大图。"
+summary: "Kandinsky 图像超分 2.0，面向高保真图像放大与细节增强。"
 why_it_matters: null
-tags: ["图像到图像", "图像超分"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
 ---

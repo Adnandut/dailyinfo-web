@@ -9,11 +9,11 @@ source:
   external_id: "google/medgemma-2-26B-A4B-it"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-05T03:45:31.880260+08:00"
+retrieved_at: "2026-12-06T03:45:09.302966+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "Google MedGemma 2 的 26B 稀疏（A4B）医疗多模态指令模型，面向医学影像与临床文本的联合理解。"
+summary: "MedGemma 2 26B-A4B 医疗多模态指令模型，聚焦医学图像理解与临床文本问答。"
 why_it_matters: null
-tags: ["MoE", "医疗AI", "多模态"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
 ---

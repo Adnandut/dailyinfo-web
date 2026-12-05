@@ -9,11 +9,11 @@ source:
   external_id: "google/medgemma-2-E4B-it"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-05T03:45:31.880260+08:00"
+retrieved_at: "2026-12-06T03:45:09.302966+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "MedGemma 2 的轻量 E4B 任意模态（any-to-any）医疗模型，支持多模态医疗输入的理解与生成式输出。"
+summary: "MedGemma 2 E4B 医疗多模态任意到任意模型，支持跨模态医学理解与生成式辅助。"
 why_it_matters: null
-tags: ["任意模态", "医疗AI"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
 ---

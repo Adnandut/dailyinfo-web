@@ -9,11 +9,11 @@ source:
   external_id: "ibm-granite/granite-docling-v2-playground"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-05T03:45:53.996259+08:00"
+retrieved_at: "2026-12-06T03:45:24.523205+08:00"
 published_at: "2026-12-04T03:45:40.708281+08:00"
-summary: "IBM Granite Docling v2 文档处理 playground，提供文档解析、结构化抽取与多模态理解能力。"
+summary: "IBM Granite Docling v2 的交互式试验场，面向文档解析、结构化转换与多模态文档理解。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
 ---

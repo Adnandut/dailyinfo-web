@@ -9,11 +9,11 @@ source:
   external_id: "harness-hub/UltraTerminal"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-05T03:45:42.293545+08:00"
+retrieved_at: "2026-12-06T03:45:18.734309+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "提供高效终端工作台，集成命令管理与多任务操作，提升开发运维的命令行效率。"
+summary: "提供增强型终端交互与工作流管理能力，优化开发者的命令行操作体验。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
 ---

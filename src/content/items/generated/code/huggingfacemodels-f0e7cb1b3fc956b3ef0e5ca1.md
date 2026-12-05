@@ -9,11 +9,11 @@ source:
   external_id: "unsloth/Qwen4-35B-A3B-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-05T03:45:31.880260+08:00"
+retrieved_at: "2026-12-06T03:45:09.302966+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "unsloth 将 Qwen4-35B-A3B 量化为 GGUF 格式，支持在本地 CPU 或低显存环境中运行稀疏 MoE 多模态推理。"
+summary: "Qwen4-35B-A3B 的 GGUF 量化版，借助 Unsloth 优化实现低显存本地多模态推理与高吞吐部署。"
 why_it_matters: null
-tags: ["GGUF", "本地部署", "量化"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
 ---

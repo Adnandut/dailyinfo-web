@@ -9,11 +9,11 @@ source:
   external_id: "mistralai/Mistral-Multimodal-Embed-1B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-05T03:45:31.880260+08:00"
+retrieved_at: "2026-12-06T03:45:09.302966+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "Mistral 的 1B 多模态嵌入模型，将图文统一映射到同一向量空间，服务跨模态检索与特征提取。"
+summary: "Mistral 多模态嵌入 1B 模型，面向图文统一表征与跨模态检索、聚类。"
 why_it_matters: null
-tags: ["Mistral", "多模态嵌入", "检索"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
 ---
