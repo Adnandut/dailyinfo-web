@@ -6,8 +6,9 @@
  * import busts the module cache) so code updates and newly synced corpus
  * days apply without restarting the front-end.
  */
-import { dirname, resolve } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { mkdirSync, writeFileSync } from 'node:fs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = resolve(here, '..');
@@ -35,17 +36,28 @@ export function createJobRunner() {
 
   /** Submit a command; returns the job object (log/status/result) and a
    * `done` promise that resolves with the finished job. */
+  /** Heartbeat for deploy safety: runtime/agent-jobs-status.json tells any
+   * restart process whether work is in flight (busy) or idle. */
+  function writeStatus(busy, command) {
+    try {
+      const statusPath = join(repo, 'runtime', 'agent-jobs-status.json');
+      mkdirSync(dirname(statusPath), { recursive: true });
+      writeFileSync(statusPath, JSON.stringify({ busy, command: command ?? null, at: new Date().toISOString() }, null, 2) + '\n', 'utf8');
+    } catch { /* status is best-effort */ }
+  }
+
   function submit(command) {
     const job = { id: ++counter, command, status: 'running', log: [], result: '', done: null };
     job.done = new Promise((resolve) => { job._resolve = resolve; });
     jobs.set(job.id, job);
+    writeStatus(true, command);
     queue.push(job);
     pump();
     return job;
   }
 
   function pump() {
-    if (active || !queue.length) return;
+    if (active || !queue.length) { if (!active && queue.length) writeStatus(false, null); return; }
     active = queue.shift();
     process.stdout.write = (...args) => routed(origOut, ...args);
     process.stderr.write = (...args) => routed(origErr, ...args);
@@ -59,6 +71,7 @@ export function createJobRunner() {
         active.status = 'error';
         active.result = error.message;
       } finally {
+        writeStatus(false, active.command);
         origOut(`[jobs] job ${active.id} ${active.status}\n`);
         process.stdout.write = origOut;
         process.stderr.write = origErr;
