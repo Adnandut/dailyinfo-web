@@ -913,7 +913,9 @@ const SUMMARY_MODEL_CHAIN = (process.env.BOT_SUMMARY_MODEL ?? '')
 const summaryModels = () => (SUMMARY_MODEL_CHAIN.length ? { models: SUMMARY_MODEL_CHAIN } : {});
 const SUMMARIZE_SYSTEM =
   'You summarize academic papers in precise, plain English for a researcher. ' +
-  'Base everything strictly on the provided text; never invent results.';
+  'Base everything strictly on the provided text; never invent results. ' +
+    'Always close with an explicit limitations-and-gaps assessment: what the authors acknowledged, what they did not, and which claims outrun the presented evidence. ' +
+    'Distinguish field-standard constraints (normal for this kind of study) from genuine weaknesses.';
 
 async function summarizeText(text) {
   const chunks = splitChunks(text, SUMMARY_CHUNK_CHARS).slice(0, SUMMARY_MAX_CHUNKS);
@@ -922,7 +924,7 @@ async function summarizeText(text) {
     return chat(
       [
         { role: 'system', content: SUMMARIZE_SYSTEM },
-        { role: 'user', content: `Summarize this paper text. Structure:\n**Problem** / **Method** / **Key results** (with numbers when present) / **Limitations** / **Why it matters**.\n\n${chunks[0]}` },
+        { role: 'user', content: `Summarize this paper text. Structure:\n**Problem** / **Method** / **Key results** (with numbers when present) / **Limitations** - split into (a) stated by the authors and (b) evident from the text but not addressed / **Gaps & open questions** (missing baselines, dataset scope, generalization limits - only if evident) / **Why it matters**.\n\n${chunks[0]}` },
       ],
       { maxTokens: 2048, temperature: 0.2, ...summaryModels() },
     );
@@ -930,7 +932,7 @@ async function summarizeText(text) {
   const notes = [];
   const notePrompt = (chunk) => [
     { role: 'system', content: SUMMARIZE_SYSTEM },
-    { role: 'user', content: `Extract the key claims, methods and numbers from this section of a paper. Be terse bullet points.\n\n${chunk}` },
+    { role: 'user', content: `Extract the key claims, methods, numbers AND any limitations, caveats, or weak spots (missing comparisons, narrow datasets, overclaims) from this section of a paper. Be terse bullet points.\n\n${chunk}` },
   ];
   for (let index = 0; index < chunks.length; index += SUMMARY_CONCURRENCY) {
     const batch = chunks.slice(index, index + SUMMARY_CONCURRENCY);
@@ -947,7 +949,7 @@ async function summarizeText(text) {
       { role: 'system', content: SUMMARIZE_SYSTEM },
       {
         role: 'user',
-        content: `These are section notes from one paper${truncated ? ' (text was truncated; later sections like references may be missing)' : ''}. Write the final summary. Structure:\n**Problem** / **Method** / **Key results** (numbers when present) / **Limitations** / **Why it matters**.\n\n${notes.join('\n\n')}`,
+        content: `These are section notes from one paper${truncated ? ' (text was truncated; later sections like references may be missing)' : ''}. Write the final summary. Structure:\n**Problem** / **Method** / **Key results** (numbers when present) / **Limitations & gaps** - split into (a) stated by the authors and (b) evident but unaddressed (missing baselines, narrow datasets, overclaiming); mark each Major or Minor / **What survives scrutiny** (the core findings that hold) / **Why it matters**.\n\n${notes.join('\n\n')}`,
       },
     ],
     { maxTokens: 2048, temperature: 0.2, ...summaryModels() },
