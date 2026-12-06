@@ -14,5 +14,5 @@ summary: "符合条件的青年科研人员可申请国家自然科学基金委�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-11-30", "resource-2026-12-01"]
+briefing_ids: ["resource-2026-12-01"]
 ---

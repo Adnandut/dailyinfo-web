@@ -15,5 +15,5 @@ summary: "汇集网络安全领域的数据与知识资源，服务于威胁检�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
 ---

@@ -15,5 +15,5 @@ summary: "Best Face Swap 的 Gradio 应用，提供快速、逼真且易用的�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
 ---

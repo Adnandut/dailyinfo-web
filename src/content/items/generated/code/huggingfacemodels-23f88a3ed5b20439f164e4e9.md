@@ -15,5 +15,5 @@ summary: "Inkling-2-Mini 的 GGUF 量化版，使轻量多模态模型可在本�
 why_it_matters: null
 tags: ["GGUF", "本地部署", "量化"]
 language: "zh-CN"
-briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
 ---

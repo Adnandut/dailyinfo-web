@@ -15,5 +15,5 @@ summary: "inworld/voice-isolator 是音频到音频的语音隔离模型，可�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-30", "code-2026-12-01"]
+briefing_ids: ["code-2026-12-01"]
 ---

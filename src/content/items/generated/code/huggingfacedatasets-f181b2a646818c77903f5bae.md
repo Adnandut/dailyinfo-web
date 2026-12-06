@@ -15,5 +15,5 @@ summary: "面向医疗场景的安全守护模型，聚焦医疗问答中的风�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-30", "code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-12-01", "code-2026-12-02"]
 ---

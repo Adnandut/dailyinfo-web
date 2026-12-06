@@ -15,5 +15,5 @@ summary: "baidu/ERNIE-5.5-Flash-Preview 是 ERNIE 5.5 Flash 预览版文本生�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-30", "code-2026-12-01"]
+briefing_ids: ["code-2026-12-01"]
 ---

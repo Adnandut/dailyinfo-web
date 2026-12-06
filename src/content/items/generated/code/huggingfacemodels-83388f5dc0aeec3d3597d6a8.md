@@ -15,5 +15,5 @@ summary: "inclusionAI/Ling-3.2-air 是轻量级语言模型，强调高效推理
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-11-30", "code-2026-12-01"]
+briefing_ids: ["code-2026-12-01"]
 ---
