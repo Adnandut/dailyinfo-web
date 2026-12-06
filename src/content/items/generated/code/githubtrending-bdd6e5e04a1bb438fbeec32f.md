@@ -9,11 +9,11 @@ source:
   external_id: "unslothai/unsloth"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-06T03:45:02.660505+08:00"
+retrieved_at: "2026-12-07T03:45:02.728668+08:00"
 published_at: "2026-12-06T03:45:33.793890+08:00"
-summary: "unsloth 提供本地 UI 来运行和训练 LLM 与扩散模型，支持 GGUF、MLX 及多种新模型。"
+summary: "unsloth 提供本地运行与训练 LLM/扩散模型的 UI，兼容 GGUF、MLX 及 Qwen、DeepSeek、Gemma、FLUX 等模型。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-07"]
 ---

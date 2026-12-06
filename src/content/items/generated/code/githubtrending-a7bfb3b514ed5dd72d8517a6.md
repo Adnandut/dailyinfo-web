@@ -9,11 +9,11 @@ source:
   external_id: "Niko1221/Strata"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-06T03:45:02.660505+08:00"
+retrieved_at: "2026-12-07T03:45:02.728668+08:00"
 published_at: "2026-12-06T03:45:33.793890+08:00"
-summary: "Strata 支持在 Windows、Linux、Mac 消费级硬件上一键运行大 AI 模型，并兼容 Intel、AMD、Nvidia 和 Apple 硬件。"
+summary: "Strata 是一键跨平台部署大模型的推理引擎，兼容 Intel、AMD、Nvidia 与 Apple 消费级硬件。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-07"]
 ---

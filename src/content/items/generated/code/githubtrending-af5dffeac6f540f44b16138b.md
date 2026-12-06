@@ -9,11 +9,11 @@ source:
   external_id: "andrewyng/openworker"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-05T03:45:25.601960+08:00"
+retrieved_at: "2026-12-07T03:45:02.728668+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "Andrew Ng 旗下的 Python 开源 Worker 项目，仓库暂无公开描述，定位为开放工作任务/智能体执行基础设施。"
+summary: "andrewyng/openworker 暂无仓库描述，名称指向开放工作任务/智能体方向，具体核心功能需以项目文档为准。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-07"]
 ---

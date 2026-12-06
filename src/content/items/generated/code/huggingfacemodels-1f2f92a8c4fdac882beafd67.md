@@ -9,11 +9,11 @@ source:
   external_id: "google/cellgemma-e4b"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-06T03:45:09.302966+08:00"
+retrieved_at: "2026-12-07T03:45:11.891299+08:00"
 published_at: "2026-12-03T03:45:46.381951+08:00"
-summary: "Google CellGemma E4B 面向细胞与生物医学文本生成，辅助科研问答与知识推理。"
+summary: "Google CellGemma-e4b 是面向细胞与生物医学文本生成的轻量模型，强调领域适配与高效推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06", "code-2026-12-07"]
 ---

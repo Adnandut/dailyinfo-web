@@ -9,11 +9,11 @@ source:
   external_id: "ChromeDevTools/chrome-devtools-mcp"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-06T03:45:02.660505+08:00"
+retrieved_at: "2026-12-07T03:45:02.728668+08:00"
 published_at: "2026-11-14T03:50:03.463692+08:00"
-summary: "chrome-devtools-mcp 将 Chrome DevTools 能力提供给编码 Agent，用于浏览器调试与自动化。"
+summary: "chrome-devtools-mcp 将 Chrome DevTools 能力通过 MCP 提供给编码智能体，便于自动调试和分析网页。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07"]
 ---
