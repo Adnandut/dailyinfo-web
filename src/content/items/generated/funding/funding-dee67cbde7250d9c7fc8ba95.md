@@ -14,5 +14,5 @@ summary: "符合条件的中方在读博士研究生需按要求联系IIASA项�
 why_it_matters: null
 tags: ["申报指南"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-02", "funding-2026-12-03", "funding-2026-12-04", "funding-2026-12-05", "funding-2026-12-06"]
+briefing_ids: ["funding-2026-12-02", "funding-2026-12-03", "funding-2026-12-04", "funding-2026-12-05", "funding-2026-12-06", "funding-2026-12-07"]
 ---
