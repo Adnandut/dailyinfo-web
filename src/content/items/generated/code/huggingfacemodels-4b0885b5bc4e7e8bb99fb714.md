@@ -9,11 +9,11 @@ source:
   external_id: "LumineResearch/Lumine2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-04T03:45:12.960195+08:00"
+retrieved_at: "2026-12-08T03:45:10.510234+08:00"
 published_at: "2026-12-04T03:45:40.708281+08:00"
-summary: "图文多模态理解模型，聚焦视觉问答与跨模态推理任务。"
+summary: "LumineResearch Lumine2 是图文到文本多模态模型，面向复杂视觉理解与跨模态文本生成。"
 why_it_matters: null
-tags: ["多模态", "视觉问答"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04"]
+briefing_ids: ["code-2026-12-04", "code-2026-12-08"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "OpenUncensored/Qwen4-35B-A3B-Uncensored"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-07T03:45:11.891299+08:00"
+retrieved_at: "2026-12-08T03:45:10.510234+08:00"
 published_at: "2026-12-07T03:45:33.693211+08:00"
-summary: "OpenUncensored 的 Qwen4-35B-A3B 无审查多模态版本，主打更少内容限制的图文理解与文本生成。"
+summary: "OpenUncensored 的 Qwen4-35B-A3B 无审查版，面向需要更少内容限制的图文多模态理解与生成。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-07"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08"]
 ---
