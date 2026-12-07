@@ -768,27 +768,39 @@ async function runTool(tool, argument, ctx) {
       return `Posted ${parts.length} part(s) of ${file} to #${channelName}.`;
     }
     case 'part_paper': {
-      // 'paper N of this thread': the thread's starter message holds the
-      // digest part content (title + description per article). Count the
-      // article blocks and return the Nth title - deterministic, no topic
-      // guessing.
+      // "paper N of this thread": the thread name gives the part number, the
+      // parent channel gives the category, and the canonical digest cache
+      // gives the exact part content (the thread messages do NOT contain the
+      // part - the parent message lives in the channel).
       const number = Number(String(argument ?? "").trim().match(/\d+/)?.[0]);
       if (!number) return "PART_PAPER: no item number given. Usage: part_paper <number>.";
       try {
-        const channel = io.thread ?? io.message.channel;
-        const msgs = await channel.messages.fetch({ limit: 50 });
-        const starter = [...msgs.values()].sort((a, b) => (BigInt(a.id) < BigInt(b.id) ? -1 : 1))[0];
-        const content = starter?.content ?? '';
-        const blocks = content.split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean)
-          .filter((b) => !b.startsWith('【Part') && !/^📚/.test(b));
-        if (number > blocks.length) return `PART_PAPER: this part has ${blocks.length} articles - number ${number} does not exist.`;
-        const title = blocks[number - 1].split(/\r?\n/)[0].replace(/^\d+[.)]\s*/, '').trim();
-        return `PART ITEM #${number} of this part:\nTITLE: ${title}\n\nNow call fetch_paper with exactly this title to explain it.`;
+        const thread = io.thread ?? (io.message.channel.isThread?.() ? io.message.channel : null);
+        if (!thread) return "PART_PAPER: ask this inside a digest part thread, or paste the 【Part N/M】 label in the channel first.";
+        const pm = thread.name.match(/Part (\d+)\/(\d+)/);
+        const partNo = Number(pm?.[1] ?? number);
+        const parent = await io.message.client.channels.fetch(thread.parent_id).catch(() => null);
+        const category = CHANNEL_CATEGORY[parent?.name] ?? 'papers';
+        const dates = readdirSync(join(repo, 'runtime', 'bot-cache', 'en'))
+          .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && existsSync(join(repo, 'runtime', 'bot-cache', 'en', d, category + '.md')))
+          .sort();
+        const date = dates[dates.length - 1];
+        if (!date) return `PART_PAPER: no translated ${category} digest found.`;
+        const body = readFileSync(join(repo, 'runtime', 'bot-cache', 'en', date, category + '.md'), 'utf8').replace(/^---[\s\S]*?---\r?\n?/, '');
+        const parts = packParts(extractSections(body));
+        if (partNo > parts.length) return `PART_PAPER: the ${category} digest for ${date} has ${parts.length} parts - part ${partNo} does not exist.`;
+        const partContent = parts[partNo - 1];
+        // the part's items are numbered per part: "N. **Title**"
+        const items = [...partContent.matchAll(/^(\d+)\.\s+\*\*(.+?)\*\*\s*$/gm)]
+          .map((m) => ({ no: Number(m[1]), title: m[2].replace(/\*\*/g, "").trim() }));
+        if (!items.length) return `PART_PAPER: no numbered articles found in part ${partNo} of the ${category} digest (${date}).`;
+        const item = items.find((it) => it.no === number);
+        if (!item) return `PART_PAPER: part ${partNo} has articles numbered ${items.map((it) => it.no).join(', ')} - number ${number} does not exist.`;
+        return `PART ITEM #${item.no} of Part ${partNo} (${category}, ${date}):\nTITLE: ${item.title}\n\nNow call fetch_paper with exactly this title.`;
       } catch (error) {
         return `PART_PAPER failed: ${error.message}`;
       }
-    }
-    case 'uni_fetch': {
+    }    case 'uni_fetch': {
       const job = runner.submit(`uni ${argument ?? ''}`.trim());
       await job.done;
       const out = cleanLogForReply(job.log) || job.result || '(no output)';
