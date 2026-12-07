@@ -486,7 +486,7 @@ const AGENT_SYSTEM =
   + '• Multi-step requests ("find X and save it to Zotero") → plan the minimal tool sequence yourself. '
   + '• zotero_save needs the Zotero desktop app open on this PC; if the result says it is not running, tell the user to open it and say "zotero" again. '
   + '• Citation saving works for ANY fetched paper — paywalled or not. Metadata (title/authors/DOI) is enough; NEVER suggest manual citation entry or make PDF availability a condition for saving. '
-  + '• Ordinal references ("article number 7", "explain number 1"): the user counts WITHIN the digest part visible in the thread context — the global digest numbering is DIFFERENT and must not be used. Each section inside a part restarts its numbering (Nature 1..6, Nature Communications 1..15, ...), so: collect every item numbered N across the part\'s sections; if exactly one → fetch_paper it; if several → name them (with their journal sections) and ask the user which; if none → say the part has no item N and list what is there. The digest_item tool is ONLY for "the Nth article of the whole day" requests. '
+  + '• Ordinal references ("paper 3 of this thread", "explain number 1", "article number 30"): FOR PART DIGESTS call the part_paper tool - the Nth article block of the part content (parts list articles as title + description with no numbers). Then fetch_paper the returned title exactly. For "the Nth article of the whole day" requests use digest_item (global numbering). If the requested number exceeds the part size, say so and give the count. Never search by topic keywords for an ordinal reference. '
   + '• TITLE PRECEDENCE: when the user\'s own message contains a paper title, that EXACT title is the fetch_paper argument — never substitute a different title from the thread context (the context lists many; the user\'s message names the one they mean). Only fall back to context titles for ambiguous references ("that paper", "article 2"). '
   + '• NEVER promise an action in your final answer ("I will fetch it next"). Either perform the action with tools before answering, or state plainly what you found and what is possible. '
   + '• Paywalled paper + the user wants the full text → offer the university flow: "open the paper via webvpn.dlut.edu.cn, copy the PDF or article URL from the address bar, then say uni <that link>". If they paste such a link, call uni_fetch with it (and append " | <the paywalled paper page URL>" when known) — access is checked with their own session cookie, the PDF is downloaded + summarized, and the link pattern is learned per journal for next time. The uni output is already user-facing; do not repeat it. '
@@ -510,6 +510,7 @@ const TOOL_SPEC = [
   '{"tool":"long_write","argument":"<filename (in runtime/briefings/weekly/) to write the generated article to>"}',
   '{"tool":"post_article","argument":"<channel name, default ai-news>"}',
   '{"tool":"uni_fetch","argument":"<webvpn-url [| publisher-url]>"}',
+  '{"tool":"part_paper","argument":"<number> - the Nth article of the digest part this thread is about"}',
   '{"tool":"digest_item","argument":"[category] <number> — e.g. \\"arxiv 30\\" or \\"papers 7\\""}',
   '{"answer":"<final reply to the user>"}',
 ].join('\n');
@@ -765,6 +766,27 @@ async function runTool(tool, argument, ctx) {
         await channel.send({ content: `【Part ${i + 1}/${parts.length}】\n${clip(parts[i], MAX_MESSAGE_CHARS - 20)}` });
       }
       return `Posted ${parts.length} part(s) of ${file} to #${channelName}.`;
+    }
+    case 'part_paper': {
+      // 'paper N of this thread': the thread's starter message holds the
+      // digest part content (title + description per article). Count the
+      // article blocks and return the Nth title - deterministic, no topic
+      // guessing.
+      const number = Number(String(argument ?? "").trim().match(/\d+/)?.[0]);
+      if (!number) return "PART_PAPER: no item number given. Usage: part_paper <number>.";
+      try {
+        const channel = io.thread ?? io.message.channel;
+        const msgs = await channel.messages.fetch({ limit: 50 });
+        const starter = [...msgs.values()].sort((a, b) => (BigInt(a.id) < BigInt(b.id) ? -1 : 1))[0];
+        const content = starter?.content ?? '';
+        const blocks = content.split(/\n\s*\n/).map((b) => b.trim()).filter(Boolean)
+          .filter((b) => !b.startsWith('【Part') && !/^📚/.test(b));
+        if (number > blocks.length) return `PART_PAPER: this part has ${blocks.length} articles - number ${number} does not exist.`;
+        const title = blocks[number - 1].split(/\r?\n/)[0].replace(/^\d+[.)]\s*/, '').trim();
+        return `PART ITEM #${number} of this part:\nTITLE: ${title}\n\nNow call fetch_paper with exactly this title to explain it.`;
+      } catch (error) {
+        return `PART_PAPER failed: ${error.message}`;
+      }
     }
     case 'uni_fetch': {
       const job = runner.submit(`uni ${argument ?? ''}`.trim());
