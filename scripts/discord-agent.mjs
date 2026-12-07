@@ -893,7 +893,7 @@ function categoryFromChannelName(name) {
 
 /** The exact content of digest part N for a category (latest date), using
  * the same section extraction + packing as the digest poster. */
-async function resolveDigestPart(channel, category, partNo, partTotal) {
+async function resolveDigestPart(channel, category, partNo, partTotal, { createThreads = process.env.BOT_THREADS === '1' } = {}) {
   try {
     const dates = readdirSync(join(repo, 'runtime', 'bot-cache', 'en'))
       .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && existsSync(join(repo, 'runtime', 'bot-cache', 'en', d, category + '.md')))
@@ -930,8 +930,11 @@ async function resolveDigestPart(channel, category, partNo, partTotal) {
       } catch { }
       return { thread: found, created: false, content: threadContent, date };
     }
-    const created = await channel.threads.create({ name: `【Part ${partNo}/${partTotal} · ${date}】`, autoArchiveDuration: 4320 });
-    return { thread: created, created: true, content, date };
+    if (createThreads) {
+      const created = await channel.threads.create({ name: `【Part ${partNo}/${partTotal} · ${date}】`, autoArchiveDuration: 4320 });
+      return { thread: created, created: true, content, date };
+    }
+    return { thread: null, created: false, content, date };
   } catch (error) {
     console.error('[discord-agent] part resolution failed:', error.message);
     return { thread: null, created: false, content: '', date: '' };
