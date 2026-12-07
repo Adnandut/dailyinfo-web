@@ -15,5 +15,5 @@ summary: "HuggingFaceSwarms 的 PyBot Docker 应用，提供可部署的 Python 
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-01", "code-2026-12-02"]
+briefing_ids: ["code-2026-12-02"]
 ---

@@ -15,5 +15,5 @@ summary: "面向设计场景的文本生图模型，强调版面构图与美学�
 why_it_matters: null
 tags: ["文生图", "设计生成"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-01", "code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
 ---
