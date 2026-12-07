@@ -1166,6 +1166,13 @@ function main() {
       }
       // Strip the @mention (if any) so the intent router sees clean text.
       const text = (partRequest || message.content.replace(/<@!?\d+>/g, '')).trim();
+      // A bare part label (no request after it) just arms the context —
+      // running the loop on it made the LLM guess a paper to fetch.
+      if (partLabeled && !(partMatch[3] ?? '').trim()) {
+        await (forcedChannel ?? message.channel).send(`🧵 Part ${partMatch[1]} loaded — ask here (e.g. "explain 2") and I will answer in this channel.`);
+        markProcessed(message);
+        return;
+      }
       if (text.length < 2) {
         if (partLabeled && forcedChannel) await forcedChannel.send('🧵 this thread is ready — ask here and I will answer in it.');
         return;
