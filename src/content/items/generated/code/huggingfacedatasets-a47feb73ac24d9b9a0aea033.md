@@ -15,5 +15,5 @@ summary: "汇集基于 Three.js 的 3D 场景示例与组件，便于快速复�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-12-03"]
 ---

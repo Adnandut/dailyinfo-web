@@ -15,5 +15,5 @@ summary: "两小时从零训练64M大模型的轻量开源项目，降低大模�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-12-03", "code-2026-12-04"]
 ---

@@ -15,5 +15,5 @@ summary: "面向终端操作与自动化任务的高性能工具，提升命令�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
+briefing_ids: ["code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
 ---

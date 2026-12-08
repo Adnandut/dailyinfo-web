@@ -15,5 +15,5 @@ summary: "Pi-H3的Gradio交互演示，提供开箱即用的推理界面以快�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-12-03"]
 ---

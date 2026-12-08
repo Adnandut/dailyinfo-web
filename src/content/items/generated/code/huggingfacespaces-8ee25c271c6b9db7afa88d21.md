@@ -15,5 +15,5 @@ summary: "可扩展多智能体Swarm的Docker化演示，探索群体智能的�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03"]
+briefing_ids: ["code-2026-12-03"]
 ---

@@ -15,5 +15,5 @@ summary: "Qwen3.8 27B 多模态模型，以逾 460 万下载与超两万点赞�
 why_it_matters: null
 tags: ["Qwen", "多模态", "开源基座"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
+briefing_ids: ["code-2026-12-03", "code-2026-12-04", "code-2026-12-05"]
 ---

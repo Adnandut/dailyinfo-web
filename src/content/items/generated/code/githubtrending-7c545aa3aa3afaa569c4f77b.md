@@ -15,5 +15,5 @@ summary: "为智能体提供网页与知识库接入的知识基础设施，让 
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-12-03", "code-2026-12-04"]
 ---

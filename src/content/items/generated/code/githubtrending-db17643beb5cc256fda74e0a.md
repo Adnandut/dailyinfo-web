@@ -15,5 +15,5 @@ summary: "开源 AI 推理优化与部署工具包，加速模型在多类硬件
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-02", "code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-12-03", "code-2026-12-04"]
 ---
