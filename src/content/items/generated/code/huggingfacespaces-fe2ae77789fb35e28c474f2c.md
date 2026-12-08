@@ -9,11 +9,11 @@ source:
   external_id: "Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-08T03:45:43.396631+08:00"
+retrieved_at: "2026-12-09T03:45:29.136033+08:00"
 published_at: "2026-12-08T03:45:54.455776+08:00"
-summary: "Wan2.2 视频生成模型的 FP8/AOTI 优化预览演示，聚焦推理加速与生成质量收尾。"
+summary: "以 FP8/AOTI 优化 Wan2.2 视频生成并加入 finishing 后处理，展示低算力下的高效视频创作流程。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08"]
+briefing_ids: ["code-2026-12-08", "code-2026-12-09"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "Qwen/Qwen4-35B-A3B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-08T03:45:10.510234+08:00"
+retrieved_at: "2026-12-09T03:45:12.167296+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "Qwen4-35B-A3B 是支持图文到文本的多模态 MoE 模型，以 35B 总参数、3B 激活参数兼顾强理解生成能力与高效推理。"
+summary: "通义千问Qwen4-35B-A3B多模态MoE基座，以35B总参和3B激活兼顾图文理解与文本生成，提供高性价比开源底座。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09"]
 ---

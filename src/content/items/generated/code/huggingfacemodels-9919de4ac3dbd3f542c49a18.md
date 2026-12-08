@@ -9,11 +9,11 @@ source:
   external_id: "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-08T03:45:10.510234+08:00"
+retrieved_at: "2026-12-09T03:45:12.167296+08:00"
 published_at: "2026-12-07T03:45:33.693211+08:00"
-summary: "ISTA-DASLab 的 Qwen4-35B-A3B GSQ-RCO GGUF 量化版，通过量化压缩实现多模态模型的高效低成本部署。"
+summary: "ISTA-DASLab的Qwen4-35B-A3B GSQ-RCO GGUF量化版本，采用先进低比特量化压缩多模态MoE模型并提升推理效率。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-07", "code-2026-12-08"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09"]
 ---
