@@ -1146,10 +1146,23 @@ async function summarizeCommand(argument) {
   if (!argument) throw new Error('Usage: summarize <file-name-in-runtime/papers | absolute path>');
   const direct = existsSync(argument) ? argument : '';
   const inPapers = join(papersDir, argument.endsWith('.pdf') ? argument : `${argument}.pdf`);
-  const found = direct || (existsSync(inPapers) ? inPapers : '');
+  let found = direct || (existsSync(inPapers) ? inPapers : '');
+  // Tolerant match: stored file names are TRUNCATED title slugs, so a
+  // full-title request can miss the file. Match on a shared long prefix.
+  if (!found) {
+    const stem = argument.replace(/\.pdf$/i, '').toLowerCase();
+    const candidates = existsSync(papersDir) ? readdirSync(papersDir).filter((name) => name.toLowerCase().endsWith('.pdf')) : [];
+    const match = candidates.find((name) => stem.startsWith(name.replace(/\.pdf$/i, '').toLowerCase().slice(0, 32)))
+      ?? candidates.find((name) => name.replace(/\.pdf$/i, "").toLowerCase().startsWith(stem.slice(0, 32)));
+    if (match) found = join(papersDir, match);
+  }
   if (!found) {
     const available = existsSync(papersDir) ? readdirSync(papersDir).filter((name) => name.endsWith('.pdf')) : [];
+    if (AGENT_MODE) {
+      console.log(`NO_PDF: ${available.length} PDF(s) in runtime/papers - ask and I will list them.`);
+    } else {
     console.log(`\nNo PDF found for "${argument}".${available.length ? ` Available in runtime/papers: ${available.join(', ')}` : ' runtime/papers/ is empty Ã¢â‚¬â€ save a PDF there first.'}`);
+    }
     return;
   }
   console.log(`\n[agent] summarizing ${found}Ã¢â‚¬Â¦`);
