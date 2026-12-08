@@ -8,11 +8,11 @@ source:
   url: "https://teach.dlut.edu.cn/ny.jsp?urltype=news.NewsContentUrl&wbnewsid=18378&wbtreeid=1016"
 authors: []
 source_published_at: "2026-11-16T00:00:00+08:00"
-retrieved_at: "2026-12-08T03:30:01.372965+08:00"
+retrieved_at: "2026-12-09T03:30:03.478655+08:00"
 published_at: "2026-11-17T03:30:22.361029+08:00"
-summary: "相关教学单位或教师需按通知要求报送“双千”计划“微专业”典型案例，具体截止时间以通知正文为准。"
+summary: "相关教学单位或教师需按通知要求报送“双千”计划“微专业”典型案例，标题未明确截止日期。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-12-03", "resource-2026-12-04", "resource-2026-12-05", "resource-2026-12-06", "resource-2026-12-07", "resource-2026-12-08"]
+briefing_ids: ["resource-2026-12-03", "resource-2026-12-04", "resource-2026-12-05", "resource-2026-12-06", "resource-2026-12-07", "resource-2026-12-08", "resource-2026-12-09"]
 ---
