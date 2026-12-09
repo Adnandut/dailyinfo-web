@@ -15,5 +15,5 @@ summary: "Harness Leaderboard 提供模型与智能体评测榜单，以标准�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-03", "code-2026-12-04", "code-2026-12-05", "code-2026-12-08", "code-2026-12-09"]
+briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-08", "code-2026-12-09"]
 ---

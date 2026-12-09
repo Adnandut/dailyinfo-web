@@ -14,5 +14,5 @@ summary: "SKAO面向全球招聘多个岗位，有意应聘者请登录SKAO官�
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-03", "funding-2026-12-04", "funding-2026-12-05"]
+briefing_ids: ["funding-2026-12-04", "funding-2026-12-05"]
 ---

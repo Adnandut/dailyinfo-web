@@ -14,5 +14,5 @@ summary: "依托单位和申请人需登录科学基金网络信息系统查看�
 why_it_matters: null
 tags: ["规划需求"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-03", "funding-2026-12-04", "funding-2026-12-05"]
+briefing_ids: ["funding-2026-12-04", "funding-2026-12-05"]
 ---

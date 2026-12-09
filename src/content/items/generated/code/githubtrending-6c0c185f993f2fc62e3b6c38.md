@@ -15,5 +15,5 @@ summary: "面向智能体的技能框架与软件开发方法论，提供可落�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-03", "code-2026-12-04"]
+briefing_ids: ["code-2026-12-04"]
 ---
