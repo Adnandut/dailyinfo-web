@@ -9,11 +9,11 @@ source:
   external_id: "kandinskylab/Kandinsky-ImageSR-2.0-Demo"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-09T03:45:29.136033+08:00"
+retrieved_at: "2026-12-10T03:45:43.037031+08:00"
 published_at: "2026-11-30T03:45:44.090348+08:00"
-summary: "Kandinsky-ImageSR-2.0 演示提供图像超分辨率增强，展示将低清图像恢复为高保真细节的生成式上采样能力。"
+summary: "Kandinsky图像超分2.0演示，提供高保真图像超分辨率重建与细节增强。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09"]
+briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10"]
 ---

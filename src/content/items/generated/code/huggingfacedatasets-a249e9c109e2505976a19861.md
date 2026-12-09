@@ -9,11 +9,11 @@ source:
   external_id: "LumineResearch/Lumine2-data"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-09T03:45:22.338158+08:00"
+retrieved_at: "2026-12-10T03:45:36.292168+08:00"
 published_at: "2026-12-03T03:45:46.381951+08:00"
-summary: "Lumine2-data为Lumine2相关模型提供配套训练与评测数据，支撑研究复现和效果验证。"
+summary: "Lumine2 配套研究数据集，为模型训练与评测提供结构化数据支持。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09"]
+briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10"]
 ---
