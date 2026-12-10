@@ -14,5 +14,5 @@ summary: "相关单位和人员需登录国家科技管理信息系统查看5个
 why_it_matters: null
 tags: ["申报指南"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-04", "funding-2026-12-05", "funding-2026-12-06", "funding-2026-12-07", "funding-2026-12-08", "funding-2026-12-09", "funding-2026-12-10"]
+briefing_ids: ["funding-2026-12-05", "funding-2026-12-06", "funding-2026-12-07", "funding-2026-12-08", "funding-2026-12-09", "funding-2026-12-10"]
 ---

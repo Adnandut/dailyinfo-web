@@ -15,5 +15,5 @@ summary: "Looped-Qwen3.8-Flash-Next 探索循环推理与高速生成架构的 Q
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
 ---

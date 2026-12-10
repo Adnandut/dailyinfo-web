@@ -15,5 +15,5 @@ summary: "用于区分人类撰写与 AI 生成推文的分类数据集，支撑
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-07"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-07"]
 ---

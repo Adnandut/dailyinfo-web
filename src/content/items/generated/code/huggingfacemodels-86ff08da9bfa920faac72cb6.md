@@ -15,5 +15,5 @@ summary: "IBM Granite-Docling-v2-2b 是面向文档理解与转换的图文到�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
 ---

@@ -15,5 +15,5 @@ summary: "LumineResearch的Lumine2多模态图文模型，面向图像理解与�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04", "code-2026-12-08", "code-2026-12-09"]
+briefing_ids: ["code-2026-12-08", "code-2026-12-09"]
 ---

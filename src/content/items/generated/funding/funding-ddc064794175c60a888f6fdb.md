@@ -14,5 +14,5 @@ summary: "王霁萌等4名递补考生需按相关通知要求准备参加面试
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-04", "funding-2026-12-05"]
+briefing_ids: ["funding-2026-12-05"]
 ---

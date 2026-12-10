@@ -15,5 +15,5 @@ summary: "包含约140万像素艺术素材的图集数据集，适用于风格�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-04", "code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
 ---
