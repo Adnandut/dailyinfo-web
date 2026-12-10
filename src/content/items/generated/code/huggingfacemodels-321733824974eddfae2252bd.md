@@ -9,11 +9,11 @@ source:
   external_id: "orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-10T03:45:09.833885+08:00"
+retrieved_at: "2026-12-11T03:45:09.270516+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "OrcaRouter 提供的 abliterated GGUF 量化版，移除拒绝行为并降低 Qwen4-35B-A3B 的本地部署门槛。"
+summary: "去除拒绝行为的 abliterated GGUF 量化版，面向开放域文本生成与本地部署。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
 ---

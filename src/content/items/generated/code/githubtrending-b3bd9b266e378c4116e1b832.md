@@ -9,11 +9,11 @@ source:
   external_id: "langbot-app/LangBot"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-10T03:45:03.501977+08:00"
+retrieved_at: "2026-12-11T03:45:02.126628+08:00"
 published_at: "2026-12-10T03:45:51.313312+08:00"
-summary: "生产级多平台智能 IM 机器人开发平台，提供 Agent、知识库编排与插件系统，覆盖 Discord、Slack、Telegram、微信、飞书、钉钉、QQ 等渠道并集成主流模型与工作流工具。"
+summary: "面向多聊天平台的可编排 AI Agent 框架，支持工作流、知识库、插件及主流大模型与自动化工具集成，让 AI 直接在对话中执行任务。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10"]
+briefing_ids: ["code-2026-12-10", "code-2026-12-11"]
 ---

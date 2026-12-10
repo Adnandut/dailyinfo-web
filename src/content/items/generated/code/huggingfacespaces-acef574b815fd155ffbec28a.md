@@ -9,11 +9,11 @@ source:
   external_id: "harness-hub/harness-leaderboard"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-10T03:45:43.037031+08:00"
+retrieved_at: "2026-12-11T03:45:22.730537+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "Docker化的大模型评测榜单，集中展示并对比不同模型或智能体在统一测试框架下的表现。"
+summary: "harness-hub/harness-leaderboard：Docker 化的 Harness 排行榜应用，集中展示不同 harness 方案的基准评测与排名对比。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "openbmb/MiniCPM5-15B-A2.5B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-10T03:45:09.833885+08:00"
+retrieved_at: "2026-12-11T03:45:09.270516+08:00"
 published_at: "2026-12-04T03:45:40.708281+08:00"
-summary: "OpenBMB MiniCPM5-15B-A2.5B 是 15B 总参数、2.5B 激活参数的稀疏文本生成模型，主打高效推理与轻量部署。"
+summary: "面壁 MiniCPM5 MoE 文本模型，15B 总参数仅 2.5B 激活，兼顾性能与推理效率。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
 ---

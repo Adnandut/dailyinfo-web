@@ -9,11 +9,11 @@ source:
   external_id: "Vyber07/cyber-security"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-10T03:45:36.292168+08:00"
+retrieved_at: "2026-12-11T03:45:17.477036+08:00"
 published_at: "2026-10-19T03:45:37.990334+08:00"
-summary: "面向网络安全场景的资源与工具集合，帮助开发者快速构建安全测试、攻防演练与学习工作流。"
+summary: "面向网络安全场景的综合性资源库，汇集安全知识、攻防实践与威胁分析素材，便于构建安全检测与防护应用。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10"]
+briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
 ---
