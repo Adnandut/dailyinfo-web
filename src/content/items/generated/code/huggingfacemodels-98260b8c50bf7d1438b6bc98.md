@@ -15,5 +15,5 @@ summary: "面壁 MiniCPM5 MoE 文本模型，15B 总参数仅 2.5B 激活，兼�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
 ---

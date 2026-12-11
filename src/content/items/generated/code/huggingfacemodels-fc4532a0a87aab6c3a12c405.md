@@ -15,5 +15,5 @@ summary: "Inkling-2-Mini 的推文风格微调版，面向社交媒体短文本�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-06"]
 ---

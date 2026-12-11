@@ -15,5 +15,5 @@ summary: "Mistral 多模态嵌入 1B 模型，面向图文统一表征与跨模�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-06"]
 ---

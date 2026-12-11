@@ -15,5 +15,5 @@ summary: "harness-hub/harness-leaderboard：Docker 化的 Harness 排行榜应�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
 ---

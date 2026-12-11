@@ -15,5 +15,5 @@ summary: "IBM Granite Docling v2文档解析演示，聚焦复杂文档结构化
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-07"]
 ---

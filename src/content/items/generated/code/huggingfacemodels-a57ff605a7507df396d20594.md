@@ -15,5 +15,5 @@ summary: "谷歌 MedGemma 2 医疗多模态模型，26B 总参数/4B 激活，�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-08", "code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-08", "code-2026-12-10", "code-2026-12-11"]
 ---

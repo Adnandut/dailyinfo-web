@@ -15,5 +15,5 @@ summary: "hugging-apps/bfs-best-face-swap：最佳人脸替换 Gradio 应用，�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-11"]
 ---

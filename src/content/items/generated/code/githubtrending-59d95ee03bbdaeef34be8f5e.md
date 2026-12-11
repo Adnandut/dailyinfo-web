@@ -15,5 +15,5 @@ summary: "skills 是面向真实工程场景的 Agent 技能集合，直接来�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06"]
+briefing_ids: ["code-2026-12-06"]
 ---

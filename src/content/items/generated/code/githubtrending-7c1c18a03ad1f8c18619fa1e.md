@@ -15,5 +15,5 @@ summary: "比特币核心集成与暂存代码库，维护Bitcoin Core客户端�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-05", "code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
 ---
