@@ -9,11 +9,11 @@ source:
   external_id: "rdata92/qwen-image-21-uncensored"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-11T03:45:22.730537+08:00"
+retrieved_at: "2026-12-12T03:46:25.960219+08:00"
 published_at: "2026-12-07T03:45:33.693211+08:00"
-summary: "rdata92/qwen-image-21-uncensored：基于 Qwen-Image 2.1 的无审查图像生成 Gradio 演示，突出低限制文生图创作能力。"
+summary: "基于Qwen-Image-21的无审查图像生成Gradio应用，突出开放内容创作与低限制视觉生成能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---

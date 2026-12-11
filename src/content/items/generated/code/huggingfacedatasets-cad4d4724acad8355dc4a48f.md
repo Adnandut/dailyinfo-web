@@ -9,11 +9,11 @@ source:
   external_id: "liumindmind/Fable-Kawaii-3D-ThreeJS"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-11T03:45:17.477036+08:00"
+retrieved_at: "2026-12-12T03:46:20.387113+08:00"
 published_at: "2026-11-30T03:45:44.090348+08:00"
-summary: "基于 Three.js 的可爱风 3D 交互资源，展示轻量级 Web 3D 场景构建与角色渲染能力。"
+summary: "基于 Three.js 的可爱风 3D 角色与场景模板，帮助快速搭建可交互的 Web 3D 体验。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---

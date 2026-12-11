@@ -9,11 +9,11 @@ source:
   external_id: "Qwen/Qwen4-35B-A3B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-11T03:45:09.270516+08:00"
+retrieved_at: "2026-12-12T03:46:08.548717+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "通义千问多模态 MoE 模型，35B 总参数仅 3B 激活，兼顾图文理解与高效文本生成。"
+summary: "Qwen4-35B-A3B 是总参 35B、激活 3B 的多模态 MoE 模型，支持图文输入到文本生成，兼顾多模态理解与高效推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---

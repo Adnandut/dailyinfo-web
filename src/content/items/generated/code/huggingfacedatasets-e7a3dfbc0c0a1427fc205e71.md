@@ -9,11 +9,11 @@ source:
   external_id: "r3nzsec/air-ds-2026-001-artex-mizan-chain"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-11T03:45:17.477036+08:00"
+retrieved_at: "2026-12-12T03:46:20.387113+08:00"
 published_at: "2026-12-09T03:45:36.160168+08:00"
-summary: "面向区块链安全与智能合约风险分析的 Artex Mizan Chain 数据集，支持链上威胁检测与审计研究。"
+summary: "提供面向 Artex-Mizan 链的安全分析数据集，支持链上风险识别与威胁情报研究。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-09", "code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---

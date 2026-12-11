@@ -9,11 +9,11 @@ source:
   external_id: "mksglu/context-mode"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-11T03:45:02.126628+08:00"
+retrieved_at: "2026-12-12T03:46:00.164696+08:00"
 published_at: "2026-10-01T03:54:36.918831+08:00"
-summary: "本地免费插件，把工具输出隔离到沙箱并用 SQLite FTS5 检索，使编码 Agent 上下文传输减少约 99%，兼容 Claude Code、Codex 等十余种 Agent 且零遥测。"
+summary: "本地插件将工具输出隔离在编码智能体上下文窗口之外，并用沙箱与 SQLite FTS5 检索把上下文字节数降低 99%。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---
