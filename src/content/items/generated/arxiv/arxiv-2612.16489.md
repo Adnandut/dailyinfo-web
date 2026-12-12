@@ -1,0 +1,19 @@
+---
+schema_version: 1
+id: "arxiv-2612.16489"
+category: "arxiv"
+title: "SHD-MEIS: When to Limit and When to Debunk an Online Rumor"
+source:
+  name: "arxiv_cs_ai"
+  url: "https://arxiv.org/abs/2612.16489"
+  external_id: "2612.16489"
+authors: []
+source_published_at: "2026-12-12T13:00:00+08:00"
+retrieved_at: "2026-12-13T03:00:02.620342+08:00"
+published_at: "2026-12-13T03:03:28.562899+08:00"
+summary: "提出 SHD-MEIS，用于判断网络谣言何时应限制传播、何时应予以辟谣。"
+why_it_matters: null
+tags: []
+language: "zh-CN"
+briefing_ids: ["arxiv-2026-12-13"]
+---
