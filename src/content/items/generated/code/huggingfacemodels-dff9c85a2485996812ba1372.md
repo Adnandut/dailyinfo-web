@@ -9,11 +9,11 @@ source:
   external_id: "ideogram-ai/Ideogram-4.6-dev-Comfy"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-12T03:46:08.548717+08:00"
+retrieved_at: "2026-12-13T03:45:41.202022+08:00"
 published_at: "2026-12-12T03:46:31.294584+08:00"
-summary: "Ideogram 4.6-dev 的 ComfyUI 适配版，方便在 Comfy 工作流中完成图生图创作。"
+summary: "Ideogram 4.6开发版的ComfyUI适配版本，便于在Comfy工作流中进行图生图创作与编辑。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-12"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13"]
 ---

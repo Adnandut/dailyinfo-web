@@ -9,11 +9,11 @@ source:
   external_id: "strata-engine/Qwen4-35B-A3B-Strata"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-12T03:46:08.548717+08:00"
+retrieved_at: "2026-12-13T03:45:41.202022+08:00"
 published_at: "2026-12-07T03:45:33.693211+08:00"
-summary: "Strata 引擎定制的 Qwen4-35B-A3B 文本生成变体，面向特定生成场景优化推理表现。"
+summary: "基于Qwen4-35B-A3B的Strata文本生成变体，面向特定领域推理与定制化生成优化。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-07", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "PathOfBuildingCommunity/PathOfBuilding-PoE2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-12T03:46:00.164696+08:00"
+retrieved_at: "2026-12-13T03:45:34.231277+08:00"
 published_at: "2026-12-12T03:46:31.294584+08:00"
-summary: "Path of Building 社区版《流放之路2》构建规划工具，用于角色配装、天赋与数值计算。"
+summary: "《流放之路2》的社区版离线构建规划与数值模拟工具，用于角色天赋、装备和伤害计算。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-12"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13"]
 ---

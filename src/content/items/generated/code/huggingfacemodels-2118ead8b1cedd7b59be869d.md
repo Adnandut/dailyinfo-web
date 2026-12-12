@@ -9,11 +9,11 @@ source:
   external_id: "Amazon-FMR/Ergo"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-12T03:46:08.548717+08:00"
+retrieved_at: "2026-12-13T03:45:41.202022+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "Amazon-FMR 的 Ergo 文本生成模型，聚焦高效推理与通用文本生成任务。"
+summary: "Amazon-FMR的Ergo文本生成模型，聚焦高效文本生成与推理优化。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
 ---

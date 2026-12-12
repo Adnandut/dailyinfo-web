@@ -9,11 +9,11 @@ source:
   external_id: "commoncrawl/atlantic-cc-v1.0"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-12T03:46:20.387113+08:00"
+retrieved_at: "2026-12-13T03:45:50.555912+08:00"
 published_at: "2026-12-06T03:45:33.793890+08:00"
-summary: "提供基于 Common Crawl 的大规模网页语料版本，支撑开放网络文本的抓取、清洗与预训练数据构建。"
+summary: "基于 Common Crawl 构建的大规模网页语料数据集，提供可复用的网页文本数据以支持大模型预训练与检索研究。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "orcarouter/Qwen4-35B-A3B-abliterated-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-12T03:46:08.548717+08:00"
+retrieved_at: "2026-12-13T03:45:41.202022+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "OrcaRouter 的 abliterated GGUF 量化版，面向本地低限制文本生成与推理部署。"
+summary: "Qwen4-35B-A3B的去审查GGUF量化版本，面向本地化图文生成与开放内容推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
 ---
