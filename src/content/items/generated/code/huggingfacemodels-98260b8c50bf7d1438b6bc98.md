@@ -15,5 +15,5 @@ summary: "MiniCPM5-15B-A2.5B 是总参 15B、激活 2.5B 的稀疏 MoE 文本模
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---

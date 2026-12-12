@@ -15,5 +15,5 @@ summary: "Qwen4-35B-A3B 的 FP8 量化多模态版，提升推理吞吐并降低
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---

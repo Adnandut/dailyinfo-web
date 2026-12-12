@@ -15,5 +15,5 @@ summary: "基于 Three.js 的可爱风 3D 角色与场景模板，帮助快速�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---

@@ -15,5 +15,5 @@ summary: "面向Apple Silicon的LLM推理服务器，提供连续批处理与SSD
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08"]
 ---

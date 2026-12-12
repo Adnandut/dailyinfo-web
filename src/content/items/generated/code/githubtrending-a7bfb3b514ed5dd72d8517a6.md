@@ -15,5 +15,5 @@ summary: "面向消费级硬件的AI推理引擎，一键跨Windows/Linux/macOS�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08"]
 ---

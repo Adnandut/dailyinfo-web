@@ -15,5 +15,5 @@ summary: "基于Wan 2.2 14B图像转视频模型的自定义LoRA演示，突出�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07"]
+briefing_ids: ["code-2026-12-07"]
 ---

@@ -15,5 +15,5 @@ summary: "高热度人脸交换Gradio应用，提供便捷的人脸替换与图�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-11", "code-2026-12-12"]
 ---

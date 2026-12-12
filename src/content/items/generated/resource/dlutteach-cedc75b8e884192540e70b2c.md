@@ -14,5 +14,5 @@ summary: "相关教学单位及教师应按通知要求参与“双千”计划�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-12-06", "resource-2026-12-07", "resource-2026-12-08", "resource-2026-12-09", "resource-2026-12-10", "resource-2026-12-11", "resource-2026-12-12"]
+briefing_ids: ["resource-2026-12-07", "resource-2026-12-08", "resource-2026-12-09", "resource-2026-12-10", "resource-2026-12-11", "resource-2026-12-12"]
 ---

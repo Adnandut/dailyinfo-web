@@ -15,5 +15,5 @@ summary: "NVIDIA 每日万级 USD 3D 资产数据集，服务场景构建、仿�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07", "code-2026-12-08"]
+briefing_ids: ["code-2026-12-07", "code-2026-12-08"]
 ---

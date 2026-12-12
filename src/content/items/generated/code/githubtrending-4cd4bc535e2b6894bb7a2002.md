@@ -15,5 +15,5 @@ summary: "wacrm 是面向 WhatsApp 的自托管 CRM 模板，内置共享收件�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-06", "code-2026-12-07"]
+briefing_ids: ["code-2026-12-07"]
 ---
