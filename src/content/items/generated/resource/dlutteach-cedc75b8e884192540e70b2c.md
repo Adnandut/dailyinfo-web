@@ -14,5 +14,5 @@ summary: "相关单位或教师需按教务处通知要求参与“双千”计�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["resource-2026-12-07", "resource-2026-12-08", "resource-2026-12-09", "resource-2026-12-10", "resource-2026-12-11", "resource-2026-12-12", "resource-2026-12-13"]
+briefing_ids: ["resource-2026-12-08", "resource-2026-12-09", "resource-2026-12-10", "resource-2026-12-11", "resource-2026-12-12", "resource-2026-12-13"]
 ---

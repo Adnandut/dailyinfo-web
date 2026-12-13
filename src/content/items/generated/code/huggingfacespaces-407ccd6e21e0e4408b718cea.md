@@ -9,11 +9,11 @@ source:
   external_id: "CohereLabs/cohere-transcribe-2.0"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-13T03:45:59.480563+08:00"
+retrieved_at: "2026-12-14T03:45:27.397433+08:00"
 published_at: "2026-12-10T03:45:51.313312+08:00"
-summary: "CohereLabs的语音转写2.0演示，突出高精度、多场景语音识别与转写能力。"
+summary: "Cohere Transcribe 2.0语音转写Gradio演示，提供高精度语音识别与便捷的转录体验。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
+briefing_ids: ["code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
 ---

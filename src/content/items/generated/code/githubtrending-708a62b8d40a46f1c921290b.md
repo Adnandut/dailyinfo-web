@@ -9,11 +9,11 @@ source:
   external_id: "twobirdsfly/Hentai-Park"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-13T03:45:34.231277+08:00"
+retrieved_at: "2026-12-14T03:45:02.953330+08:00"
 published_at: "2026-12-13T03:46:04.097104+08:00"
-summary: "跨平台成人内容聚合客户端，统一搜索、排行榜、阅读播放、订阅追更、离线下载与隐私控制，覆盖图集、视频、音声、小说和游戏资源。"
+summary: "跨平台成人内容聚合客户端，统一搜索图集、视频、音声、小说和游戏资源，并提供排行榜、播放订阅、离线下载与隐私保护。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13"]
+briefing_ids: ["code-2026-12-13", "code-2026-12-14"]
 ---

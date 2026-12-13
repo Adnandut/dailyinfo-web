@@ -9,11 +9,11 @@ source:
   external_id: "cloudflare/security-audit-skill"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-13T03:45:34.231277+08:00"
+retrieved_at: "2026-12-14T03:45:02.953330+08:00"
 published_at: "2026-10-08T03:46:20.241478+08:00"
-summary: "Cloudflare 推出的编码 Agent 技能，支持多阶段安全审计并输出可独立验证、机器可读的审计发现。"
+summary: "为编程代理提供多阶段安全审计能力，并生成可独立验证的机器可读发现。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-12", "code-2026-12-13"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
 ---

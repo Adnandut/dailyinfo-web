@@ -9,11 +9,11 @@ source:
   external_id: "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-13T03:45:41.202022+08:00"
+retrieved_at: "2026-12-14T03:45:11.500787+08:00"
 published_at: "2026-12-07T03:45:33.693211+08:00"
-summary: "基于Qwen4-35B-A3B的GSQ-RCO量化GGUF版本，面向低比特高效部署并保留图文理解能力。"
+summary: "基于GSQ-RCO量化的Qwen4-35B-A3B GGUF版本，在保留多模态能力的同时显著降低本地部署的显存与算力门槛。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-07", "code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
+briefing_ids: ["code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
 ---
