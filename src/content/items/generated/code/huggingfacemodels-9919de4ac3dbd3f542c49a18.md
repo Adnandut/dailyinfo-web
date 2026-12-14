@@ -15,5 +15,5 @@ summary: "基于GSQ-RCO量化的Qwen4-35B-A3B GGUF版本，在保留多模态能
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
 ---

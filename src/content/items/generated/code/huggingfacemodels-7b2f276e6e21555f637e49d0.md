@@ -15,5 +15,5 @@ summary: "百度Unlimited-SVG图文多模态模型，聚焦高复杂度SVG生成
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
 ---

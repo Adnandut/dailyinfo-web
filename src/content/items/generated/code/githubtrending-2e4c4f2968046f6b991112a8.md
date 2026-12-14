@@ -15,5 +15,5 @@ summary: "将任意流程、想法或问题设计为以文件夹结构承载的 
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09"]
+briefing_ids: ["code-2026-12-09"]
 ---

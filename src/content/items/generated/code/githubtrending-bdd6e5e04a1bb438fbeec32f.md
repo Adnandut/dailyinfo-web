@@ -15,5 +15,5 @@ summary: "本地运行与训练 LLM 和扩散模型的 UI，兼容 GGUF、MLX �
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09", "code-2026-12-10"]
+briefing_ids: ["code-2026-12-09", "code-2026-12-10"]
 ---

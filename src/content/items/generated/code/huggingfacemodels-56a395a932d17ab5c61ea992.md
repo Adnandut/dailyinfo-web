@@ -15,5 +15,5 @@ summary: "OBLITERATUS的Qwen4-35B-A3B完全去审查版本，移除对齐限制�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09"]
+briefing_ids: ["code-2026-12-09"]
 ---

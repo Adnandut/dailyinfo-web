@@ -15,5 +15,5 @@ summary: "Google 发布的物理工程终极考试基准，用于评估模型在
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
 ---

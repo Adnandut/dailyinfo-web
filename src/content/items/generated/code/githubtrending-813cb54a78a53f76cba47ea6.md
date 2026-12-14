@@ -15,5 +15,5 @@ summary: "把任意网站变成 CLI 并自动化已登录 Chrome，为 Claude Co
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09"]
+briefing_ids: ["code-2026-12-09"]
 ---

@@ -15,5 +15,5 @@ summary: "以 FP8/AOTI 优化 Wan2.2 视频生成并加入 finishing 后处理�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09"]
+briefing_ids: ["code-2026-12-09"]
 ---

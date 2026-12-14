@@ -15,5 +15,5 @@ summary: "Counter-Strike 游戏对局数据集，提供比赛与玩家行为数�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-08", "code-2026-12-09", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
+briefing_ids: ["code-2026-12-09", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
 ---
