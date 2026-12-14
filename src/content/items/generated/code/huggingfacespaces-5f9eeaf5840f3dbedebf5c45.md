@@ -9,11 +9,11 @@ source:
   external_id: "hugging-apps/bfs-best-face-swap"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-14T03:45:27.397433+08:00"
+retrieved_at: "2026-12-15T03:45:22.159342+08:00"
 published_at: "2026-10-08T03:46:20.241478+08:00"
-summary: "最佳人脸交换Gradio应用，支持图片中的人脸替换并保持自然融合，突出易用的人脸编辑体验。"
+summary: "提供最佳人脸替换效果的 Gradio 应用，支持上传图片快速完成高保真人脸互换。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15"]
 ---

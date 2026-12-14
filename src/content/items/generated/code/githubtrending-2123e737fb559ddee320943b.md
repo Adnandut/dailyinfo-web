@@ -9,11 +9,11 @@ source:
   external_id: "AlexsJones/llmfit"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-14T03:45:02.953330+08:00"
+retrieved_at: "2026-12-15T03:45:02.569911+08:00"
 published_at: "2026-12-14T03:45:33.508304+08:00"
-summary: "通过一条命令从数百个模型和提供商中匹配可在当前硬件上运行的LLM。"
+summary: "一条命令根据本机硬件筛选数百个模型与供应商，快速判定哪些大模型能在当前设备上运行。"
 why_it_matters: null
-tags: []
+tags: ["Rust", "本地推理", "硬件适配"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15"]
 ---

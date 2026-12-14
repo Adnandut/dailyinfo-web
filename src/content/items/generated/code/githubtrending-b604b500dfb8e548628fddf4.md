@@ -9,11 +9,11 @@ source:
   external_id: "abhinavxd/libredesk"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-14T03:45:02.953330+08:00"
+retrieved_at: "2026-12-15T03:45:02.569911+08:00"
 published_at: "2026-12-14T03:45:33.508304+08:00"
-summary: "单二进制自托管开源客服台，作为Intercom、Zendesk和Chatwoot的轻量替代方案。"
+summary: "Go 编写的开源自助客服工单系统，单二进制即可部署，是 Intercom、Zendesk、Chatwoot 的轻量替代方案。"
 why_it_matters: null
-tags: []
+tags: ["Go", "客服系统", "自托管"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15"]
 ---
