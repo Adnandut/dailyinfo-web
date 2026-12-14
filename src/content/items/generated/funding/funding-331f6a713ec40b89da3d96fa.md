@@ -14,5 +14,5 @@ summary: "未提取摘要，请查看原文。"
 why_it_matters: null
 tags: ["立项公示"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-12", "funding-2026-12-13", "funding-2026-12-14"]
+briefing_ids: ["funding-2026-12-12", "funding-2026-12-13", "funding-2026-12-14", "funding-2026-12-15"]
 ---
