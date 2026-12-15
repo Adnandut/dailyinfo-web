@@ -209,7 +209,19 @@ async function main() {
     // Precise per-day marker for the channel-history dedup (ai_news parts
     // carry no date of their own). Added inside part 1 so packParts respects
     // the length limit.
-    if (parts.length) parts[0] = `${parts[0]}\n\n📅 digest ${category.id} ${date}`;
+    if (parts.length) {
+      // The marker must FIT in part 1 (Discord's 2000-char limit): a 1975-char
+      // part + the marker exceeded it -> webhook 400. Trim part 1 at a line
+      // boundary to make room.
+      const marker = `\n\n📅 digest ${category.id} ${date}`;
+      const budget = 1950 - marker.length;
+      if (parts[0].length > budget) {
+        let cut = parts[0].lastIndexOf('\n', budget);
+        if (cut < budget / 2) cut = budget;
+        parts[0] = parts[0].slice(0, cut).trimEnd();
+      }
+      parts[0] += marker;
+    }
 
     if (dry) {
       console.log(`[discord] DRY ${category.label}: ${parts.length} part post(s) → ${pageUrl(date, category)}`);
@@ -218,7 +230,21 @@ async function main() {
     }
 
     try {
+      // Per-part dedup: partial-failure retries used to re-post every part
+      // of a half-posted category. The channel history is the shared truth.
+      let history = [];
+      if (process.env.DISCORD_BOT_TOKEN) {
+        try {
+          const wh = await fetch(webhookUrl).then((r) => r.json());
+          if (wh.channel_id) history = await fetch(`https://discord.com/api/v10/channels/${wh.channel_id}/messages?limit=80`, { headers: { Authorization: `Bot ${process.env.DISCORD_BOT_TOKEN}` } }).then((r) => r.json());
+        } catch { /* history is best-effort */ }
+      }
       for (const [index, part] of parts.entries()) {
+        const partSig = part.slice(0, 80);
+        if (history.some((m) => (m.content ?? '').slice(0, 80) === partSig)) {
+          console.log(`[discord] ${category.label}: part ${index + 1}/${parts.length} already in the channel — skipped`);
+          continue;
+        }
         await postToDiscord(webhookUrl, { username: 'DailyInfo', content: part });
         if (index < parts.length - 1) {
           await new Promise((resolveDelay) => setTimeout(resolveDelay, 800));
