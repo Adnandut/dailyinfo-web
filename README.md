@@ -98,6 +98,7 @@ Canonical 定义只在 [`src/lib/categories.ts`](src/lib/categories.ts)：
 | `resource` | `/resource/` |
 | `arxiv` | `/arxiv/` |
 | `funding` | `/funding/` |
+| `conference` | `/conference/` |
 
 新增分类 = 在该文件加一个条目；路由、导航、feed、sitemap、archive 全部自动跟随，无需改动其他文件。
 
