@@ -744,6 +744,17 @@ console.log('\n[8] Item summary markdown rendering');
   // scheme could still take.
   const jsUrl = await renderSummaryMarkdown('[点我](javascript:alert(1))');
   check('javascript: link targets are stripped', !/href\s*=\s*["']?javascript:/i.test(jsUrl), jsUrl);
+  // Conference statistics neutralizes untrusted feed text with U+200B inside
+  // www./scheme/email tokens. Pin that the rendering pipeline treats those as
+  // plain text, not GFM autolink literals.
+  const autolinks = await renderSummaryMarkdown(
+    'www\u200b.evil.example https&#58;\u200b//evil.example evil@\u200bevil.example',
+  );
+  check(
+    'U+200B barriers keep untrusted text from becoming autolinks',
+    !/<a\b/.test(autolinks) && autolinks.includes('www\u200b.evil.example'),
+    autolinks,
+  );
 
   // Guards smartypants: enabling it would silently rewrite the producer's
   // straight quotes into curly ones, editing content the web layer must render
