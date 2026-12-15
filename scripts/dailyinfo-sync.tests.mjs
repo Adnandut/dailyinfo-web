@@ -162,4 +162,56 @@ try {
   }
 }
 
+// Conference statistics are owned by dailyinfo's canonical Web publisher.
+// The legacy Markdown sync must not ingest `briefings/conference/*.md`.
+{
+  const croot = mkdtempSync(join(tmpdir(), 'dailyinfo-conference-sync-'));
+  const workspace = join(croot, 'workspace');
+  const web = join(croot, 'web');
+  const sources = join(croot, 'sources.json');
+  try {
+    mkdirSync(join(workspace, 'briefings', 'conference'), { recursive: true });
+    writeFileSync(
+      sources,
+      JSON.stringify({
+        sources: [
+          {
+            name: 'openreview_neurips_2026',
+            display_name: 'NeurIPS 2026',
+            category: 'conference',
+            url: 'https://openreview.net/group?id=NeurIPS.cc/2026/Conference',
+          },
+        ],
+      }),
+    );
+    writeFileSync(
+      join(
+        workspace,
+        'briefings',
+        'conference',
+        'openreview_neurips_2026_briefing_2026-09-26.md',
+      ),
+      '# Legacy conference listing\n\n1. **Legacy** — summary.',
+    );
+    const result = syncDailyInfo({
+      sourceRoot: workspace,
+      webRoot: web,
+      sourcesConfig: sources,
+      includePushed: false,
+      date: '',
+      apply: true,
+    });
+    assert.equal(result.added, 0, 'legacy sync ignores conference Markdown');
+    assert.equal(result.briefings_written, 0, 'no conference briefing is written');
+    assert.equal(
+      existsSync(join(web, 'src/content/briefings/generated/2026/09/26/conference.md')),
+      false,
+      'conference path stays owned by the canonical publisher',
+    );
+    passed += 1;
+  } finally {
+    rmSync(croot, { recursive: true, force: true });
+  }
+}
+
 console.log(`[dailyinfo-sync tests] ${passed}/${passed} passed`);
