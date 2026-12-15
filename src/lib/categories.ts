@@ -45,6 +45,12 @@ export const CATEGORIES = [
     label: 'Funding',
     description: '政府与资助机构的申报通知、截止日期与要点。',
   },
+  {
+    id: 'conference',
+    slug: 'conference',
+    label: 'Conference',
+    description: '已出结果会议的录用统计快照：机构、领域与口径。',
+  },
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];

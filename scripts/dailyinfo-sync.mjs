@@ -3,6 +3,10 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, w
 import { basename, dirname, join, resolve } from 'node:path';
 import { parse as parseYaml, stringify as stringifyYaml } from 'yaml';
 
+// Conference statistics are published through dailyinfo's canonical Web
+// publisher (`conference` category).  The legacy Markdown sync must not also
+// ingest `briefings/conference/*.md` (review listings/AI briefings), which
+// would write a second, conflicting briefing at the same date path.
 const CATEGORIES = new Set(['papers', 'ai_news', 'code', 'resource', 'arxiv', 'funding']);
 const FILE_RE = /^(.+)_briefing_(\d{4}-\d{2}-\d{2})(.*)\.md$/;
 const START = '<!-- dailyinfo-sync:start -->';
