@@ -488,6 +488,7 @@ const AGENT_SYSTEM =
   + '• Citation saving works for ANY fetched paper — paywalled or not. Metadata (title/authors/DOI) is enough; NEVER suggest manual citation entry or make PDF availability a condition for saving. '
   + '• Ordinal references ("paper 3 of this thread", "explain number 1", "article number 30"): FOR PART DIGESTS call the part_paper tool - the Nth article block of the part content (parts list articles as title + description with no numbers). Then fetch_paper the returned title exactly. For "the Nth article of the whole day" requests use digest_item (global numbering). If the requested number exceeds the part size, say so and give the count. Never search by topic keywords for an ordinal reference. '
   + '• TITLE PRECEDENCE: when the user\'s own message contains a paper title, that EXACT title is the fetch_paper argument — never substitute a different title from the thread context (the context lists many; the user\'s message names the one they mean). Only fall back to context titles for ambiguous references ("that paper", "article 2"). '
+  + '• FOLLOW-UP QUESTIONS about the last fetched paper ("what is dynamic flow matching?", "how does the method work?") → answer from the paper\'s summary ALREADY in the context — the user wants the paper\'s own explanation, not a fresh web search. Use web_search only if the summary genuinely lacks the answer, and say so. '
   + '• NEVER promise an action in your final answer ("I will fetch it next"). Either perform the action with tools before answering, or state plainly what you found and what is possible. '
   + '• Paywalled paper + the user wants the full text → offer the university flow: "open the paper via webvpn.dlut.edu.cn, copy the PDF or article URL from the address bar, then say uni <that link>". If they paste such a link, call uni_fetch with it (and append " | <the paywalled paper page URL>" when known) — access is checked with their own session cookie, the PDF is downloaded + summarized, and the link pattern is learned per journal for next time. The uni output is already user-facing; do not repeat it. '
   + '• Small talk or anything needing no tool → reply with {"answer": "..."} immediately. '
@@ -620,7 +621,17 @@ async function runTool(tool, argument, ctx) {
         return `FETCH: no confident match for "${argument}". Candidates (pick one by re-running fetch with "--pick N"):\n${ranking}`;
       }
       threadPaper.set(io.contextKey, fetchedTitle);
-      writeAgentState({ lastPaperTitle: fetchedTitle, lastPaperUrl: paperUrl });
+      // Keep the fetch's own summary/abstract text — follow-up conceptual
+      // questions ("what is dynamic flow matching?") are answered from THIS,
+      // not from a fresh web search.
+      const cleanFetchOut = cleanLogForReply(job.log) || job.result || '';
+      const abstractMatch = cleanFetchOut.match(/Meanwhile, here is the abstract:\s*([\s\S]+)/);
+      const paperSummary = abstractMatch ? abstractMatch[1].trim() : cleanFetchOut;
+      writeAgentState({
+        lastPaperTitle: fetchedTitle,
+        lastPaperUrl: paperUrl,
+        lastPaperSummary: clip(paperSummary, 3000),
+      });
       // The fetch output IS the user-facing content — deliver it directly.
       // NB: no chained summarize here. When an OA PDF exists, the fetch has
       // ALREADY produced the full-text summary; when paywalled, there is no
@@ -994,6 +1005,7 @@ export async function agentHandle(text, io) {
   const contextBlock =
     `Last fetched paper in THIS thread: ${threadPaper.get(io.contextKey) || '(none)'}`
     + (state.lastPaperUrl ? `\nIts link: ${state.lastPaperUrl}` : '')
+    + (state.lastPaperSummary ? `\n\nThe paper's summary (from the fetch — use this for follow-up questions about the paper):\n${state.lastPaperSummary}` : '')
     + (history ? `\n\nThread context:\n${clip(history, 1400)}` : '')
     + `\n\nUser message: ${text}`;
 
