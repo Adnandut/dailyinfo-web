@@ -15,5 +15,5 @@ summary: "black-forest-labs 的 flung-8B 文本生成模型，以 8B 参数主�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-09", "code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
 ---

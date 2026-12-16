@@ -15,5 +15,5 @@ summary: "集成Qwen-2.1-Turbo、换脸、MOSS图像编辑、外绘与细节增�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-09", "code-2026-12-10", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-10", "code-2026-12-12"]
 ---

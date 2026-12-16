@@ -15,5 +15,5 @@ summary: "多智能体编排框架，支持群体协作、自主工作流、自�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-09", "code-2026-12-10"]
+briefing_ids: ["code-2026-12-10"]
 ---
