@@ -9,11 +9,11 @@ source:
   external_id: "horizon-rust/horizon"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-15T03:45:02.569911+08:00"
+retrieved_at: "2026-12-16T03:45:03.084713+08:00"
 published_at: "2026-12-15T03:45:27.205711+08:00"
-summary: "用 Rust 重写 Minecraft 26.3，探索以系统级语言实现高性能、内存安全的 Minecraft 兼容实现。"
+summary: "用 Rust 重写 Minecraft 26.3 的开源项目，核心亮点是以 Rust 的原生性能探索更快的游戏实现。"
 why_it_matters: null
-tags: ["Minecraft", "Rust", "游戏"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15"]
+briefing_ids: ["code-2026-12-15", "code-2026-12-16"]
 ---

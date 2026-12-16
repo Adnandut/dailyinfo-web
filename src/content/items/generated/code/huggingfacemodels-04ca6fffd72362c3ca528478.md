@@ -9,11 +9,11 @@ source:
   external_id: "deepseek-ai/DeepSeek-V4.1-Flash-1214"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-15T03:45:09.043736+08:00"
+retrieved_at: "2026-12-16T03:45:09.989771+08:00"
 published_at: "2026-12-15T03:45:27.205711+08:00"
-summary: "DeepSeek 面向多模态场景推出的 Flash 轻量高速版本，强调低延迟推理体验。"
+summary: "DeepSeek 推出的 V4.1 轻量快速多模态模型，支持图文理解与文本生成，面向高效推理场景。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15"]
+briefing_ids: ["code-2026-12-15", "code-2026-12-16"]
 ---

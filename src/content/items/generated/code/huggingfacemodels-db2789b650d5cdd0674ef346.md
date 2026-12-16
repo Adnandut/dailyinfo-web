@@ -9,11 +9,11 @@ source:
   external_id: "BILGEM-AI/Bilge-9B-base"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-15T03:45:09.043736+08:00"
+retrieved_at: "2026-12-16T03:45:09.989771+08:00"
 published_at: "2026-12-15T03:45:27.205711+08:00"
-summary: "BILGEM 推出的 9B 参数基础文本生成模型，重点面向土耳其语等低资源语言能力建设。"
+summary: "BILGEM-AI 的 Bilge-9B 基座语言模型，面向土耳其语及多语言文本生成与研究。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15"]
+briefing_ids: ["code-2026-12-15", "code-2026-12-16"]
 ---
