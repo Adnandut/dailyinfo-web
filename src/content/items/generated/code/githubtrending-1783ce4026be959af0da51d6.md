@@ -15,5 +15,5 @@ summary: "成熟的开源分布式 RESTful 搜索引擎，提供全文检索、�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-11"]
 ---

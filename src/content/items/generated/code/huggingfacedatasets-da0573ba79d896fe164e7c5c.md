@@ -15,5 +15,5 @@ summary: "harness-hub/UltraTerminal 是集成命令增强与工作流管理的�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
 ---

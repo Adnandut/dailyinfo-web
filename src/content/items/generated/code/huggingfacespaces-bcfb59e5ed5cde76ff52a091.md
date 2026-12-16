@@ -15,5 +15,5 @@ summary: "基于Qwen-Image-21的无审查图像生成Gradio应用，突出开放
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-11", "code-2026-12-12"]
 ---

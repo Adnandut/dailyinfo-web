@@ -15,5 +15,5 @@ summary: "面向红队场景的自主黑客代理，利用 AI 自动化执行侦
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-16"]
 ---

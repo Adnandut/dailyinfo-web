@@ -15,5 +15,5 @@ summary: "r3nzsec/air-ds-2026-001-artex-mizan-chain 聚焦 Artex Mizan 链的安
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
 ---

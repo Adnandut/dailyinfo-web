@@ -15,5 +15,5 @@ summary: "Looped-Qwen4-35B-A3B 采用循环/迭代机制的实验变体，探索
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-12"]
 ---

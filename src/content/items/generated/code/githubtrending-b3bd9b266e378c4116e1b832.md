@@ -15,5 +15,5 @@ summary: "面向聊天平台的多模型 AI Agent 编排平台，支持工作流
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
+briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
 ---

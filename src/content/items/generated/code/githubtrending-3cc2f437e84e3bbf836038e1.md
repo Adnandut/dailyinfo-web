@@ -15,5 +15,5 @@ summary: "开源推理引擎，将模型权重分布到 GPU、内存和 SSD 上�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-11"]
+briefing_ids: ["code-2026-12-11"]
 ---

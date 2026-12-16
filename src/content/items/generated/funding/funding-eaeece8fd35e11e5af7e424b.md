@@ -14,5 +14,5 @@ summary: "社会各界需在截止日期前通过电子邮件、信函或传真�
 why_it_matters: null
 tags: ["征求意见"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-10", "funding-2026-12-11", "funding-2026-12-12", "funding-2026-12-13", "funding-2026-12-14", "funding-2026-12-15", "funding-2026-12-16"]
+briefing_ids: ["funding-2026-12-11", "funding-2026-12-12", "funding-2026-12-13", "funding-2026-12-14", "funding-2026-12-15", "funding-2026-12-16"]
 ---

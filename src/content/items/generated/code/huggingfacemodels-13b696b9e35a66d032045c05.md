@@ -15,5 +15,5 @@ summary: "Cohere Transcribe 2.0 Nano轻量语音识别模型，在较小体积�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-10", "code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-13", "code-2026-12-14"]
 ---
