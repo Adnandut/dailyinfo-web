@@ -9,11 +9,11 @@ source:
   external_id: "thinkingmachines/Inkling-2-Mini-Base"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-16T03:45:09.989771+08:00"
+retrieved_at: "2026-12-17T03:45:06.018357+08:00"
 published_at: "2026-12-14T03:45:33.508304+08:00"
-summary: "Thinking Machines 的 Inkling-2 Mini 基座多模态模型，支持图文理解并面向轻量级研究与应用。"
+summary: "Inkling-2-Mini-Base 是 Thinking Machines 的小型多模态基座模型，侧重图文理解与轻量端侧部署。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
 ---

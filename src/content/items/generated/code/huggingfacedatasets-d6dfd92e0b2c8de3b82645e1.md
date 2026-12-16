@@ -9,11 +9,11 @@ source:
   external_id: "RPGForgeAI/librivox-character-voices"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-16T03:45:17.450558+08:00"
+retrieved_at: "2026-12-17T03:45:13.434840+08:00"
 published_at: "2026-12-08T03:45:54.455776+08:00"
-summary: "RPGForgeAI/librivox-character-voices 基于 LibriVox 有声书构建角色语音数据集，为角色化语音合成与配音提供多样化声音素材。"
+summary: "基于 LibriVox 有声书构建的角色语音数据集，为 RPG 与语音合成提供多角色、多风格语音素材。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
 ---

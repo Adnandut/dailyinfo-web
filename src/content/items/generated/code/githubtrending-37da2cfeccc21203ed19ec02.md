@@ -9,11 +9,11 @@ source:
   external_id: "BitterSecurity/Decepticon"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-16T03:45:03.084713+08:00"
+retrieved_at: "2026-12-17T03:45:01.067703+08:00"
 published_at: "2026-12-07T03:45:33.693211+08:00"
-summary: "面向红队场景的自主黑客代理，利用 AI 自动化执行侦察与攻击链任务。"
+summary: "面向红队场景的自主黑客 Agent，自动化执行攻击模拟与安全测试任务。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17"]
 ---

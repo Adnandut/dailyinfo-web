@@ -9,11 +9,11 @@ source:
   external_id: "Vyber07/cyber-security"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-16T03:45:17.450558+08:00"
+retrieved_at: "2026-12-17T03:45:13.434840+08:00"
 published_at: "2026-10-19T03:45:37.990334+08:00"
-summary: "Vyber07/cyber-security 汇集网络安全学习与实践资源，覆盖常见攻防场景并支持快速检索与复现。"
+summary: "面向网络安全领域的高质量资源库，汇聚安全知识与实践内容，适合安全研究、教学与能力评测。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
 ---
