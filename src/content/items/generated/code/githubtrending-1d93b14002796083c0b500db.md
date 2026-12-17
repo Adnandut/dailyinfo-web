@@ -15,5 +15,5 @@ summary: "Zed 开源的 Rust GPU 加速 UI 框架，融合立即模式与保留�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13"]
 ---

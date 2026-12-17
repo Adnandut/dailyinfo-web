@@ -15,5 +15,5 @@ summary: "MiniMax Code 在成本与注意力约束下提供智能编码能力，
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-12"]
 ---

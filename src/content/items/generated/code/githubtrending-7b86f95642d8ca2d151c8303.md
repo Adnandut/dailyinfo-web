@@ -15,5 +15,5 @@ summary: "Salesforce 官方精选的应用构建智能体技能集，针对 Agen
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-12"]
 ---

@@ -15,5 +15,5 @@ summary: "LumineResearch 发布的 Lumine2 研究数据集，为模型训练与�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
 ---

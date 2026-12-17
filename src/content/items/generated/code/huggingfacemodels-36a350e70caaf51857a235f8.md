@@ -15,5 +15,5 @@ summary: "Qwen/Qwen4-35B-A3B 是阿里 Qwen4 系列总参 35B、激活 3B 的 Mo
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
 ---

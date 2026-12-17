@@ -15,5 +15,5 @@ summary: "Qwen4-35B-A3B的去审查GGUF量化版本，面向本地化图文生�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13"]
 ---

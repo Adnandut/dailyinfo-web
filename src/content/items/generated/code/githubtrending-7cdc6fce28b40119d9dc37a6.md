@@ -15,5 +15,5 @@ summary: "汇集 AI 副业赚钱项目与实践指南的手册，帮助用户利
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-12"]
 ---

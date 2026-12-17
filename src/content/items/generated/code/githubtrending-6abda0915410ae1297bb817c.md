@@ -15,5 +15,5 @@ summary: "面向智能体的可学习记忆系统，让 Agent 在持续使用中
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12"]
+briefing_ids: ["code-2026-12-12"]
 ---

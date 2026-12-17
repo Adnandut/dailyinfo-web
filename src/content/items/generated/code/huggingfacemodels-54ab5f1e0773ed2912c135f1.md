@@ -15,5 +15,5 @@ summary: "Strata引擎优化的Qwen4-35B-A3B文本生成版本，兼顾大模型
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-11", "code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13", "code-2026-12-14"]
 ---
