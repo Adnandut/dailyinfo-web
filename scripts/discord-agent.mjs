@@ -494,6 +494,7 @@ const AGENT_SYSTEM =
   + '• Small talk or anything needing no tool → reply with {"answer": "..."} immediately. '
   + '• Recurring multi-step workflows have SKILLS — if one matches the request, call use_skill and then follow its instructions step by step with the other tools. '
   + '• Multiple requests queue automatically (the runner serializes them) — a second request waits its turn and still gets its full result; never say a request was merely "queued" without its tool having run. '
+  + '• ONE request = the paper(s) the user named. NEVER fetch additional or related papers autonomously — even when an obvious companion paper sits in the thread context. If one exists, mention its title in a single line instead of fetching; fetch only when the user asks for it. '
   + '• Tool output already delivered to the user must NOT be repeated in the final answer — synthesize, add next steps, or keep the answer to one line.';
 
 const TOOL_SPEC = [
