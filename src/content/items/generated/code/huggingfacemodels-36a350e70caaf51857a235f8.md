@@ -9,11 +9,11 @@ source:
   external_id: "Qwen/Qwen4-35B-A3B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-17T03:45:06.018357+08:00"
+retrieved_at: "2026-12-18T03:45:06.623677+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "Qwen/Qwen4-35B-A3B 是阿里 Qwen4 系列总参 35B、激活 3B 的 MoE 多模态模型，在推理成本与综合能力之间取得平衡。"
+summary: "Qwen4-35B-A3B 采用 35B 总参数、A3B 激活的 MoE 架构，兼顾多模态理解能力与推理效率。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
 ---

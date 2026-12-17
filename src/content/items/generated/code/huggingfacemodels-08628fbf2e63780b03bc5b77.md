@@ -9,11 +9,11 @@ source:
   external_id: "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-17T03:45:06.018357+08:00"
+retrieved_at: "2026-12-18T03:45:06.623677+08:00"
 published_at: "2026-12-17T03:45:29.064727+08:00"
-summary: "OpenUncensored 版 DeepSeek-V4.1-Flash-1214 去除内容审查限制，强调开放、自由的多模态文本生成。"
+summary: "DeepSeek-V4.1-Flash-1214-Uncensored 是 DeepSeek 多模态 Flash 模型的无审查版本，面向更开放的图文理解与生成应用。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17"]
+briefing_ids: ["code-2026-12-17", "code-2026-12-18"]
 ---

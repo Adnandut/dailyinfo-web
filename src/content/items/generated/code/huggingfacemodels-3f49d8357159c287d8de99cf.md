@@ -9,11 +9,11 @@ source:
   external_id: "unsloth/DeepSeek-V4.1-Flash-1214-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-17T03:45:06.018357+08:00"
+retrieved_at: "2026-12-18T03:45:06.623677+08:00"
 published_at: "2026-12-17T03:45:29.064727+08:00"
-summary: "unsloth 版 DeepSeek-V4.1-Flash-1214 GGUF 通过量化显著降低显存门槛，让多模态 Flash 模型可在本地消费级硬件运行。"
+summary: "unsloth/DeepSeek-V4.1-Flash-1214-GGUF 将 DeepSeek 多模态 Flash 模型封装为 GGUF 量化格式，便于本地高效推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17"]
+briefing_ids: ["code-2026-12-17", "code-2026-12-18"]
 ---

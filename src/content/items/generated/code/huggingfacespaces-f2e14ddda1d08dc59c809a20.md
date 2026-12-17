@@ -9,11 +9,11 @@ source:
   external_id: "ideogram-ai/ideogram-4.6"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-17T03:45:21.637659+08:00"
+retrieved_at: "2026-12-18T03:45:18.147123+08:00"
 published_at: "2026-12-13T03:46:04.097104+08:00"
-summary: "ideogram-ai/ideogram-4.6 — Ideogram 4.6 文生图模型的交互式演示，突出高质量文字渲染与图像生成能力。"
+summary: "Ideogram 4.6 的 Gradio 演示，聚焦高质量图像生成与精准文字渲染。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
 ---

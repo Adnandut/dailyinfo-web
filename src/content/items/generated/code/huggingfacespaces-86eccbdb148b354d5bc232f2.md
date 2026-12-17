@@ -9,11 +9,11 @@ source:
   external_id: "ACE-Music/ACE-Music-V1-Flash"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-17T03:45:21.637659+08:00"
+retrieved_at: "2026-12-18T03:45:18.147123+08:00"
 published_at: "2026-12-16T03:45:31.585147+08:00"
-summary: "ACE-Music/ACE-Music-V1-Flash — ACE-Music V1 Flash 音乐生成模型的交互演示，支持快速生成高质量音乐片段。"
+summary: "ACE-Music V1 Flash 的轻量音乐生成应用，主打低延迟与快速产出高质量音乐片段。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
 ---
