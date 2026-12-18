@@ -14,5 +14,5 @@ summary: "ICLR 2026 主会共 5353 篇，覆盖 57 个官方领域、124 家已�
 why_it_matters: null
 tags: ["conference", "stats"]
 language: "zh-CN"
-briefing_ids: ["conference-2026-12-18"]
+briefing_ids: []
 ---
