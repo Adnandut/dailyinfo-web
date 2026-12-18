@@ -9,11 +9,11 @@ source:
   external_id: "SteelmanLabs/Dexter-1-0.8B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-18T03:45:06.623677+08:00"
+retrieved_at: "2026-12-19T03:45:18.776770+08:00"
 published_at: "2026-12-16T03:45:31.585147+08:00"
-summary: "Dexter-1-0.8B 是面向机器人任务的 0.8B 小参数模型，强调轻量化具身智能与机器人控制部署。"
+summary: "Dexter-1-0.8B 是 0.8B 轻量机器人模型，面向机器人任务控制与具身智能应用。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "obra/superpowers"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-18T03:45:01.521805+08:00"
+retrieved_at: "2026-12-19T03:45:13.928278+08:00"
 published_at: "2026-10-02T05:31:00.047781+08:00"
-summary: "可落地的代理技能框架与软件开发方法论，将 AI 代理能力转化为可复用工程实践。"
+summary: "可落地的 Agentic 技能框架与软件开发方法论。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-18", "code-2026-12-19"]
 ---

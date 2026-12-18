@@ -9,11 +9,11 @@ source:
   external_id: "google-gemini/gemini-skills"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-18T03:45:01.521805+08:00"
+retrieved_at: "2026-12-19T03:45:13.928278+08:00"
 published_at: "2026-12-18T03:45:25.305451+08:00"
-summary: "面向 Gemini API、SDK 及模型/代理交互的官方技能库，提供可复用调用与集成示例。"
+summary: "面向 Gemini API、SDK 及模型/Agent 交互的技能集合。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18"]
+briefing_ids: ["code-2026-12-18", "code-2026-12-19"]
 ---

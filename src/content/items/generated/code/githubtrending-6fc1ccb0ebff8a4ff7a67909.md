@@ -9,11 +9,11 @@ source:
   external_id: "commaai/openpilot"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-18T03:45:01.521805+08:00"
+retrieved_at: "2026-12-19T03:45:13.928278+08:00"
 published_at: "2026-12-18T03:45:25.305451+08:00"
-summary: "面向机器人的开源操作系统，目前已为 300+ 车型升级驾驶辅助能力。"
+summary: "机器人操作系统，目前已为 300+ 支持车型升级驾驶辅助系统。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18"]
+briefing_ids: ["code-2026-12-18", "code-2026-12-19"]
 ---
