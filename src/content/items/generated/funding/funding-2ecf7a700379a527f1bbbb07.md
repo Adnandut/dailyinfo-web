@@ -14,5 +14,5 @@ summary: "项目负责人需在线提交2026年度项目进展报告，涉及合
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-18"]
+briefing_ids: ["funding-2026-12-18", "funding-2026-12-19"]
 ---
