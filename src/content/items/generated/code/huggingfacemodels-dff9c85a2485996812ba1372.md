@@ -15,5 +15,5 @@ summary: "Ideogram-4.6-dev-Comfy 是适配 ComfyUI 的 Ideogram 4.6 图像到图
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
 ---

@@ -15,5 +15,5 @@ summary: "揭示北极海冰减少后大气响应的平流层路径显著依赖�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["papers-2026-12-12", "papers-2026-12-16"]
+briefing_ids: ["papers-2026-12-16"]
 ---

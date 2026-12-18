@@ -15,5 +15,5 @@ summary: "《流放之路2》的社区版离线构建规划与数值模拟工具
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-12", "code-2026-12-13"]
+briefing_ids: ["code-2026-12-13"]
 ---

@@ -15,5 +15,5 @@ summary: "Qwen4-35B-A3B-GSQ-RCO-GGUF 采用 GSQ-RCO 量化压缩并封装为 GGU
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-12", "code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
 ---
