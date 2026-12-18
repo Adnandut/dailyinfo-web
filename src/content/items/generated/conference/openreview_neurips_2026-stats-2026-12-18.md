@@ -8,7 +8,7 @@ source:
   url: "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-18T05:03:23.303000+08:00"
+retrieved_at: "2026-12-18T10:21:38.623000+08:00"
 published_at: "2026-12-18T05:03:23.303000+08:00"
 summary: "NeurIPS 2026 主会共 7895 篇，覆盖 59 个官方领域、123 家已归一机构。"
 why_it_matters: null
