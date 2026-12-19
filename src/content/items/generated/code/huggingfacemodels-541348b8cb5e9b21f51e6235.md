@@ -9,11 +9,11 @@ source:
   external_id: "LoyalAI/loyal-6gb"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-19T03:45:18.776770+08:00"
+retrieved_at: "2026-12-20T03:45:08.324640+08:00"
 published_at: "2026-12-18T03:45:25.305451+08:00"
-summary: "loyal-6gb 是 6GB 显存可运行的文本生成模型，主打低资源本地部署。"
+summary: "LoyalAI/loyal-6gb 是面向 6GB 级资源环境的轻量文本生成模型，强调低显存占用下的本地推理能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20"]
 ---

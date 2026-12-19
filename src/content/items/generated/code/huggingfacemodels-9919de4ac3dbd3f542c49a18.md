@@ -9,11 +9,11 @@ source:
   external_id: "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-19T03:45:18.776770+08:00"
+retrieved_at: "2026-12-20T03:45:08.324640+08:00"
 published_at: "2026-12-07T03:45:33.693211+08:00"
-summary: "Qwen4-35B-A3B-GSQ-RCO-GGUF 采用 GSQ-RCO 量化策略，在压缩模型体积的同时尽量保持多模态推理精度。"
+summary: "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF 采用 GSQ-RCO 量化方案压缩 Qwen4-35B-A3B，在 GGUF 格式下兼顾多模态性能与部署效率。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20"]
 ---

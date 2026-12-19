@@ -9,11 +9,11 @@ source:
   external_id: "harness-hub/UltraTerminal"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-19T03:45:27.868322+08:00"
+retrieved_at: "2026-12-20T03:45:16.208749+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "面向 AI 智能体的增强终端 Harness，统一命令执行、会话控制与任务编排，提升终端自动化与可观测性。"
+summary: "面向AI代理的超强终端环境，提供可执行、可观测的命令行交互沙箱以支撑复杂任务自动化。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20"]
 ---

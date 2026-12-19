@@ -9,11 +9,11 @@ source:
   external_id: "harness-hub/harness-leaderboard"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-19T03:45:36.686150+08:00"
+retrieved_at: "2026-12-20T03:45:20.687921+08:00"
 published_at: "2026-12-02T03:46:47.450933+08:00"
-summary: "容器化部署的 harness 评测排行榜，集中对比不同智能体执行框架的性能表现与排名。"
+summary: "harness-leaderboard 是面向 AI 智能体/Harness 的容器化排行榜，提供可复现的评测对比与性能排名。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20"]
 ---
