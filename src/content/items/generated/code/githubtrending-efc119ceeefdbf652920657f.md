@@ -15,5 +15,5 @@ summary: "开源实时全球情报仪表盘、REST API与MCP服务器，汇集�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-14"]
 ---

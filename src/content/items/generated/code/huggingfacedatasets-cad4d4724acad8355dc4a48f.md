@@ -15,5 +15,5 @@ summary: "基于 Three.js 的可爱风格 3D 场景与组件，展示轻量级 W
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-14"]
 ---

@@ -15,5 +15,5 @@ summary: "Google Magenta 实时音频到音频模型，支持低延迟声音转�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
 ---

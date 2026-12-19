@@ -15,5 +15,5 @@ summary: "Qwen4-35B-A3B-Uncensored-GGUF 提供去审查并 GGUF 量化的多模�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19"]
 ---

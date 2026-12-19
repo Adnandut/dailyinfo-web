@@ -15,5 +15,5 @@ summary: "面向网络安全场景的 Qwen4-35B-A3B GGUF 量化版，便于本�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
 ---

@@ -15,5 +15,5 @@ summary: "让AI编程代理像最懒的资深开发者一样思考，以“最�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-14"]
 ---

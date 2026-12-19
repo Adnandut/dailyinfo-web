@@ -15,5 +15,5 @@ summary: "基于Wan2.2的图像转视频Gradio演示，支持将静态图片生�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14"]
+briefing_ids: ["code-2026-12-14"]
 ---

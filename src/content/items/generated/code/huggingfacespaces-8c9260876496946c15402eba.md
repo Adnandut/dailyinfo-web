@@ -15,5 +15,5 @@ summary: "俄语 MoE 技术博客文章，系统解析混合专家模型的工�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-13", "code-2026-12-14", "code-2026-12-15"]
+briefing_ids: ["code-2026-12-14", "code-2026-12-15"]
 ---
