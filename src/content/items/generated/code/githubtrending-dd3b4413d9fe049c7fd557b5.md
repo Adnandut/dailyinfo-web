@@ -9,11 +9,11 @@ source:
   external_id: "HiveForensics-AI/knolo-core"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-20T03:45:03.620285+08:00"
+retrieved_at: "2026-12-21T03:45:05.397647+08:00"
 published_at: "2026-12-20T03:45:28.681553+08:00"
-summary: "面向 AI Agent 间知识共享的开源框架，可将知识打包为可验证 Knowledge Image、按摘要固定并通过 MCP 本地挂载，无需向量数据库。"
+summary: "HiveForensics-AI/knolo-core — 让 AI agent 互相共享知识的开放框架：把知识打包成可验证的 Knowledge Image、按摘要固定并通过 MCP 本地挂载，本地优先、确定性且无需向量数据库。"
 why_it_matters: null
-tags: []
+tags: ["Agent知识共享", "MCP", "可验证", "本地优先"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21"]
 ---

@@ -15,5 +15,5 @@ summary: "面向金融市场语言打造的基础模型，探索用统一基础�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-16"]
 ---

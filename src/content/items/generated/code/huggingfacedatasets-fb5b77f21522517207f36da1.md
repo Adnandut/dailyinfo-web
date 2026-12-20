@@ -9,11 +9,11 @@ source:
   external_id: "ernie-research/Unlimited-SVG-Bench"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-20T03:45:16.208749+08:00"
+retrieved_at: "2026-12-21T03:45:27.924504+08:00"
 published_at: "2026-12-19T03:45:44.028102+08:00"
-summary: "面向生成模型的可扩展SVG矢量图基准，覆盖多样图形任务以评估复杂矢量代码生成与渲染一致性。"
+summary: "面向 SVG 生成的可扩展评测基准，以不限量的测试样本衡量模型在矢量图形代码生成与渲染一致性上的能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
 ---

@@ -15,5 +15,5 @@ summary: "NousResearch 推出的可随用户需求成长演进的智能体，主
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-15", "code-2026-12-16"]
 ---

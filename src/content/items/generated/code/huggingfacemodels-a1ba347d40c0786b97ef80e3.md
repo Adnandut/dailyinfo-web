@@ -9,11 +9,11 @@ source:
   external_id: "unsloth/Muse-Glimmer-1.5-30B-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-20T03:45:08.324640+08:00"
+retrieved_at: "2026-12-21T03:45:18.472402+08:00"
 published_at: "2026-12-20T03:45:28.681553+08:00"
-summary: "unsloth/Muse-Glimmer-1.5-30B-GGUF 提供 Muse-Glimmer-1.5-30B 的 GGUF 量化版本，方便在本地环境部署 30B 多模态模型。"
+summary: "unsloth 量化的 Muse-Glimmer-1.5-30B GGUF 版本，降低 30B 图文多模态模型的本地部署门槛并保持推理效率。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21"]
 ---

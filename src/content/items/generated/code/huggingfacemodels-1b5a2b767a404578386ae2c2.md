@@ -15,5 +15,5 @@ summary: "SC117 的 abliterated+UD 量化版 Qwen4-35B-A3B GGUF 移除内容对�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
 ---

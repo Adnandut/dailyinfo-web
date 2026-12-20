@@ -9,11 +9,11 @@ source:
   external_id: "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-20T03:45:20.687921+08:00"
+retrieved_at: "2026-12-21T03:45:32.063514+08:00"
 published_at: "2026-12-19T03:45:44.028102+08:00"
-summary: "Wan_2.2_I2V_14B_Custom_Lora 是基于 Wan 2.2 14B 的自定义 LoRA 图生视频应用，支持将静态图像转为动态视频。"
+summary: "基于 Wan 2.2 14B 图像转视频模型的定制 LoRA 工作流，用于可复现的个性化图生视频生成。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
 ---

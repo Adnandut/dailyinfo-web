@@ -15,5 +15,5 @@ summary: "面向 Web 应用与 API 的 AI 渗透测试工具，通过分析源�
 why_it_matters: null
 tags: ["AI Agent", "安全测试", "漏洞验证"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15"]
+briefing_ids: ["code-2026-12-15"]
 ---

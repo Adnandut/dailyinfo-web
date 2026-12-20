@@ -9,11 +9,11 @@ source:
   external_id: "Poij3012/Myspace"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-20T03:45:20.687921+08:00"
+retrieved_at: "2026-12-21T03:45:32.063514+08:00"
 published_at: "2026-12-20T03:45:28.681553+08:00"
-summary: "Myspace 是基于 Gradio 的个性化空间交互演示，提供轻量化的内容展示与快速体验入口。"
+summary: "面向个人空间场景的 Gradio 应用，聚合可配置功能并提供即开即用的交互界面。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21"]
 ---

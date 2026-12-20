@@ -15,5 +15,5 @@ summary: "一条命令根据本机硬件筛选数百个模型与供应商，快�
 why_it_matters: null
 tags: ["Rust", "本地推理", "硬件适配"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15"]
+briefing_ids: ["code-2026-12-15"]
 ---

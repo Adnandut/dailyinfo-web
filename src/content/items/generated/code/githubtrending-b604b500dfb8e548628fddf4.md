@@ -15,5 +15,5 @@ summary: "Go 编写的开源自助客服工单系统，单二进制即可部署�
 why_it_matters: null
 tags: ["Go", "客服系统", "自托管"]
 language: "zh-CN"
-briefing_ids: ["code-2026-12-14", "code-2026-12-15"]
+briefing_ids: ["code-2026-12-15"]
 ---
