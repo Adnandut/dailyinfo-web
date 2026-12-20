@@ -99,7 +99,10 @@ export function extractSections(body) {
 /** Pack section blocks into 【Part N/M】 texts of ≤PART_CHARS. A single
  * over-long section is split at line boundaries where possible. */
 export function packParts(sections) {
-  const blocks = sections.map((section) => `**${section.title}**\n${section.summary.trim()}`);
+  // Section titles render as Discord H2 headers — larger, colored text (the
+  // user-requested styling). The `## ` prefix is part of the block, so the
+  // part_paper tool's heading filter skips these blocks automatically.
+  const blocks = sections.map((section) => `## ${section.title}\n${section.summary.trim()}`);
   const parts = [];
   let current = '';
   for (const block of blocks) {
