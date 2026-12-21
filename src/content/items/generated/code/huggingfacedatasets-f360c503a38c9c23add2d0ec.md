@@ -9,11 +9,11 @@ source:
   external_id: "baselabs/nibbling-environments"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-21T03:45:27.924504+08:00"
+retrieved_at: "2026-12-22T03:45:21.710364+08:00"
 published_at: "2026-12-19T03:45:44.028102+08:00"
-summary: "一组轻量级智能体与强化学习环境集合，提供结构简洁、易于定制的交互式任务以加速策略探索与评测。"
+summary: "提供轻量、可组合的智能体交互环境集合，以“小口”任务设计降低实验门槛并支持快速迭代评测。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
 ---

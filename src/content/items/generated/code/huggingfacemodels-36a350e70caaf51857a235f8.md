@@ -9,11 +9,11 @@ source:
   external_id: "Qwen/Qwen4-35B-A3B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-21T03:45:18.472402+08:00"
+retrieved_at: "2026-12-22T03:45:13.897019+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "Qwen4-35B-A3B 采用 35B 总参数、3B 激活的 MoE 设计，提供高吞吐、低成本的图文多模态理解与生成能力。"
+summary: "35B总参数、3B激活的Qwen4 MoE图文模型，兼具多模态能力与低成本推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
 ---

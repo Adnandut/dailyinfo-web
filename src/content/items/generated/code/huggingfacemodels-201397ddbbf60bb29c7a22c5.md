@@ -9,11 +9,11 @@ source:
   external_id: "Sandflow/dust-research-v1-9b"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-21T03:45:18.472402+08:00"
+retrieved_at: "2026-12-22T03:45:13.897019+08:00"
 published_at: "2026-12-21T03:45:41.478911+08:00"
-summary: "dust-research-v1-9b 是 9B 级图文多模态研究模型，面向视觉语言理解与实验性多模态能力探索。"
+summary: "9B级图文多模态研究模型，面向跨模态理解与实验性探索。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-21"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-22"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-21T03:45:18.472402+08:00"
+retrieved_at: "2026-12-22T03:45:13.897019+08:00"
 published_at: "2026-12-21T03:45:41.478911+08:00"
-summary: "Nemotron-Labs-Cascade-3-30B-A3B 是 NVIDIA 的 30B 级稀疏 MoE 文本生成模型，主打级联式高效推理与低激活成本。"
+summary: "30B总参数、3B激活的Cascade-3文本生成MoE模型，主打级联式高效生成。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-21"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-22"]
 ---
