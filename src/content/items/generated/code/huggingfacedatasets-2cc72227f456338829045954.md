@@ -15,5 +15,5 @@ summary: "weightspacelabs/theta-embeddings 提供 Theta 系列嵌入表示，面
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-16"]
 ---

@@ -15,5 +15,5 @@ summary: "DeepSeek-V4.1-Flash-1214 是面向图文理解与生成的高效多模
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
 ---

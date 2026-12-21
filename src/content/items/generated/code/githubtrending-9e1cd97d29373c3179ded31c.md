@@ -15,5 +15,5 @@ summary: "开源 AI 视频编辑器，支持用 Claude Code、Codex 或 Studio �
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17"]
 ---

@@ -15,5 +15,5 @@ summary: "NVIDIA 提供的仿真就绪 3D 资产库，可直接接入机器人�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
 ---

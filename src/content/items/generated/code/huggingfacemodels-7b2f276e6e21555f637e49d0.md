@@ -15,5 +15,5 @@ summary: "baidu/Unlimited-SVG 是百度推出的多模态 SVG 生成模型，主
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17"]
 ---

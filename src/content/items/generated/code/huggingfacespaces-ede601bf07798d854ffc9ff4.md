@@ -15,5 +15,5 @@ summary: "Kandinsky ImageSR 2.0 图像超分演示，专注高质量放大与细
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-19"]
 ---

@@ -15,5 +15,5 @@ summary: "Swift-Qwen4-35B 的静态倒计时页面，用于跟踪该模型的发
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
 ---

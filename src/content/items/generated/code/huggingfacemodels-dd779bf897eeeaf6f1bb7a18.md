@@ -15,5 +15,5 @@ summary: "Nanbeige4.3-3B 是 3B 参数文本生成模型，强调小体积、易
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
 ---

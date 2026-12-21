@@ -15,5 +15,5 @@ summary: "Qwen4 WebGPU 浏览器端演示，利用 WebGPU 在本地运行 Qwen4 
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-15", "code-2026-12-16"]
+briefing_ids: ["code-2026-12-16"]
 ---
