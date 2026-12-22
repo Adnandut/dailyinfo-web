@@ -9,11 +9,11 @@ source:
   external_id: "openhackai/OpenHack"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-22T03:45:04.627148+08:00"
+retrieved_at: "2026-12-23T03:45:04.759438+08:00"
 published_at: "2026-12-21T03:45:41.478911+08:00"
-summary: "开源渗透测试编排与执行框架，为安全测试提供统一的 Pentest Harness 工作台。"
+summary: "面向安全测试的开源渗透测试 harness。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-21", "code-2026-12-22"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-22", "code-2026-12-23"]
 ---

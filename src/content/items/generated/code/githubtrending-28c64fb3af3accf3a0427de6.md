@@ -9,11 +9,11 @@ source:
   external_id: "google-research/harness2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-21T03:45:05.397647+08:00"
+retrieved_at: "2026-12-23T03:45:04.759438+08:00"
 published_at: "2026-12-21T03:45:41.478911+08:00"
-summary: "google-research/harness2 — 仓库暂无官方描述，仅知其属 Google Research 的 Python 项目，具体能力需进一步查看源码确认。"
+summary: "Google Research 的 harness2 开源项目（暂无公开描述），具体能力与亮点尚待披露。"
 why_it_matters: null
-tags: ["Google Research", "待确认"]
+tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-21"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-23"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "google/GNM"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-22T03:45:04.627148+08:00"
+retrieved_at: "2026-12-23T03:45:04.759438+08:00"
 published_at: "2026-12-20T03:45:28.681553+08:00"
-summary: "以 GNM Head 为起点，构建参数化人体模型与感知栈的开放生态系统。"
+summary: "谷歌开源的参数化人体模型与感知栈生态系统，首推 GNM Head。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23"]
 ---

@@ -9,11 +9,11 @@ source:
   external_id: "Amazon-FAR/Ora"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-22T03:45:28.527734+08:00"
+retrieved_at: "2026-12-23T03:45:33.366826+08:00"
 published_at: "2026-12-20T03:45:28.681553+08:00"
-summary: "Amazon FAR 的 Ora 容器化部署，便于快速运行和复现其研究或评测能力。"
+summary: "Amazon-FAR/Ora — 亚马逊前沿 AI 研究团队的容器化 Ora 项目，提供可复现的 AI 研究实验环境，强调易部署与可扩展。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23"]
 ---

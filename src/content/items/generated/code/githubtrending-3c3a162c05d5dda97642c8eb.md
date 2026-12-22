@@ -9,11 +9,11 @@ source:
   external_id: "deepseek-ai/3FS"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-22T03:45:04.627148+08:00"
+retrieved_at: "2026-12-23T03:45:04.759438+08:00"
 published_at: "2026-12-22T03:45:35.769319+08:00"
-summary: "DeepSeek 开源的高性能分布式文件系统，专为 AI 训练与推理工作负载的挑战而设计。"
+summary: "面向 AI 训练与推理负载挑战的高性能分布式文件系统。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22"]
+briefing_ids: ["code-2026-12-22", "code-2026-12-23"]
 ---

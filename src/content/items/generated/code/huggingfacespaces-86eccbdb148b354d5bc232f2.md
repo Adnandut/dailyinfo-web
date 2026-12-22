@@ -9,11 +9,11 @@ source:
   external_id: "ACE-Music/ACE-Music-V1-Flash"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-22T03:45:28.527734+08:00"
+retrieved_at: "2026-12-23T03:45:33.366826+08:00"
 published_at: "2026-12-16T03:45:31.585147+08:00"
-summary: "ACE-Music V1 Flash 的 Gradio 音乐生成演示，突出快速推理与高质量音乐生成。"
+summary: "ACE-Music/ACE-Music-V1-Flash — ACE-Music V1 Flash 的音乐生成 Gradio 演示，支持快速生成高质量音乐音频，突出低延迟与易用性。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
+briefing_ids: ["code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23"]
 ---
