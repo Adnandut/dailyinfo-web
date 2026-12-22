@@ -46,15 +46,6 @@ const CATEGORIES = [
   { id: 'resource', label: 'Resource', slug: 'resource' },
   { id: 'funding', label: 'Funding', slug: 'funding' },
 ];
-const CATEGORY_COLORS = {
-  papers: 0x3498db, // blue
-  arxiv: 0xe67e22, // orange
-  ai_news: 0x2ecc71, // green
-  code: 0x9b59b6, // purple
-  resource: 0x1abc9c, // teal
-  funding: 0xf1c40f, // yellow
-  conference: 0xe74c3c, // red
-};
 const WEBHOOK_ENV = {
   papers: 'DISCORD_WEBHOOK_PAPERS',
   arxiv: 'DISCORD_WEBHOOK_ARXIV',
@@ -255,26 +246,24 @@ async function main() {
         } catch { /* history is best-effort */ }
       }
       for (const [index, part] of parts.entries()) {
-        const header = `【Part ${index + 1}/${parts.length}】 📅 digest ${category.id} ${date}`;
-        if (history.some((m) => (m.content ?? '').includes(`【Part ${index + 1}/${parts.length}】`) && (m.content ?? '').includes(`📅 digest ${category.id} ${date}`))) {
+        const partSig = part.slice(0, 80);
+        if (history.some((m) => (m.content ?? '').slice(0, 80) === partSig)) {
           console.log(`[discord] ${category.label}: part ${index + 1}/${parts.length} already in the channel — skipped`);
           continue;
         }
-        // The body rides in the embed (colored sidebar + large title); the
-        // content line carries the dedup marker.
-        const partBody = part.replace(/^【Part \d+\/\d+】\s*/, '');
-        await postToDiscord(webhookUrl, {
-          username: 'DailyInfo',
-          content: header,
-          embeds: [{
-            title: `${category.label} — part ${index + 1}/${parts.length}`,
-            description: partBody,
-            color: CATEGORY_COLORS[category.id] ?? 0x3498db,
-          }],
-        });
+        await postToDiscord(webhookUrl, { username: 'DailyInfo', content: part });
         if (index < parts.length - 1) {
           await new Promise((resolveDelay) => setTimeout(resolveDelay, 800));
         }
+      }
+      console.log(`[discord] ${category.label}: ${parts.length} part post(s) → ${pageUrl(date, category)}`);
+      // Mark the category as posted ONLY when something actually went out —
+      // a 0-part extraction (heading-level mismatch) used to be marked as
+      // posted, silently swallowing the category for that day.
+      if (parts.length > 0) {
+        already.add(category.id);
+        posted[date] = [...already].sort();
+        postedSomething = true;
       }
     } catch (error) {
       console.error(`[discord] ${category.label}: FAILED — ${error.message}`);
