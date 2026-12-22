@@ -99,13 +99,12 @@ export function extractSections(body) {
 /** Pack section blocks into 【Part N/M】 texts of ≤PART_CHARS. A single
  * over-long section is split at line boundaries where possible. */
 export function packParts(sections) {
-  // Section titles render as Discord H2 headers — larger, colored text (the
-  // user-requested styling). The `## ` prefix is part of the block, so the
-  // part_paper tool's heading filter skips these blocks automatically.
-  // Section titles: ANSI bold-cyan inside an ansi code block - Discord
-  // renders REAL colors there (plain markdown has no color). ESC = \u001B.
-  // part_paper's line-based item matching ignores these blocks.
-  const blocks = sections.map((section) => '```ansi\n' + `\u001B[1;36m${section.title}\u001B[0m` + '\n```\n' + section.summary.trim());
+  // Section titles render as Discord H1 headings (large bold) with a thin
+  // ANSI bold-cyan bar under them (headings have no color; the bar adds the
+  // color accent). ESC = \u001B. part_paper's item matching (^\d+\. \*\*…**$)
+  // ignores heading lines and code blocks. Chosen via the DEMO A/B/C vote.
+  const BAR = '═'.repeat(40);
+  const blocks = sections.map((section) => `# ${section.title}\n\`\`\`ansi\n\u001B[1;36m${BAR}\u001B[0m\n\`\`\`\n${section.summary.trim()}`);
   const parts = [];
   let current = '';
   for (const block of blocks) {
