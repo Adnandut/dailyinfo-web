@@ -14,5 +14,5 @@ summary: "申请注册单位可于12月18日以后登录科学基金网络信息
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-19", "funding-2026-12-20", "funding-2026-12-21", "funding-2026-12-22"]
+briefing_ids: ["funding-2026-12-19", "funding-2026-12-20", "funding-2026-12-21", "funding-2026-12-22", "funding-2026-12-23"]
 ---
