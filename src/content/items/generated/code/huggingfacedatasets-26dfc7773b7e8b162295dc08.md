@@ -15,5 +15,5 @@ summary: "EmiliaDuplex 面向全双工语音对话场景，提供支持实时交
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-17"]
 ---

@@ -14,5 +14,5 @@ summary: "有意应聘人员需登录ITER组织官网招聘专栏注册并提交
 why_it_matters: null
 tags: ["其他"]
 language: "zh-CN"
-briefing_ids: ["funding-2026-12-16", "funding-2026-12-17", "funding-2026-12-18", "funding-2026-12-19", "funding-2026-12-20", "funding-2026-12-21", "funding-2026-12-22"]
+briefing_ids: ["funding-2026-12-17", "funding-2026-12-18", "funding-2026-12-19", "funding-2026-12-20", "funding-2026-12-21", "funding-2026-12-22"]
 ---

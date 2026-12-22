@@ -15,5 +15,5 @@ summary: "结合驱动因素分析与深度学习预估，揭示气候变暖与�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["papers-2026-12-16", "papers-2026-12-17"]
+briefing_ids: ["papers-2026-12-17"]
 ---

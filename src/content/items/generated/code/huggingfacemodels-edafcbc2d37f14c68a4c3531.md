@@ -15,5 +15,5 @@ summary: "cohere-transcribe-2.0 是 Cohere 第二代语音识别模型，主打�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-17"]
+briefing_ids: ["code-2026-12-17"]
 ---

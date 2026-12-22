@@ -15,5 +15,5 @@ summary: "Bilge-9B-base 是 BILGEM-AI 的 9B 文本生成基础模型，面向�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-17", "code-2026-12-18"]
 ---

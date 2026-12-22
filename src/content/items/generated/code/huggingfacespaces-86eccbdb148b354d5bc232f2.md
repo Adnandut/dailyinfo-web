@@ -15,5 +15,5 @@ summary: "ACE-Music V1 Flash 的 Gradio 音乐生成演示，突出快速推理�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
+briefing_ids: ["code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
 ---

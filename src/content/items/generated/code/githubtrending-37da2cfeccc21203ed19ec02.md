@@ -15,5 +15,5 @@ summary: "面向红队的自主黑客代理，以自动化方式执行渗透测�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-16", "code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-17", "code-2026-12-18"]
 ---
