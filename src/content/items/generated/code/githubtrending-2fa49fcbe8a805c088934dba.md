@@ -15,5 +15,5 @@ summary: "Claude Code 最佳实践指南，覆盖从 vibe coding 到 agentic eng
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17", "code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-18", "code-2026-12-19"]
 ---

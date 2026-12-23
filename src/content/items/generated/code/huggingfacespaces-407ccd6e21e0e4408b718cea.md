@@ -15,5 +15,5 @@ summary: "Cohere Transcribe 2.0 语音转写演示，支持高精度多语言语
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17", "code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-18", "code-2026-12-19"]
 ---

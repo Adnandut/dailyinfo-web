@@ -15,5 +15,5 @@ summary: "社区维护的 vLLM 华为昇腾硬件插件。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-19"]
 ---

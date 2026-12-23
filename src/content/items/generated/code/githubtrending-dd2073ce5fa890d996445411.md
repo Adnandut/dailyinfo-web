@@ -15,5 +15,5 @@ summary: "跨平台开源 C#/.NET IDE，集成回溯调试、热重载、性能�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-18"]
 ---

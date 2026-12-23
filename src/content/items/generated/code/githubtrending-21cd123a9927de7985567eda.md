@@ -15,5 +15,5 @@ summary: "受 Express 启发的 Go Web 框架，以高性能和简洁 API 加速
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-18"]
 ---

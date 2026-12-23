@@ -15,5 +15,5 @@ summary: "用 Rust 构建的原生 Microsoft Teams 聊天客户端，主打高�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17", "code-2026-12-18"]
+briefing_ids: ["code-2026-12-18"]
 ---

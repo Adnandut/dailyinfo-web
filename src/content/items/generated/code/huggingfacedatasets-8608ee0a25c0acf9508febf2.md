@@ -15,5 +15,5 @@ summary: "经万倍筛选的Fable-5.1高难推理数据集，聚焦高质量长�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-17", "code-2026-12-18", "code-2026-12-19", "code-2026-12-20"]
+briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20"]
 ---
