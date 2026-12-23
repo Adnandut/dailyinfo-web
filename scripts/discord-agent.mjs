@@ -602,6 +602,23 @@ export function parseDecision(raw) {
   return { answer: cleaned || '(no output)' };
 }
 
+/** Await a job while streaming its newest log line into the ack message.
+ * Long jobs (fetch + 10-part summarize ≈ 8 min) otherwise leave the ⏳
+ * message static for the whole run and look stuck (user-reported). The
+ * lines come from the runner's in-memory log, so Discord shows clean UTF-8
+ * even when the log file's console encoding mangles them. */
+async function awaitJobWithProgress(job, io) {
+  const timer = setInterval(() => {
+    const last = [...job.log].reverse().find((l) => l.trim());
+    if (last) io.progress(`⏳ ${last.trim().replace(/^\[agent\]\s*/, '')}`);
+  }, PROGRESS_EDIT_MS);
+  try {
+    await job.done;
+  } finally {
+    clearInterval(timer);
+  }
+}
+
 async function runTool(tool, argument, ctx) {
   const { text, bot, corpus, chat, io, messages } = ctx;
   switch (tool) {
@@ -609,7 +626,7 @@ async function runTool(tool, argument, ctx) {
       // The runner serializes jobs - a request made while another runs is
       // QUEUED and executes after it (never rejected).
       const job = runner.submit(`fetch ${argument ?? ''}`.trim());
-      await job.done;
+      await awaitJobWithProgress(job, io);
       if (job.status === 'error') return `FETCH FAILED: ${job.result}`;
       const logText = job.log.join('');
       const fetchedTitle = logText.match(/^Paper: (.+)$/m)?.[1];
@@ -677,7 +694,7 @@ async function runTool(tool, argument, ctx) {
         if (adopted) await io.send(`📥 adopted PDF from Downloads → ${adopted}`);
       }
       const job = runner.submit(`summarize ${argument}`.trim());
-      await job.done;
+      await awaitJobWithProgress(job, io);
       const out = cleanLogForReply(job.log) || job.result || '(no output)';
       if (job.status !== 'done') return `SUMMARIZE FAILED: ${job.result}`;
       await io.send(out);
@@ -694,7 +711,7 @@ async function runTool(tool, argument, ctx) {
       return githubRepoSummary(argument, chat);
     case 'zotero_save': {
       const job = runner.submit(`zotero ${readAgentState().lastPaperUrl ?? ''}`.trim());
-      await job.done;
+      await awaitJobWithProgress(job, io);
       const out = cleanLogForReply(job.log) || job.result || '(no output)';
       if (job.status !== 'done') return `ZOTERO FAILED: ${job.result}`;
       await io.send(out);
@@ -705,7 +722,7 @@ async function runTool(tool, argument, ctx) {
     }
     case 'ris_file': {
       const job = runner.submit(`ris ${readAgentState().lastPaperUrl ?? ''}`.trim());
-      await job.done;
+      await awaitJobWithProgress(job, io);
       const out = cleanLogForReply(job.log) || job.result || '(no output)';
       if (job.status !== 'done') return `RIS FAILED: ${job.result}`;
       await io.send(out);
@@ -728,7 +745,7 @@ async function runTool(tool, argument, ctx) {
     case 'weekly_draft': {
       if (runner.busy()) return 'BUSY: another job is still running — wait a moment, then continue.';
       const job = runner.submit('weekly');
-      await job.done;
+      await awaitJobWithProgress(job, io);
       const out = cleanLogForReply(job.log) || job.result || '(no output)';
       if (job.status !== 'done') return `WEEKLY DRAFT FAILED: ${job.result}`;
       await io.send(out);
@@ -814,7 +831,7 @@ async function runTool(tool, argument, ctx) {
       }
     }    case 'uni_fetch': {
       const job = runner.submit(`uni ${argument ?? ''}`.trim());
-      await job.done;
+      await awaitJobWithProgress(job, io);
       const out = cleanLogForReply(job.log) || job.result || '(no output)';
       await io.send(out);
       if (/PDF saved/i.test(out)) {
@@ -984,7 +1001,7 @@ setInterval(() => {
         const outPath = adoptDownloadedPdf(watcher.sinceTs, watcher.slug);
         await watcher.io.send(`📥 PDF captured from Downloads → runtime/papers/${watcher.slug}.pdf — summarizing…`);
         const job = runner.submit(`summarize ${watcher.slug}`);
-        await job.done;
+        await awaitJobWithProgress(job, watcher.io);
         const out = cleanLogForReply(job.log) || job.result || '';
         if (job.status === 'done' && out) await watcher.io.send(out);
         else await watcher.io.send(`⚠️ summary failed: ${job.result}`);
@@ -1105,6 +1122,13 @@ function installProxyForWebSocket() {
 }
 
 function main() {
+  // Ignore Ctrl+C: the daily task's visible console window pops at trigger
+  // times, and closing it (or a stray keypress) sent SIGINT to everything
+  // attached to that console - the agent died every evening at ~21:05. The
+  // restart loop manages the lifecycle; the console cannot.
+  process.on('SIGINT', () => {
+    console.error('[discord-agent] SIGINT received - ignoring (loop manages the lifecycle).');
+  });
   // Never die from a transient network blip: an unhandled fetch rejection
   // (proxy flap mid-call) used to crash the whole process. Log and survive —
   // the loop + catch-up handle the rest.
