@@ -9,11 +9,11 @@ source:
   external_id: "Jakubantalik/transitions.dev"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-23T03:45:04.759438+08:00"
+retrieved_at: "2026-12-24T03:45:03.239162+08:00"
 published_at: "2026-12-23T03:45:47.219588+08:00"
-summary: "UI 动效代理，内置 43+ 精心制作的过渡效果并可作为适配工作流的 skill。"
+summary: "UI 动效智能体 transitions.dev，内置 43 种以上精制过渡效果，并封装为可融入现有工作流的 Skill。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
 ---

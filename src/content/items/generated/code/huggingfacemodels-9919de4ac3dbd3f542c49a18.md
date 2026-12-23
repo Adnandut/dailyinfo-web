@@ -9,11 +9,11 @@ source:
   external_id: "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-23T03:45:12.771899+08:00"
+retrieved_at: "2026-12-24T03:45:07.635309+08:00"
 published_at: "2026-12-07T03:45:33.693211+08:00"
-summary: "ISTA-DASLab 的 Qwen4-35B-A3B GSQ-RCO GGUF 量化版本，探索低比特量化下稀疏多模态模型的高效本地推理。"
+summary: "ISTA-DASLab 基于 GSQ-RCO 量化算法的 Qwen4-35B-A3B GGUF 版本，探索低比特高效推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23"]
+briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
 ---

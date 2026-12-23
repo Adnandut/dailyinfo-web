@@ -9,11 +9,11 @@ source:
   external_id: "google-research/harness2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-23T03:45:04.759438+08:00"
+retrieved_at: "2026-12-24T03:45:03.239162+08:00"
 published_at: "2026-12-21T03:45:41.478911+08:00"
-summary: "Google Research 的 harness2 开源项目（暂无公开描述），具体能力与亮点尚待披露。"
+summary: "Google Research 的 harness2 实验性评测框架（暂无官方描述），面向 AI 智能体 harness 的构建与评估。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-21", "code-2026-12-23"]
+briefing_ids: ["code-2026-12-21", "code-2026-12-23", "code-2026-12-24"]
 ---

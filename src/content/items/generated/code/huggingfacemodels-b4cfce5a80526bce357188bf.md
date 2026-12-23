@@ -9,11 +9,11 @@ source:
   external_id: "meta-models/Muse-Glimmer-1.5-30B-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-23T03:45:12.771899+08:00"
+retrieved_at: "2026-12-24T03:45:07.635309+08:00"
 published_at: "2026-12-23T03:45:47.219588+08:00"
-summary: "Meta 的 Muse-Glimmer 1.5 30B GGUF 量化版本，便于多模态图文模型在本地环境高效部署。"
+summary: "Meta 官方提供的 Muse-Glimmer 1.5-30B GGUF 量化版，便于本地多模态推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-23"]
+briefing_ids: ["code-2026-12-23", "code-2026-12-24"]
 ---
