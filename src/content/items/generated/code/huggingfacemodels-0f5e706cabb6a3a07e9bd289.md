@@ -9,11 +9,11 @@ source:
   external_id: "zai-org/GLM-5.4"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-24T03:45:07.635309+08:00"
+retrieved_at: "2026-12-25T03:45:09.335453+08:00"
 published_at: "2026-12-24T03:45:32.099253+08:00"
-summary: "智谱 GLM-5.4 新一代文本生成大模型，面向复杂推理与长文本任务。"
+summary: "智谱 GLM-5.4 文本生成模型面向复杂推理与通用对话，提升指令遵循和生成稳定性。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25"]
 ---

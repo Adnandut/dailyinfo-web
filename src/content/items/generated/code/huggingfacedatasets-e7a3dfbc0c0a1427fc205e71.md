@@ -9,11 +9,11 @@ source:
   external_id: "r3nzsec/air-ds-2026-001-artex-mizan-chain"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-24T03:45:15.609585+08:00"
+retrieved_at: "2026-12-25T03:45:19.212363+08:00"
 published_at: "2026-12-09T03:45:36.160168+08:00"
-summary: "面向 AI 安全评估的链式风险数据集，用于复现和分析 Artex-Mizan 攻击链及其防护效果。"
+summary: "以链式结构组织的安全样本数据集，将攻击链路与威胁情报关联建模，支持可溯源的检测、归因与防御研究。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
 ---

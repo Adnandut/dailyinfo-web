@@ -9,11 +9,11 @@ source:
   external_id: "uchicagobooth/SWE-Decision"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-24T03:45:15.609585+08:00"
+retrieved_at: "2026-12-25T03:45:19.212363+08:00"
 published_at: "2026-12-24T03:45:32.099253+08:00"
-summary: "面向软件工程决策场景的基准数据集，评估模型在代码变更、方案选择与工程判断中的决策能力。"
+summary: "聚焦软件工程决策的评测数据集，考察模型在代码变更中的取舍判断与规划能力，而非仅看最终代码正确性。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25"]
 ---

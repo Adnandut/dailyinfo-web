@@ -9,11 +9,11 @@ source:
   external_id: "OpenEvals/local-llm-leaderboard"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-24T03:45:21.885946+08:00"
+retrieved_at: "2026-12-25T03:45:24.833749+08:00"
 published_at: "2026-12-24T03:45:32.099253+08:00"
-summary: "OpenEvals/local-llm-leaderboard — 面向本地部署大模型的静态评测榜单，汇总多维度基准成绩以辅助模型选型。"
+summary: "OpenEvals 的本地大模型排行榜，汇总多模型基准评测结果以辅助本地部署选型。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-24"]
+briefing_ids: ["code-2026-12-24", "code-2026-12-25"]
 ---

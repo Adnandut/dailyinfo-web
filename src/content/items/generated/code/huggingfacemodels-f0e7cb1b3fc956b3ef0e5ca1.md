@@ -9,11 +9,11 @@ source:
   external_id: "unsloth/Qwen4-35B-A3B-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-24T03:45:07.635309+08:00"
+retrieved_at: "2026-12-25T03:45:09.335453+08:00"
 published_at: "2026-12-05T03:45:58.990836+08:00"
-summary: "Unsloth 的 Qwen4-35B-A3B GGUF 量化版，下载量最高，适配本地多模态部署。"
+summary: "Qwen4-35B-A3B 的 Unsloth GGUF 量化版本以低显存开销支持高效多模态本地推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
 ---

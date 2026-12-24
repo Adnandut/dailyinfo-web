@@ -9,11 +9,11 @@ source:
   external_id: "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-24T03:45:07.635309+08:00"
+retrieved_at: "2026-12-25T03:45:09.335453+08:00"
 published_at: "2026-12-22T03:45:35.769319+08:00"
-summary: "Unsloth 的 NemoChonk-Nano 95B-A7B 预览版 GGUF 量化模型，让 95B MoE 可在消费级硬件运行。"
+summary: "NemoChonk-Nano-95B-A7B 预览版的 Unsloth GGUF 量化包便于在消费级设备上运行低激活多模态推理。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
 ---

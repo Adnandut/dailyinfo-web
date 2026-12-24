@@ -1,0 +1,19 @@
+---
+schema_version: 1
+id: "huggingfacemodels-4aef91230228f9552e727fd1"
+category: "code"
+title: "tencent/Hy4.1-flash"
+source:
+  name: "huggingface_models"
+  url: "https://huggingface.co/tencent/Hy4.1-flash"
+  external_id: "tencent/Hy4.1-flash"
+authors: []
+source_published_at: null
+retrieved_at: "2026-12-25T03:45:09.335453+08:00"
+published_at: "2026-12-25T03:45:34.912420+08:00"
+summary: "腾讯混元 Hy4.1-flash 多模态模型主打轻量高速图文理解与生成，适合低延迟在线应用。"
+why_it_matters: null
+tags: []
+language: "zh-CN"
+briefing_ids: ["code-2026-12-25"]
+---
