@@ -15,5 +15,5 @@ summary: "面向真实工程师的 Agent 技能集合，直接来自作者 .agen
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20"]
 ---

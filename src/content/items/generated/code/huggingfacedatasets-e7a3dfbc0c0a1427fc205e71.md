@@ -15,5 +15,5 @@ summary: "面向 AI 安全评估的链式风险数据集，用于复现和分析
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
 ---

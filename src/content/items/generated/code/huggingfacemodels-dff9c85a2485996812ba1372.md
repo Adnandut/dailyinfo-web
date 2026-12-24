@@ -15,5 +15,5 @@ summary: "Ideogram 的 4.6-dev Comfy 图像到图像模型，面向 ComfyUI 工�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-23"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-23"]
 ---

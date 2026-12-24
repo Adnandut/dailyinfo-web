@@ -15,5 +15,5 @@ summary: "面向 Gemini API、SDK 以及模型/智能体交互场景的官方技
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20"]
 ---

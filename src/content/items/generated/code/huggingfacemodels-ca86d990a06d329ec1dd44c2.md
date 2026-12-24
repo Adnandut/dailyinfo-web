@@ -15,5 +15,5 @@ summary: "Dexter-1-0.8B 是 0.8B 轻量机器人模型，面向机器人任务�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-19"]
 ---

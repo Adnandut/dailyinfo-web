@@ -15,5 +15,5 @@ summary: "Cloudflare clef-2 是面向图文理解与边缘/云端推理场景的
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-19"]
 ---

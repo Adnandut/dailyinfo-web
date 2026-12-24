@@ -15,5 +15,5 @@ summary: "可落地的 Agentic 技能框架与软件开发方法论。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19"]
+briefing_ids: ["code-2026-12-19"]
 ---

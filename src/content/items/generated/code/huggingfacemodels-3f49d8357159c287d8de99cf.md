@@ -15,5 +15,5 @@ summary: "DeepSeek-V4.1-Flash-1214的GGUF量化版，便于本地部署轻量图
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-18", "code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
+briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22"]
 ---
