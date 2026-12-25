@@ -9,11 +9,11 @@ source:
   external_id: "facebook/ActionMeshV2"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-25T03:45:24.833749+08:00"
+retrieved_at: "2026-12-26T03:46:28.972999+08:00"
 published_at: "2026-12-22T03:45:35.769319+08:00"
-summary: "Facebook 的 ActionMeshV2 交互演示，展示动作驱动的三维网格生成与重建能力。"
+summary: "Facebook ActionMeshV2的Gradio演示，展示面向动作驱动的3D网格生成与编辑能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
+briefing_ids: ["code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
 ---

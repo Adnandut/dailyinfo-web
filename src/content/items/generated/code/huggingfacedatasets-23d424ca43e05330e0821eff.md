@@ -9,11 +9,11 @@ source:
   external_id: "aimar00/OpenFrontier-10K"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-25T03:45:19.212363+08:00"
+retrieved_at: "2026-12-26T03:46:23.738725+08:00"
 published_at: "2026-12-25T03:45:34.912420+08:00"
-summary: "万级规模的开源前沿数据集 OpenFrontier-10K，聚焦高难度前沿任务样本，为模型能力评测与训练提供规模化基准。"
+summary: "提供覆盖多前沿领域的1万条开放评测样本，用于评估模型在复杂任务上的泛化与推理能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-25"]
+briefing_ids: ["code-2026-12-25", "code-2026-12-26"]
 ---

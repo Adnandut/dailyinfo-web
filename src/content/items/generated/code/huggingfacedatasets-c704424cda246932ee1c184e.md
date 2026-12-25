@@ -9,11 +9,11 @@ source:
   external_id: "cyberplayground-bench/cyberplayground"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-25T03:45:19.212363+08:00"
+retrieved_at: "2026-12-26T03:46:23.738725+08:00"
 published_at: "2026-12-20T03:45:28.681553+08:00"
-summary: "网络安全攻防评测基准，构建可复现的仿真靶场环境，用于衡量智能体的真实渗透与防御能力。"
+summary: "构建面向网络安全的交互式评测基准，用于评估智能体在攻防与安全分析任务中的实战能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
 ---

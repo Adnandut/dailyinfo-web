@@ -9,11 +9,11 @@ source:
   external_id: "google/physical-engineerings-last-exam"
 authors: []
 source_published_at: null
-retrieved_at: "2026-12-25T03:45:19.212363+08:00"
+retrieved_at: "2026-12-26T03:46:23.738725+08:00"
 published_at: "2026-11-16T03:45:40.709758+08:00"
-summary: "谷歌推出的高难度物理工程综合评测集，以“最后考试”式题目检验模型在真实工程推理上的能力上限。"
+summary: "汇集物理工程领域高难度“最后考试”式题目，用于检验模型的专业推理与工程求解能力。"
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25", "code-2026-12-26"]
 ---
