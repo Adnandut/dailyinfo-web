@@ -15,5 +15,5 @@ summary: "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF 是经 Fabl
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20"]
+briefing_ids: ["code-2026-12-20"]
 ---

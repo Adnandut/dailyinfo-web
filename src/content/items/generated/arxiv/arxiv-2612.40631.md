@@ -1,0 +1,19 @@
+---
+schema_version: 1
+id: "arxiv-2612.40631"
+category: "arxiv"
+title: "Structure-Aware Evolution for Controllable Scientific Hypothesis Generation"
+source:
+  name: "arxiv_cs_ai"
+  url: "https://arxiv.org/abs/2612.40631"
+  external_id: "2612.40631"
+authors: []
+source_published_at: "2026-12-25T13:00:00+08:00"
+retrieved_at: "2026-12-26T03:00:04.131433+08:00"
+published_at: "2026-12-26T03:03:38.990006+08:00"
+summary: "提出结构感知演化方法，在保持科学假设结构可控性的同时提升生成质量与可探索性。"
+why_it_matters: null
+tags: []
+language: "zh-CN"
+briefing_ids: ["arxiv-2026-12-26"]
+---

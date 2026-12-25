@@ -15,5 +15,5 @@ summary: "ukisai/Swift-Qwen4-35B-A3B 是 Qwen4-35B-A3B 的 Swift 优化版本，
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20"]
+briefing_ids: ["code-2026-12-20"]
 ---

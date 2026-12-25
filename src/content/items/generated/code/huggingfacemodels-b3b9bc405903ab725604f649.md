@@ -15,5 +15,5 @@ summary: "Mistral 的 NemoChonk-Flash-422B-A24B 预览版以 422B 总参、24B �
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24", "code-2026-12-25"]
 ---

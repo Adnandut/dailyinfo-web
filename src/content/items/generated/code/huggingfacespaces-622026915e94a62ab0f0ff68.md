@@ -15,5 +15,5 @@ summary: "基于 Qwen-Image 2.1 的无审查全能 LoRA 合集，集成多种风
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21"]
 ---

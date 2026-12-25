@@ -15,5 +15,5 @@ summary: "ISTA-DASLab 基于 GSQ-RCO 量化算法的 Qwen4-35B-A3B GGUF 版本�
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
+briefing_ids: ["code-2026-12-20", "code-2026-12-21", "code-2026-12-22", "code-2026-12-23", "code-2026-12-24"]
 ---

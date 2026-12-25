@@ -15,5 +15,5 @@ summary: "NVIDIA 开源 Physics-AI 框架，覆盖物理信息模型的研发、
 why_it_matters: null
 tags: []
 language: "zh-CN"
-briefing_ids: ["code-2026-12-19", "code-2026-12-20"]
+briefing_ids: ["code-2026-12-20"]
 ---
